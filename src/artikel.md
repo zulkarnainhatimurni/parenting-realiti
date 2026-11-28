@@ -828,3 +828,63 @@ Cara lebih selamat: pindahkan ayam ke bahagian bawah peti sejuk pada malam sebel
 Insiden di SMK Jenjarom berakhir baik kerana guru bertindak pantas dan pelajar dirawat segera. Itu juga pengajaran untuk kita di rumah: kenal tandanya, jangan tunggu terlalu lama, dan ajar anak bersuara bila makanan nampak tak betul. Kongsikan artikel ini dengan ibu bapa lain yang anaknya makan di kantin setiap hari.
 
 Sumber: [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/11/1733086/menu-ayam-gepuk-punca-pelajar-keracunan-makanan), [Bernama](https://www.bernama.com/bm/am/news.php?id=2640461), [FMT](https://freemalaysiatoday.com/category/nation/2026/11/28/health-ministry-probes-food-poisoning-at-kuala-langat-school), [Media Selangor](https://mediaselangor.com/en/2026/11/409603)
+
+## Artikel 12: Anak Mengadu Dibuli di Sekolah? Tanda Awal dan Cara Ibu Bapa Patut Bertindak
+
+**Meta description:** Anak mengadu dibuli di sekolah? Kenali tanda awal, cara mendengar aduan anak dan langkah berbincang dengan guru sebelum keadaan menjadi serius.
+
+**Keyword sekunder:** tanda anak dibuli, cara bercakap dengan anak tentang buli, buli di tadika, Akta Antibuli 2026 ibu bapa, anak tidak mahu ke sekolah
+
+Apabila anak mengadu dibuli di sekolah, ramai ibu bapa terus menganggapnya sebagai gurauan biasa antara kanak-kanak. Kita mahu anak menjadi kuat, tidak terlalu manja dan pandai berdikari. Namun, minggu ini satu kisah yang tular mengingatkan saya bahawa ada kalanya aduan kecil seorang anak sebenarnya ialah permintaan tolong yang tidak kita dengar.
+
+### Apa yang berlaku
+
+Seorang selebriti tempatan berkongsi di Threads bahawa hatinya luluh selepas melihat rakaman kamera litar tertutup (CCTV) yang memaparkan anaknya didakwa menjadi mangsa buli di sekolah. Sebelum itu, anaknya pernah mengadu tangannya dipulas dan ditumbuk oleh rakan, tetapi aduan itu dianggap gurauan kasar budak lelaki. Beliau kemudian memohon maaf kepada anaknya secara terbuka dan menghargai tindakan pantas pihak pengurusan serta guru sekolah. Kisah ini dilaporkan oleh [Berita Harian](https://www.bharian.com.my/amp/hiburan/selebriti/2026/11/1730952/rakaman-cctv-buka-mata-wawa-anak-rupanya-dibuli), [Utusan Malaysia](https://www.utusan.com.my/gaya/hiburan/2026/11/luluh-hati-anak-dibuli-wawa-zainal-kesal-anggap-aduan-gurauan/), [Kosmo](https://www.kosmo.com.my/2026/11/26/wawa-zainal-luluh-hati-tengok-cctv-anak-dibuli/) dan [NST](https://www.nst.com.my/lifestyle/groove/2026/11/1587141/showbiz-wawa-zainal-apologises-son-after-cctv-reveals-alleged).
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya membaca kisah ini dengan perasaan bercampur. Ayat "biasalah budak-budak, kena kuat sedikit" itu pernah keluar daripada mulut saya sendiri. Bukan kerana tidak sayang, tetapi kerana kita mahu anak bersedia menghadapi dunia. Masalahnya, kanak-kanak tidak membezakan antara "saya mahu dimanjakan" dengan "saya sedang meminta tolong". Tugas membezakannya terletak pada kita sebagai ibu bapa.
+
+### Mengapa aduan anak kecil mudah terlepas pandang
+
+Kanak-kanak kecil mengadu dengan ayat yang sangat ringkas, contohnya "dia pukul saya" atau "kawan itu jahat". Ayat sependek itu mudah dianggap remeh, terutamanya apabila ibu bapa baru pulang dari kerja dalam keadaan penat. Jawapan spontan seperti "tidak apa, esok jangan berkawan dengan dia" kedengaran munasabah, tetapi anak mungkin menangkap mesej yang berbeza: mengadu kepada ibu bapa tidak membawa apa-apa perubahan.
+
+Lama-kelamaan, anak berhenti bercerita. Keadaan inilah yang paling membimbangkan, kerana kita kehilangan saluran paling penting untuk mengetahui apa yang sebenarnya berlaku di sekolah atau di tadika.
+
+### Tanda anak mungkin sedang dibuli
+
+Tiada satu tanda pun yang membuktikan anak dibuli, tetapi jika beberapa tanda ini berulang, ibu bapa wajar mengambil perhatian:
+
+1. Tiba-tiba enggan ke sekolah atau tadika, terutamanya pada pagi hari Isnin.
+2. Kerap mengadu sakit perut atau sakit kepala ketika hendak bersiap ke sekolah.
+3. Barang peribadi hilang atau rosak tanpa penjelasan yang jelas.
+4. Pulang ke rumah dalam keadaan senyap, atau menjadi cepat marah terhadap adik-beradik.
+5. Kesan lebam atau calar yang tidak dapat diterangkan dengan baik.
+
+### Langkah praktikal apabila anak mengadu
+
+1. **Berhenti dan dengar.** Letakkan telefon, pandang wajah anak dan biarkan dia bercerita sampai habis. Soalan mudah seperti "selepas itu apa yang berlaku?" sudah memadai.
+2. **Kawal reaksi.** Jangan terus marah atau panik. Kanak-kanak yang melihat ibu bapanya naik angin sering memilih untuk tidak bercerita lagi pada masa akan datang.
+3. **Dapatkan butiran.** Tanya bila, di mana dan siapa yang melihat kejadian itu. Tujuannya bukan menyoal siasat anak, tetapi supaya maklumat yang disampaikan kepada guru jelas dan tepat.
+4. **Catat setiap aduan.** Tulis tarikh dan ringkasan cerita anak. Catatan ini sangat berguna jika perkara yang sama berulang.
+5. **Berjumpa guru dengan baik.** Kongsikan apa yang anak ceritakan dan minta guru membantu memerhati. Pendekatan yang tenang lebih mudah membuka kerjasama berbanding datang dengan nada menyerang.
+6. **Tanya tentang rakaman CCTV.** Jika sekolah atau tadika mempunyai CCTV, tanya sama ada rakaman boleh disemak. Dalam kisah di atas, rakaman itulah yang membuka mata semua pihak.
+7. **Pantau dan susuli.** Selepas berjumpa guru, terus bertanya kepada anak dalam beberapa hari berikutnya sama ada keadaan sudah berubah, supaya dia tahu aduannya tidak dilupakan.
+
+### Jangan lupa melihat dari sudut yang satu lagi
+
+Buli bukan hanya tentang anak orang lain. Ada kanak-kanak yang bermain terlalu kasar tanpa sedar bahawa perbuatannya menyakitkan. Memulas tangan atau menolak rakan mungkin dianggap permainan oleh anak kecil. Ajar anak satu peraturan mudah: apabila kawan berkata "berhenti", kita berhenti.
+
+Undang-undang berkaitan buli juga kini lebih tegas. Akta Antibuli 2026 memperkenalkan konsep tanggungjawab bersama yang boleh melibatkan keluarga pelaku, seperti yang dilaporkan oleh [Sinar Harian](https://www.sinarharian.com.my/article/784058/berita/nasional/akta-antibuli-2026-letak-tanggungjawab-bersama-kepada-ibu-bapa---azalina). Hal ini menunjukkan bahawa isu buli tidak lagi boleh dipandang remeh seperti zaman kita dahulu.
+
+### Soalan lazim
+
+**Bagaimana membezakan gurauan biasa dengan buli?** Gurauan biasanya berlaku sekali-sekala dan kedua-dua pihak sama-sama seronok, manakala buli berlaku berulang kali, menyakitkan dan melibatkan kanak-kanak yang tidak mampu mempertahankan diri.
+
+**Patutkah saya terus berjumpa ibu bapa kanak-kanak yang membuli?** Sebaiknya tidak, kerana menyalurkan aduan melalui guru atau pihak pengurusan sekolah membantu isu ditangani secara adil tanpa menjadi pertelingkahan antara keluarga.
+
+**Bagaimana jika anak enggan bercerita?** Jangan memaksa, sebaliknya cipta masa santai setiap hari seperti ketika makan atau sebelum tidur dan tanya soalan terbuka tentang harinya, kerana anak lebih mudah bercerita apabila dia berasa selamat.
+
+### Penutup
+
+Anak-anak tidak meminta banyak daripada kita. Mereka cuma mahu didengar dengan sungguh-sungguh apabila mereka bercerita. Aduan yang kecil hari ini mungkin petunjuk kepada masalah yang besar esok. Mari kita lebih peka, lebih sabar mendengar dan bekerjasama dengan pihak sekolah supaya setiap anak berasa selamat di tempat mereka belajar.
+
+Sumber: [Berita Harian](https://www.bharian.com.my/amp/hiburan/selebriti/2026/11/1730952/rakaman-cctv-buka-mata-wawa-anak-rupanya-dibuli), [Utusan Malaysia](https://www.utusan.com.my/gaya/hiburan/2026/11/luluh-hati-anak-dibuli-wawa-zainal-kesal-anggap-aduan-gurauan/), [Kosmo](https://www.kosmo.com.my/2026/11/26/wawa-zainal-luluh-hati-tengok-cctv-anak-dibuli/), [NST](https://www.nst.com.my/lifestyle/groove/2026/11/1587141/showbiz-wawa-zainal-apologises-son-after-cctv-reveals-alleged), [Sinar Harian](https://www.sinarharian.com.my/article/784058/berita/nasional/akta-antibuli-2026-letak-tanggungjawab-bersama-kepada-ibu-bapa---azalina)
