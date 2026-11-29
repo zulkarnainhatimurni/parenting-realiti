@@ -76,6 +76,20 @@
       "topic": "Keselamatan",
       "short": "Anak mengadu dibuli di sekolah",
       "publish_at": "2026-11-29T21:36:00+08:00"
+    },
+    {
+      "slug": "kawal-masa-skrin-anak-cuti-sekolah",
+      "date": "2026-11-30",
+      "topic": "Pendidikan",
+      "short": "Kawal masa skrin cuti sekolah",
+      "publish_at": "2026-11-30T12:34:00+08:00"
+    },
+    {
+      "slug": "banjir-kilat-kulim-bahaya-anak-main-air-banjir",
+      "date": "2026-11-30",
+      "topic": "Kecemasan",
+      "short": "Bahaya anak main air banjir",
+      "publish_at": "2026-11-30T16:16:00+08:00"
     }
   ]
 }

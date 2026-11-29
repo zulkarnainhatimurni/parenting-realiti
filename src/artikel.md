@@ -888,3 +888,115 @@ Undang-undang berkaitan buli juga kini lebih tegas. Akta Antibuli 2026 memperken
 Anak-anak tidak meminta banyak daripada kita. Mereka cuma mahu didengar dengan sungguh-sungguh apabila mereka bercerita. Aduan yang kecil hari ini mungkin petunjuk kepada masalah yang besar esok. Mari kita lebih peka, lebih sabar mendengar dan bekerjasama dengan pihak sekolah supaya setiap anak berasa selamat di tempat mereka belajar.
 
 Sumber: [Berita Harian](https://www.bharian.com.my/amp/hiburan/selebriti/2026/11/1730952/rakaman-cctv-buka-mata-wawa-anak-rupanya-dibuli), [Utusan Malaysia](https://www.utusan.com.my/gaya/hiburan/2026/11/luluh-hati-anak-dibuli-wawa-zainal-kesal-anggap-aduan-gurauan/), [Kosmo](https://www.kosmo.com.my/2026/11/26/wawa-zainal-luluh-hati-tengok-cctv-anak-dibuli/), [NST](https://www.nst.com.my/lifestyle/groove/2026/11/1587141/showbiz-wawa-zainal-apologises-son-after-cctv-reveals-alleged), [Sinar Harian](https://www.sinarharian.com.my/article/784058/berita/nasional/akta-antibuli-2026-letak-tanggungjawab-bersama-kepada-ibu-bapa---azalina)
+
+## Artikel 13: Kawal Masa Skrin Anak Semasa Cuti Sekolah: 6 Cara Praktikal Tanpa Bergaduh Setiap Hari
+
+**Meta description:** Cuti sekolah akhir tahun sudah dekat. Ini 6 cara praktikal kawal masa skrin anak di rumah tanpa bergaduh, daripada jadual harian hingga contoh ibu bapa.
+
+**Keyword sekunder:** had masa skrin kanak-kanak, anak ketagih telefon, aktiviti cuti sekolah di rumah, MySiren, tips parenting cuti sekolah
+
+Mengawal masa skrin anak semasa cuti sekolah ialah cabaran yang hampir setiap keluarga hadapi. Pada pagi 29 November lalu, telefon di seluruh negara berbunyi serentak semasa ujian sistem amaran MySiren. Selepas itu, ada ibu bapa yang bergurau di media sosial, meminta kerajaan bunyikan siren sekali lagi kerana anak sudah mula main telefon. Saya ketawa membacanya, tetapi selepas itu saya terdiam. Gurauan itu sebenarnya menggambarkan keadaan di banyak rumah, termasuk rumah saya sendiri.
+
+Cuti akhir tahun bermula tidak lama lagi dan berlangsung hampir sebulan. Sebagai bapa yang setiap hari bekerja dengan kanak-kanak, saya mahu kongsikan beberapa cara yang benar-benar boleh dibuat di rumah, tanpa perlu menjadi "polis telefon" sepanjang cuti.
+
+### Apa yang berlaku pada 29 November
+
+Ujian MySiren ialah ujian pertama sistem amaran awal kebangsaan yang dihantar terus ke telefon bimbit di seluruh negara. Ujian ini diumumkan lebih awal oleh pihak berkuasa, seperti dilaporkan [The Star](https://www.thestar.com.my/tech/tech-news/2026/11/23/malaysia039s-early-warning-system-now-called-mysiren-nationwide-test-on-nov-29), dan orang ramai diminta tidak panik apabila telefon berbunyi, menurut [Media Selangor](https://mediaselangor.com/ms/2026/11/409813). Pada hari ujian, banyak cerita lucu tular, termasuk satu dewan konvokesyen yang berbunyi serentak seperti dilaporkan [Kosmo](https://www.kosmo.com.my/2026/11/29/video-satu-dewan-konvokesyen-berbunyi-mysiren/). Gurauan ibu bapa tentang anak dan telefon pula dilaporkan oleh [Kosmo](https://www.kosmo.com.my/2026/11/29/kerajaan-tolong-bunyikan-siren-sekali-lagi-anak-dah-mula-main-telefon/).
+
+Jika anda mahu tahu cara menerangkan siren amaran kepada anak supaya mereka tidak takut, saya pernah menulis tentangnya dalam artikel [ujian siren amaran kecemasan 29 November](ujian-siren-amaran-kecemasan-29-november.html).
+
+### Kenapa cuti sekolah menjadi ujian sebenar
+
+Cuti akhir persekolahan 2026 bermula 4 Disember untuk Kumpulan A (Kedah, Kelantan dan Terengganu) dan 5 Disember untuk negeri lain, dan sekolah dibuka semula pada 4 Januari 2027, berdasarkan [Kalendar Akademik KPM 2026](https://jiaozong.org.my/v3/images/stories/new/2025/dec/SS-KPM-Bil.-3-2025-Kalendar-Akademik-2026-1.pdf). Hampir sebulan tanpa rutin sekolah bermaksud banyak masa kosong. Masa kosong itulah yang paling mudah diisi dengan skrin.
+
+Daripada pengalaman saya, kebanyakan kanak-kanak sebenarnya bukan ketagih telefon semata-mata. Mereka bosan, dan telefon ialah benda paling mudah dicapai. Jadi strategi yang lebih berkesan bukan merampas telefon, tetapi mengisi masa mereka terlebih dahulu.
+
+### Garis panduan masa skrin mengikut umur
+
+Pertubuhan Kesihatan Sedunia (WHO) mengesyorkan supaya bayi di bawah umur satu tahun tidak didedahkan kepada skrin, manakala kanak-kanak berumur dua hingga empat tahun tidak melebihi satu jam sehari, seperti dilaporkan [PBS NewsHour](https://www.pbs.org/newshour/health/un-recommends-no-screen-time-for-babies-only-1-hour-for-kids-under-5). Untuk anak yang lebih besar, tiada angka tunggal yang sesuai untuk semua keluarga. Yang lebih penting ialah skrin tidak mengambil alih masa tidur, bermain, bergerak dan berbual bersama keluarga.
+
+### 6 cara praktikal kawal masa skrin semasa cuti
+
+1. **Buat jadual ringkas bersama anak.** Tidak perlu terperinci seperti jadual kem. Cukup dengan pembahagian pagi, tengah hari dan petang. Apabila anak sendiri terlibat menyusun jadual, mereka kurang melawan kerana merasakan pendapat mereka didengar. Ini sangat ketara pada murid sekolah rendah.
+
+2. **Tetapkan waktu skrin yang tetap.** Contohnya satu jam selepas Zohor dan satu jam pada waktu malam. Waktu yang konsisten lebih mudah dipatuhi berbanding had yang berubah-ubah mengikut mood kita.
+
+3. **Sediakan "tempat parkir" telefon.** Pilih satu tempat di ruang tamu untuk semua telefon dan tablet apabila waktu skrin tamat. Elakkan peranti dibawa masuk ke bilik tidur. Pada minggu pertama anak mungkin merungut, tetapi biasanya mereka akan menyesuaikan diri.
+
+4. **Sediakan aktiviti yang lebih menarik daripada skrin.** Aktiviti tidak perlu mahal. Blok binaan, kertas lukisan, memasak bersama, menyiram pokok atau berbasikal pada waktu petang sudah memadai. Untuk anak kecil, mereka mahu kita turut serta. Lima belas minit bermain bersama mereka lebih berkesan daripada sejam memberi nasihat.
+
+5. **Jadi contoh di rumah.** Anak belajar lebih banyak daripada apa yang mereka lihat berbanding apa yang mereka dengar. Jika kita makan sambil menatal telefon, anak akan menganggapnya biasa. Saya sendiri cuba meletakkan telefon di tempat parkir yang sama semasa makan dan sebelum tidur. Ia tidak mudah, tetapi ia memberi isyarat yang jelas kepada anak.
+
+6. **Pilih kandungan dan tonton bersama sekali sekala.** Apabila anak menggunakan skrin, pastikan kandungannya sesuai dengan umur. Sekali sekala, duduk dan tonton bersama, kemudian tanya apa yang berlaku dalam cerita itu. Dengan cara ini, masa skrin boleh menjadi masa berbual dan mengeratkan hubungan.
+
+### Tanda anak mungkin terlalu lama di depan skrin
+
+Perhatikan perubahan seperti anak sukar tidur, cepat marah apabila peranti diambil, hilang minat pada aktiviti yang dahulu disukai, atau kurang bergerak sepanjang hari. Tanda-tanda ini tidak semestinya bermakna masalah besar, tetapi ia isyarat untuk kita melaraskan rutin. Jika kebimbangan berterusan, berbincanglah dengan doktor atau kaunselor.
+
+### Soalan lazim
+
+**Berapa lama masa skrin yang sesuai untuk anak semasa cuti sekolah?** Untuk anak berumur dua hingga empat tahun, WHO mengesyorkan tidak lebih satu jam sehari. Untuk anak lebih besar, tetapkan had yang konsisten dan pastikan skrin tidak mengganggu tidur, makan dan aktiviti fizikal.
+
+**Patutkah saya rampas telefon anak sepanjang cuti?** Larangan sepenuhnya biasanya mencetuskan pertelingkahan dan sukar dikekalkan. Had masa yang jelas, tempat simpan peranti dan aktiviti gantian lebih mudah diteruskan sepanjang cuti.
+
+**Bagaimana jika saya bekerja dan anak di rumah bersama pengasuh atau datuk nenek?** Kongsikan jadual dan peraturan skrin yang sama dengan penjaga, dan sediakan bahan aktiviti ringkas di rumah. Konsistensi antara penjaga membantu anak menerima peraturan dengan lebih mudah.
+
+### Penutup
+
+Gurauan tentang siren MySiren mungkin kelakar, tetapi ia mengingatkan kita bahawa anak-anak memerlukan sesuatu yang lebih menarik daripada skrin, dan sering kali perkara itu ialah masa kita sendiri. Mulakan dengan satu perubahan kecil minggu ini sebelum cuti bermula. Kongsikan artikel ini dengan ibu bapa lain yang sedang merancang cuti sekolah anak-anak.
+
+Sumber: [The Star](https://www.thestar.com.my/tech/tech-news/2026/11/23/malaysia039s-early-warning-system-now-called-mysiren-nationwide-test-on-nov-29), [Media Selangor](https://mediaselangor.com/ms/2026/11/409813), [Kosmo](https://www.kosmo.com.my/2026/11/29/video-satu-dewan-konvokesyen-berbunyi-mysiren/), [Kosmo](https://www.kosmo.com.my/2026/11/29/kerajaan-tolong-bunyikan-siren-sekali-lagi-anak-dah-mula-main-telefon/), [Kalendar Akademik KPM 2026](https://jiaozong.org.my/v3/images/stories/new/2025/dec/SS-KPM-Bil.-3-2025-Kalendar-Akademik-2026-1.pdf), [PBS NewsHour](https://www.pbs.org/newshour/health/un-recommends-no-screen-time-for-babies-only-1-hour-for-kids-under-5)
+
+## Artikel 14: Banjir Kilat di Kulim: Bahaya Anak Bermain Air Banjir dan 6 Langkah Keselamatan untuk Keluarga
+
+**Meta description:** Hujan lebat empat jam mencetuskan banjir kilat di Kulim dan 79 mangsa dipindahkan. Ini bahaya anak bermain air banjir dan langkah keselamatan untuk keluarga.
+
+**Keyword sekunder:** banjir kilat Kulim, bahaya main air banjir, keselamatan kanak-kanak semasa banjir, persediaan banjir di rumah, amaran cuaca MetMalaysia
+
+Banjir kilat boleh berlaku dalam masa beberapa jam sahaja, dan bahaya anak bermain air banjir sering dipandang ringan oleh ramai ibu bapa. Pada 29 November lalu, hujan lebat yang turun sejak petang mencetuskan banjir kilat di Kulim, Kedah, sehingga 79 mangsa terpaksa dipindahkan ke pusat pemindahan sementara (PPS). Ini bukan di pantai timur, tetapi di kawasan yang ramai antara kita tidak sangka akan terjejas.
+
+Sebagai bapa yang setiap hari bersama kanak-kanak, perkara yang paling saya bimbangkan bukan sekadar air yang naik. Saya bimbang dengan satu tabiat yang hampir semua kanak-kanak ada apabila air bertakung di depan rumah, iaitu bermain air banjir.
+
+### Apa yang berlaku di Kulim
+
+Menurut [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/11/1736029/hujan-lebat-4-jam-cetus-banjir-di-kulim-79-dipindahkan), hujan lebat selama kira-kira empat jam mencetuskan banjir di Kulim dan 79 mangsa dipindahkan. [Kosmo](https://www.kosmo.com.my/2026/11/29/hujan-lebat-sejak-pukul-3-petang-79-mangsa-dipindah-ke-pps/) melaporkan hujan lebat turun sejak pukul 3 petang sebelum mangsa dipindahkan ke PPS. Laporan yang sama turut disiarkan oleh [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/11/1442475/79-mangsa-banjir-di-kulim-ditempatkan-di-pps) dan [NST](https://www.nst.com.my/news/regional/2026/11/1588690/flash-floods-displace-79-people-kulim).
+
+Kejadian ini berlaku ketika musim tengkujuh. Monsun Timur Laut 2026/2027 bermula 27 Oktober dan dijangka berterusan hingga Mac 2027, dengan beberapa episod hujan lebat berterusan dijangka antara November dan Januari, seperti dilaporkan [NST](https://www.nst.com.my/amp/news/nation/2026/10/1562066/northeast-monsoon-begin-oct-27-bringing-3-5-episodes-heavy-rain). Cuti sekolah akhir tahun yang bermula awal Disember bermakna lebih ramai kanak-kanak berada di rumah sepanjang hari ketika hujan lebat.
+
+### Kenapa air banjir berbahaya untuk kanak-kanak
+
+Bagi kanak-kanak, air yang bertakung di depan rumah kelihatan seperti kolam percuma. Namun air banjir biasanya keruh, dan di bawahnya kita tidak dapat melihat longkang, lubang, kayu, kaca atau besi tajam. Arus di longkang dan parit boleh menjadi kuat walaupun permukaan air nampak tenang, dan ia cukup untuk menarik kanak-kanak kecil.
+
+Air banjir juga boleh bercampur dengan sisa kumbahan, sampah dan bahan kimia. Kanak-kanak yang bermain dan tertelan air ini berisiko mendapat jangkitan. Selain itu, wayar atau soket elektrik yang tenggelam boleh menyebabkan renjatan elektrik.
+
+### 6 langkah keselamatan untuk keluarga
+
+1. **Terangkan kepada anak sebelum hujan lebat datang.** Beritahu anak bahawa air banjir bukan tempat bermain, walau cetek mana sekalipun. Terangkan sebabnya dengan bahasa yang mudah. Kanak-kanak lebih mendengar apabila mereka faham sebabnya, bukan apabila kita hanya menjerit "jangan".
+
+2. **Tutup suis utama elektrik apabila air mula masuk.** Lakukan hanya jika anda masih boleh sampai ke papan suis dengan selamat tanpa menyentuh air. Kemudian bawa anak-anak ke tempat yang lebih tinggi dahulu. Barang boleh diselamatkan kemudian.
+
+3. **Simpan dokumen penting dalam fail kalis air.** Sijil kelahiran, kad pengenalan, buku rekod kesihatan anak dan dokumen insurans patut disimpan dalam satu fail kalis air di rak tinggi. Apabila perlu berpindah, fail ini boleh terus dicapai. Senarai barang lain untuk bayi dan anak kecil ada dalam artikel [beg kecemasan banjir untuk bayi dan anak kecil](senarai-beg-kecemasan-banjir-bayi-anak-kecil.html).
+
+4. **Ajar anak menghafal nombor telefon.** Pastikan anak tahu sekurang-kurangnya satu nombor telefon ibu atau bapa, serta nombor kecemasan 999. Untuk anak kecil yang belum boleh menghafal, tulis nombor itu pada kertas dan simpan dalam poket pakaian mereka semasa musim banjir. Jika terpisah semasa pemindahan, anak lebih mudah dijejak.
+
+5. **Pantau amaran cuaca secara berkala.** Semak amaran hujan lebat daripada Jabatan Meteorologi Malaysia (MetMalaysia), terutamanya jika rumah anda berhampiran sungai atau di kawasan rendah. Banjir kilat sering berlaku selepas hujan lebat yang berterusan beberapa jam pada waktu petang.
+
+6. **Berpindah awal apabila diarahkan.** Jangan tunggu air mencecah paras lutut baru mahu bergerak. Membawa anak kecil dalam air yang semakin dalam jauh lebih sukar dan berbahaya. Apabila pihak berkuasa mengeluarkan arahan pindah, ikutlah segera.
+
+### Selepas air surut
+
+Bahaya tidak berakhir sebaik sahaja air surut. Lumpur dan sisa banjir boleh mengandungi kuman dan objek tajam. Jangan benarkan anak bermain di kawasan yang masih berlumpur, dan pastikan mereka memakai kasut. Bersihkan mainan dan permukaan yang terkena air banjir sebelum digunakan semula. Jika anak demam, cirit-birit atau ada luka yang bengkak selepas terdedah kepada air banjir, dapatkan rawatan di klinik.
+
+### Soalan lazim
+
+**Adakah selamat jika anak bermain dalam air banjir yang cetek?** Tidak. Air banjir yang cetek masih boleh menyembunyikan longkang terbuka, objek tajam dan arus yang kuat, selain berisiko mengandungi kuman dan sisa kumbahan.
+
+**Apa yang perlu dilakukan dahulu apabila air mula masuk ke rumah?** Bawa anak-anak ke tempat tinggi, tutup suis utama elektrik jika selamat, ambil fail dokumen penting dan bersedia untuk berpindah jika air terus naik atau ada arahan pihak berkuasa.
+
+**Bagaimana mengetahui jika banjir kilat akan berlaku di kawasan saya?** Pantau amaran hujan lebat MetMalaysia dan maklumat daripada pihak berkuasa tempatan. Jika hujan lebat berterusan beberapa jam di kawasan rendah atau berhampiran sungai, bersedialah lebih awal.
+
+### Penutup
+
+Banjir kilat di Kulim mengingatkan kita bahawa banjir tidak hanya berlaku di pantai timur dan boleh datang dalam masa beberapa jam. Perbualan ringkas dengan anak hari ini tentang bahaya air banjir mungkin menyelamatkan nyawa esok. Semoga semua mangsa banjir dipermudahkan urusan. Kongsikan artikel ini dengan keluarga yang tinggal di kawasan mudah banjir.
+
+Sumber: [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/11/1736029/hujan-lebat-4-jam-cetus-banjir-di-kulim-79-dipindahkan), [Kosmo](https://www.kosmo.com.my/2026/11/29/hujan-lebat-sejak-pukul-3-petang-79-mangsa-dipindah-ke-pps/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/11/1442475/79-mangsa-banjir-di-kulim-ditempatkan-di-pps), [NST](https://www.nst.com.my/news/regional/2026/11/1588690/flash-floods-displace-79-people-kulim), [NST](https://www.nst.com.my/amp/news/nation/2026/10/1562066/northeast-monsoon-begin-oct-27-bringing-3-5-episodes-heavy-rain)
