@@ -1000,3 +1000,127 @@ Bahaya tidak berakhir sebaik sahaja air surut. Lumpur dan sisa banjir boleh meng
 Banjir kilat di Kulim mengingatkan kita bahawa banjir tidak hanya berlaku di pantai timur dan boleh datang dalam masa beberapa jam. Perbualan ringkas dengan anak hari ini tentang bahaya air banjir mungkin menyelamatkan nyawa esok. Semoga semua mangsa banjir dipermudahkan urusan. Kongsikan artikel ini dengan keluarga yang tinggal di kawasan mudah banjir.
 
 Sumber: [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/11/1736029/hujan-lebat-4-jam-cetus-banjir-di-kulim-79-dipindahkan), [Kosmo](https://www.kosmo.com.my/2026/11/29/hujan-lebat-sejak-pukul-3-petang-79-mangsa-dipindah-ke-pps/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/11/1442475/79-mangsa-banjir-di-kulim-ditempatkan-di-pps), [NST](https://www.nst.com.my/news/regional/2026/11/1588690/flash-floods-displace-79-people-kulim), [NST](https://www.nst.com.my/amp/news/nation/2026/10/1562066/northeast-monsoon-begin-oct-27-bringing-3-5-episodes-heavy-rain)
+
+## Artikel 15: Kontroversi Lumba Jalan Kaki Bawah 9 Tahun: Cara Ibu Bapa Bantu Anak Hadapi Keputusan yang Tidak Adil
+
+**Meta description:** Kontroversi lumba jalan kaki bawah 9 tahun menyebabkan ketua hakim digantung tugas. Ini cara ibu bapa membantu anak menghadapi keputusan yang tidak adil.
+
+**Keyword sekunder:** lumba jalan kaki bawah 9 tahun, ketua hakim digantung tugas FTAA, anak kalah pertandingan, sukan kanak-kanak, sikap sportsmanship
+
+Kontroversi lumba jalan kaki bawah 9 tahun yang tular minggu ini membuka mata ramai ibu bapa tentang satu perkara yang jarang kita bincangkan, iaitu bagaimana membantu anak menghadapi keputusan yang terasa tidak adil. Video acara itu ditonton jutaan kali di media sosial, dan pada 30 November, ketua hakim lumba jalan kaki acara tersebut digantung tugas sementara siasatan dijalankan.
+
+Sebagai bapa yang setiap hari bekerja dengan kanak-kanak, perkara yang paling saya fikirkan bukan siapa yang sepatutnya menang. Saya lebih memikirkan apa yang dibawa pulang oleh kanak-kanak itu dalam hati mereka, dan bagaimana kita sebagai orang dewasa boleh membantu mereka melaluinya.
+
+### Apa yang berlaku dalam acara tersebut
+
+Menurut laporan [Free Malaysia Today](https://www.freemalaysiatoday.com/category/highlight/2026/11/30/chief-race-walking-judge-suspended-after-under-9-event-controversy) dan [Bernama](https://www.bernama.com/en/sports/news.php?id=2641801), insiden berlaku dalam acara lumba jalan kaki 800 meter perempuan bawah 9 tahun semasa Siri Ketiga Program Pembangunan Remaja (JDP) di Stadium Universiti Pertahanan Nasional Malaysia (UPNM), Kuala Lumpur, pada 14 November 2026.
+
+Seorang peserta didakwa tidak mengekalkan teknik lumba jalan kaki dan kelihatan berlari sebelum melepasi garisan penamat di tempat pertama. Ibu bapa seorang atlet membuat bantahan secara lisan pada hari yang sama. Jawatankuasa penganjur mengakui wujud kesilapan pengadilan oleh ketua hakim, namun keputusan asal dikekalkan.
+
+Isu ini kembali hangat apabila video acara tersebut tular. [Sinar Harian](https://www.sinarharian.com.my/article/806592/berita/sukan/menteri-kbs-desak-penjelasan-terbuka-isu-lumba-jalan-kaki-tular) melaporkan video itu meraih lebih 3.3 juta tontonan di Threads, dan Menteri Belia dan Sukan menggesa penganjur serta panel hakim memberikan penjelasan terbuka kepada atlet dan ibu bapa.
+
+Pada 30 November, Persatuan Olahraga Wilayah Persekutuan (FTAA) mengadakan mesyuarat tergempar dan menggantung tugas ketua hakim lumba jalan kaki dengan serta-merta. FTAA menegaskan bahawa ia adalah langkah pentadbiran sementara, bukan dapatan salah laku. Siasatan rasmi diarahkan dan hasilnya dijangka dalam tempoh tujuh hari bekerja. FTAA juga meminta semua pihak tidak menyalahkan atau mengkritik atlet muda secara peribadi.
+
+### Kanak-kanak bukan pihak yang patut dipersalahkan
+
+Seruan FTAA supaya orang ramai tidak mengecam atlet muda adalah sangat tepat. Semua peserta dalam acara itu berusia bawah sembilan tahun. Pada usia ini, kanak-kanak masih belajar teknik dan peraturan sukan. Tanggungjawab memastikan peraturan dipatuhi terletak pada pegawai teknikal dan penganjur, bukan pada kanak-kanak.
+
+Apabila orang dewasa mengecam seorang kanak-kanak di ruangan komen, kita sebenarnya sedang melukakan seorang lagi kanak-kanak. Kanak-kanak yang dikecam juga ada ibu bapa, ada rakan sekolah dan ada perasaan.
+
+### 6 cara membantu anak menghadapi keputusan yang tidak adil
+
+1. **Tenangkan diri sendiri dahulu.** Anak membaca wajah dan nada suara kita. Jika kita terus marah di hadapan mereka, mereka akan belajar bahawa kekecewaan mesti diluahkan dengan kemarahan. Tarik nafas, dan dahulukan perasaan anak.
+
+2. **Akui perasaan anak dan puji usahanya.** Peluk anak dan katakan sesuatu seperti, "Ayah nampak kamu berjalan dengan betul sampai ke garisan penamat." Pujian terhadap usaha dan disiplin lebih bermakna daripada pingat, dan ia membina keyakinan diri jangka panjang.
+
+3. **Terangkan dengan jujur apabila anak sudah tenang.** Beritahu anak bahawa orang dewasa juga boleh melakukan kesilapan, dan kadangkala dunia tidak adil. Tekankan bahawa walaupun begitu, kita tetap bermain mengikut peraturan kerana itulah yang betul.
+
+4. **Gunakan saluran bantahan yang betul.** Jika anda yakin berlaku kesilapan, ikut prosedur bantahan penganjur. Catat masa kejadian dan simpan rakaman jika ada. Dalam kes ini, ibu bapa membuat bantahan pada hari yang sama, dan akhirnya tindakan diambil.
+
+5. **Elakkan menyerang sesiapa di media sosial.** Anak memerhatikan cara kita menangani masalah. Menyerang hakim, penganjur atau peserta lain secara terbuka mengajar anak bahawa kemarahan di khalayak ramai adalah jalan penyelesaian.
+
+6. **Jangan biarkan satu kejadian memadamkan minat anak.** Tanya anak sama ada dia masih mahu bertanding lagi. Jika ya, teruskan sokongan. Pingat boleh dikejar semula, tetapi semangat yang patah lebih sukar dipulihkan.
+
+### Pelajaran tentang integriti untuk keluarga
+
+Kejadian ini juga peluang untuk berbincang tentang integriti di rumah. Tanya anak, apa yang mereka akan lakukan jika mereka tahu boleh menang dengan melanggar peraturan tanpa disedari sesiapa. Jawapan mereka akan memberi gambaran tentang nilai yang sedang terbentuk.
+
+Elakkan mesej seperti "tidak mengapa langgar sedikit asalkan menang". Mesej ini mungkin kelihatan kecil dalam acara sukan sekolah, tetapi ia membentuk cara anak membuat keputusan apabila dewasa nanti, sama ada dalam peperiksaan, pekerjaan atau kehidupan.
+
+### Soalan lazim
+
+**Apakah peraturan asas lumba jalan kaki?** Secara asas, sekurang-kurangnya satu kaki mesti kelihatan menyentuh tanah pada setiap masa, dan kaki hadapan mesti lurus dari saat menyentuh tanah sehingga berada dalam kedudukan menegak. Pelanggaran teknik ini dinilai oleh hakim di sepanjang laluan.
+
+**Apa yang patut dilakukan jika anak rasa dianiaya dalam pertandingan?** Tenangkan anak, dengar perasaannya, kemudian buat bantahan melalui saluran rasmi penganjur dengan bukti seperti catatan masa dan rakaman. Elakkan membawa isu itu ke media sosial dengan cara yang menyerang individu.
+
+**Bagaimana jika anak tidak mahu bertanding lagi selepas kejadian seperti ini?** Beri anak masa. Jangan memaksa, tetapi ingatkan dia tentang perkara yang dia suka tentang sukan itu. Jika dia bersedia, temani dia dalam pertandingan seterusnya supaya dia rasa disokong.
+
+### Penutup
+
+Kontroversi lumba jalan kaki bawah 9 tahun ini mengingatkan kita bahawa kanak-kanak memerlukan orang dewasa yang adil, tenang dan menjadi contoh. Keputusan siasatan akan menentukan langkah seterusnya, tetapi sebagai ibu bapa, cara kita bertindak hari ini yang akan diingati oleh anak. Kongsikan artikel ini dengan keluarga dan rakan yang anak-anaknya aktif dalam sukan sekolah.
+
+Sumber: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/highlight/2026/11/30/chief-race-walking-judge-suspended-after-under-9-event-controversy), [Bernama](https://www.bernama.com/en/sports/news.php?id=2641801), [Sinar Harian](https://www.sinarharian.com.my/article/806592/berita/sukan/menteri-kbs-desak-penjelasan-terbuka-isu-lumba-jalan-kaki-tular)
+
+## Artikel 16: Elaun Pasca Cuti Bersalin (EPCB): 80% Gaji Hingga 30 Hari, Siapa Layak dan Apa Ibu Bapa Perlu Tahu
+
+**Meta description:** Elaun Pasca Cuti Bersalin memberi 80% gaji hingga 30 hari selepas cuti bersalin. Ketahui syarat kelayakan, cara tuntutan dan status RUU di Parlimen.
+
+**Keyword sekunder:** EPCB PERKESO, cuti bersalin 98 hari, Sistem Insurans Pekerjaan, ibu bekerja selepas bersalin, pindaan Akta 800
+
+Elaun Pasca Cuti Bersalin (EPCB) ialah berita baik untuk ibu bekerja yang memerlukan masa tambahan untuk pulih selepas bersalin atau menjaga bayi yang kurang sihat. Pada 30 November 2026, rang undang-undang yang memperkenalkan elaun ini dibentang untuk bacaan kali pertama di Dewan Rakyat. Jika diluluskan, wanita yang layak boleh menerima 80 peratus gaji bulanan andaian untuk tempoh sehingga 30 hari.
+
+Sebagai bapa yang setiap hari bersama kanak-kanak, saya tahu minggu-minggu awal selepas bersalin bukan mudah. Ada ibu yang lambat pulih, ada bayi yang perlu dirawat di hospital, sedangkan cuti bersalin sudah tamat. Namun sebelum kita teruja, ada beberapa perkara penting yang perlu difahami.
+
+### Apa yang dibentang di Parlimen
+
+Menurut laporan [Malay Mail](https://www.malaymail.com/news/malaysia/2026/11/30/two-bills-to-extend-social-security-to-malaysians-working-in-singapore-introduce-post-maternity-allowance-tabled/245408) yang memetik Bernama, Rang Undang-Undang Sistem Insurans Pekerjaan dan Perkhidmatan Pekerjaan (Pindaan) (No. 2) 2026 dibentang untuk bacaan kali pertama oleh Timbalan Menteri Sumber Manusia. Pindaan ini melibatkan Akta Sistem Insurans Pekerjaan 2017 (Akta 800). Bacaan kali kedua dijangka dibuat dalam sidang Dewan Rakyat yang sedang berlangsung.
+
+Inisiatif ini diumumkan oleh Perdana Menteri sempena Hari Pekerja pada Mei lalu. [Kosmo](https://www.kosmo.com.my/2026/05/02/elaun-pasca-cuti-bersalin-tidak-jejaskan-majikan-bela-ibu-bekerja-perkeso/) melaporkan EPCB dijangka memberi manfaat kepada lebih 132,000 pekerja wanita, dan PERKESO menyatakan ia tidak memberi kesan kewangan langsung kepada majikan.
+
+Perlu diingat, rang undang-undang ini masih di peringkat bacaan kali pertama. Ia belum diluluskan dan tarikh kuat kuasa belum diumumkan. Jadi, elaun ini belum boleh dituntut buat masa ini.
+
+### Siapa yang layak menerima EPCB
+
+Berdasarkan butiran yang dibentang, EPCB ditujukan kepada wanita yang diinsuranskan di bawah Sistem Insurans Pekerjaan (SIP). Syarat utamanya ialah:
+
+1. **Caruman mencukupi.** Pekerja perlu mempunyai sekurang-kurangnya 12 bulan caruman dalam tempoh 24 bulan berturut-turut sebelum cuti bersalin bermula.
+
+2. **Cuti tambahan diluluskan majikan.** Elaun ini untuk cuti tanpa gaji atau cuti sakit yang diluluskan majikan dan diambil sejurus selepas cuti bersalin tamat.
+
+3. **Tujuan pemulihan.** Cuti tambahan tersebut adalah untuk pemulihan lanjutan ibu atau bayi yang baru dilahirkan.
+
+### Berapa bayaran dan bagaimana menuntut
+
+Bayaran EPCB ialah 80 peratus daripada gaji bulanan andaian, dikira mengikut kadar harian, untuk tempoh maksimum 30 hari. Tuntutan perlu dikemukakan kepada PERKESO dalam tempoh 60 hari selepas pekerja kembali bekerja dengan majikan yang sama. Butiran akhir mungkin berubah apabila rang undang-undang ini diluluskan, jadi pantau pengumuman rasmi PERKESO.
+
+### Kenapa elaun ini penting untuk keluarga
+
+Cuti bersalin di Malaysia kini ialah 98 hari. Bagi kebanyakan ibu, tempoh ini mencukupi. Namun ada ibu yang mengalami komplikasi selepas bersalin, luka pembedahan yang lambat sembuh, atau bayi yang perlu dirawat lebih lama di hospital.
+
+Selama ini, ramai ibu terpaksa memilih antara berehat tanpa gaji atau kembali bekerja sebelum benar-benar pulih. Ada yang akhirnya berhenti kerja. EPCB bertujuan mengurangkan tekanan kewangan ini supaya ibu boleh pulih dengan tenang dan kekal dalam pasaran kerja.
+
+### 5 langkah persediaan untuk ibu bapa dari sekarang
+
+1. **Semak slip gaji.** Pastikan ada potongan caruman PERKESO dan SIP setiap bulan. Tanpa caruman, pekerja tidak akan memenuhi syarat kelayakan.
+
+2. **Semak rekod caruman.** Jika ragu-ragu, semak rekod caruman anda dengan PERKESO untuk memastikan majikan mencarum dengan betul.
+
+3. **Bincang awal dengan majikan.** Jika anda sedang mengandung, bincang pelan cuti dengan bahagian sumber manusia lebih awal, termasuk kemungkinan memerlukan cuti tambahan selepas bersalin.
+
+4. **Simpan dokumen perubatan.** Simpan surat doktor dan rekod rawatan ibu dan bayi. Dokumen ini lazimnya diperlukan untuk menyokong permohonan cuti sakit.
+
+5. **Rancang peranan suami di rumah.** Elaun ini membantu dari segi kewangan sahaja. Ibu yang sedang pulih juga memerlukan tidur yang cukup, makanan berkhasiat dan bantuan menjaga bayi pada waktu malam. Suami perlu bersedia mengambil alih lebih banyak tugas rumah tanpa menunggu diminta.
+
+### Soalan lazim
+
+**Bilakah Elaun Pasca Cuti Bersalin boleh dituntut?** Belum ada tarikh kuat kuasa. Rang undang-undang baru dibentang untuk bacaan kali pertama pada 30 November 2026 dan perlu melalui proses kelulusan Parlimen terlebih dahulu.
+
+**Adakah EPCB menggantikan cuti bersalin 98 hari?** Tidak. EPCB ialah elaun tambahan untuk cuti tanpa gaji atau cuti sakit yang diluluskan majikan dan diambil sejurus selepas cuti bersalin tamat.
+
+**Adakah majikan perlu membayar elaun ini?** Menurut PERKESO, EPCB dibiayai melalui sistem insurans pekerjaan dan tidak memberi kesan kewangan langsung kepada majikan. Namun cuti tambahan tersebut masih memerlukan kelulusan majikan.
+
+### Penutup
+
+Elaun Pasca Cuti Bersalin ialah langkah yang memberi ruang kepada ibu bekerja untuk pulih tanpa terlalu risau tentang gaji. Sementara menunggu ia diluluskan, pastikan caruman anda teratur dan rancang cuti bersama majikan serta pasangan lebih awal. Kongsikan artikel ini dengan keluarga dan rakan yang sedang mengandung atau baru bersalin.
+
+Sumber: [Malay Mail](https://www.malaymail.com/news/malaysia/2026/11/30/two-bills-to-extend-social-security-to-malaysians-working-in-singapore-introduce-post-maternity-allowance-tabled/245408), [Kosmo](https://www.kosmo.com.my/2026/05/02/elaun-pasca-cuti-bersalin-tidak-jejaskan-majikan-bela-ibu-bekerja-perkeso/), [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/cadangan-pengenalan-elaun-pasca-cuti-bersalin-sedang-diteliti/)
