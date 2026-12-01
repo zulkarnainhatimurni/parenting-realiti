@@ -1124,3 +1124,123 @@ Selama ini, ramai ibu terpaksa memilih antara berehat tanpa gaji atau kembali be
 Elaun Pasca Cuti Bersalin ialah langkah yang memberi ruang kepada ibu bekerja untuk pulih tanpa terlalu risau tentang gaji. Sementara menunggu ia diluluskan, pastikan caruman anda teratur dan rancang cuti bersama majikan serta pasangan lebih awal. Kongsikan artikel ini dengan keluarga dan rakan yang sedang mengandung atau baru bersalin.
 
 Sumber: [Malay Mail](https://www.malaymail.com/news/malaysia/2026/11/30/two-bills-to-extend-social-security-to-malaysians-working-in-singapore-introduce-post-maternity-allowance-tabled/245408), [Kosmo](https://www.kosmo.com.my/2026/05/02/elaun-pasca-cuti-bersalin-tidak-jejaskan-majikan-bela-ibu-bekerja-perkeso/), [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/cadangan-pengenalan-elaun-pasca-cuti-bersalin-sedang-diteliti/)
+
+## Artikel 17: Banjir Kilat Ketika Anak di Sekolah: 6 Langkah Ibu Bapa Bersedia Jika Anak Terkandas
+
+**Meta description:** Banjir kilat di Setia Alam menyebabkan murid terkandas di sekolah. Ini 6 langkah ibu bapa bersedia jika anak terkandas ketika banjir.
+
+**Keyword sekunder:** murid terkandas banjir, banjir kilat sekolah, pelan kecemasan keluarga, keselamatan anak musim hujan, SK Setia Alam banjir
+
+Banjir kilat ketika anak di sekolah ialah situasi yang jarang kita fikirkan sehingga ia benar-benar berlaku. Pada 1 Disember 2026, hujan lebat menyebabkan banjir kilat di beberapa kawasan di Shah Alam dan Klang. Murid dan guru di sebuah sekolah rendah di Setia Alam terkandas di dalam kawasan sekolah, dan pasukan bomba terpaksa membantu membawa mereka keluar.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, perkara pertama yang terlintas di fikiran saya ialah: bagaimana jika anak saya yang terkandas, sedangkan saya tersekat di pejabat atau di jalan raya? Artikel ini berkongsi apa yang berlaku dan langkah praktikal yang boleh ibu bapa sediakan dari sekarang.
+
+### Apa yang berlaku di Setia Alam
+
+[Berita Harian](https://bharian.com.my/berita/nasional/2026/12/1739230/ada-murid-sk-setia-alam-belum-pulang-akibat-banjir) melaporkan ada murid SK Setia Alam yang belum dapat pulang akibat banjir. [Harian Metro](https://hmetro.com.my/mutakhir/2026/12/1443265/bomba-usaha-selamatkan-20-murid-terperangkap-banjir-di-setia-alam) dan [Kosmo](https://www.kosmo.com.my/2026/12/01/banjir-sk-setia-alam-20-murid-dalam-proses-dibawa-keluar/) pula melaporkan bomba berusaha membawa keluar murid yang terperangkap di sekolah tersebut.
+
+[Kosmo](https://www.kosmo.com.my/2026/12/01/video-murid-cikgu-terkandas-banjir-makanan-jadi-pengalas-perut/) turut melaporkan bahawa murid dan guru yang terkandas berkongsi makanan yang ada sebagai pengalas perut sementara menunggu bantuan. Pada hari yang sama, [Berita Harian](https://bharian.com.my/berita/nasional/2026/12/1739173/enam-kanak-kanak-terperangkap-banjir-di-tampin) melaporkan enam kanak-kanak terperangkap dalam banjir di Tampin, Negeri Sembilan.
+
+Kejadian ini mengingatkan kita bahawa banjir kilat bukan hanya berlaku di pantai timur. Hujan lebat selama satu atau dua jam di kawasan bandar sudah cukup untuk menenggelamkan jalan dan memerangkap orang di dalam bangunan.
+
+### Kenapa ibu bapa tidak patut meredah air
+
+Naluri pertama mana-mana ibu bapa ialah memandu terus ke sekolah dan mengambil anak. Perasaan itu sangat difahami. Namun air banjir kilat bergerak laju, dan kita tidak dapat melihat longkang, lubang atau arus di bawah permukaan air.
+
+Jika ibu bapa pula terperangkap atau hanyut, pasukan penyelamat terpaksa membahagikan tenaga mereka. Pada masa yang sama, anak yang berada di sekolah sebenarnya masih dijaga oleh guru dan berada di bangunan yang lebih tinggi. Dalam kebanyakan keadaan, cara paling selamat ialah kekal berhubung dengan pihak sekolah dan mengikut arahan pihak berkuasa.
+
+### 6 langkah ibu bapa bersedia jika anak terkandas di sekolah
+
+1. **Kemas kini nombor telefon di rekod sekolah.** Ramai ibu bapa menukar nombor telefon tetapi terlupa memaklumkan sekolah. Ketika kecemasan, guru perlu menghubungi ibu bapa dengan cepat. Sertai juga kumpulan WhatsApp kelas dan simpan nombor pejabat sekolah dalam telefon.
+
+2. **Tetapkan orang dewasa sandaran.** Bincang dengan pasangan siapa yang akan mengambil anak jika kedua-dua ibu bapa berada jauh. Pilih datuk, nenek, jiran atau rakan yang tinggal berhampiran sekolah. Maklumkan nama orang tersebut kepada pihak sekolah lebih awal.
+
+3. **Beritahu anak siapa yang boleh mengambilnya.** Anak perlu tahu nama orang dewasa yang dibenarkan. Ini mengelakkan anak keliru atau mengikut orang yang tidak dikenali ketika suasana kelam-kabut.
+
+4. **Ajar satu peraturan mudah.** Apabila air naik, jangan bermain air dan jangan keluar dari pagar sekolah seorang diri. Duduk bersama guru sehingga ibu bapa atau orang dewasa yang dikenali datang. Kanak-kanak mudah teruja melihat air, dan di situlah bahayanya.
+
+5. **Sediakan bekalan kecil dalam beg sekolah.** Pakaian ganti, beg plastik untuk barang basah, biskut dan sebotol air tidak memakan banyak ruang. Apabila terkandas berjam-jam, benda kecil seperti ini sangat membantu anak berasa selesa.
+
+6. **Pantau amaran cuaca setiap pagi.** Semak amaran hujan lebat daripada MetMalaysia sebelum anak ke sekolah. Jika amaran dikeluarkan, rancang waktu mengambil anak lebih awal atau atur pengangkutan alternatif.
+
+### Bercakap dengan anak selepas kejadian
+
+Bagi kanak-kanak yang pernah terkandas, pengalaman itu boleh meninggalkan rasa takut. Ada yang menjadi risau setiap kali hujan turun, dan ada yang tidak mahu ke sekolah.
+
+Beri ruang kepada anak untuk bercerita. Tanya apa yang dia lihat dan apa yang dia rasa, kemudian dengar tanpa memotong. Puji anak kerana mengikut arahan guru. Jika rasa takut berlarutan lebih daripada beberapa minggu, bincang dengan guru kaunseling sekolah.
+
+### Soalan lazim
+
+**Patutkah saya terus ke sekolah apabila mendapat tahu sekolah dilanda banjir?** Hubungi pihak sekolah terlebih dahulu dan ikut arahan mereka. Jangan meredah air banjir kerana arus dan lubang di bawah air sukar dilihat, dan anak lebih selamat bersama guru di bangunan sekolah.
+
+**Apa yang patut ada dalam beg sekolah anak ketika musim hujan?** Pakaian ganti, beg plastik, makanan ringan yang tahan lama dan sebotol air. Bagi anak yang lebih besar, kad kecil berisi nombor telefon ibu bapa dan orang dewasa sandaran juga berguna.
+
+**Bagaimana memilih orang dewasa sandaran untuk mengambil anak?** Pilih seseorang yang anak kenal dan percaya, tinggal atau bekerja berhampiran sekolah, serta mudah dihubungi. Maklumkan nama orang itu kepada sekolah dan kepada anak sendiri.
+
+### Penutup
+
+Kita tidak dapat mengawal hujan, tetapi kita boleh mengawal sejauh mana kita bersedia. Pelan ringkas yang dibincangkan hari ini akan memudahkan semua orang apabila kecemasan berlaku. Semoga semua murid dan guru yang terjejas selamat. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak bersekolah.
+
+Sumber: [Berita Harian](https://bharian.com.my/berita/nasional/2026/12/1739230/ada-murid-sk-setia-alam-belum-pulang-akibat-banjir), [Harian Metro](https://hmetro.com.my/mutakhir/2026/12/1443265/bomba-usaha-selamatkan-20-murid-terperangkap-banjir-di-setia-alam), [Kosmo](https://www.kosmo.com.my/2026/12/01/banjir-sk-setia-alam-20-murid-dalam-proses-dibawa-keluar/), [Kosmo](https://www.kosmo.com.my/2026/12/01/video-murid-cikgu-terkandas-banjir-makanan-jadi-pengalas-perut/), [Berita Harian](https://bharian.com.my/berita/nasional/2026/12/1739173/enam-kanak-kanak-terperangkap-banjir-di-tampin)
+
+## Artikel 18: Cara Melatih Anak Berani Bercakap: 6 Tips Ibu Bapa Selepas Kisah Murid 10 Tahun Berhujah di Parlimen
+
+**Meta description:** Murid 10 tahun petah berhujah di Parlimen. Ini 6 cara ibu bapa melatih anak berani bercakap dan yakin diri bermula di rumah.
+
+**Keyword sekunder:** anak pemalu, yakin diri kanak-kanak, kemahiran komunikasi anak, anak berani bercakap depan orang, aktiviti cuti sekolah
+
+Cara melatih anak berani bercakap menjadi topik hangat dalam kalangan ibu bapa minggu ini. Sebuah video seorang murid berusia 10 tahun yang berhujah dengan tenang dan petah dalam satu sesi di Parlimen tular di media sosial, dan dia mendapat pujian daripada pemimpin negara.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya kagum melihat keyakinan murid tersebut. Pada masa yang sama, saya terfikir tentang ramai anak yang untuk memesan minuman di kaunter pun berasa malu. Berani bercakap sebenarnya bukan sekadar bakat semula jadi. Ia kemahiran yang boleh dipupuk di rumah sedikit demi sedikit.
+
+### Apa yang tular
+
+[Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443071/usia-10-tahun-nik-ziyad-petah-berbahas-bak-wakil-rakyat-di-parlimen) melaporkan murid berusia 10 tahun itu petah berbahas seperti wakil rakyat ketika berada di Parlimen. [Sinar Harian](https://www.sinarharian.com.my/article/806646/berita/nasional/luar-biasa---anwar-syed-saddiq-puji-kepetahan-murid-tahun-empat-berhujah-di-parlimen) pula melaporkan kepetahan murid Tahun Empat itu dipuji sebagai luar biasa.
+
+Reaksi warganet kebanyakannya positif. Ramai ibu bapa mula bertanya bagaimana seorang kanak-kanak boleh seyakin itu, dan apa yang boleh mereka lakukan untuk anak sendiri.
+
+### Kenapa ada anak yang berani dan ada yang malu
+
+Setiap anak dilahirkan dengan perangai yang berbeza. Ada yang suka bercakap sejak kecil, dan ada yang lebih suka memerhati dahulu. Kedua-duanya normal.
+
+Namun keyakinan bercakap banyak dipengaruhi oleh pengalaman. Anak yang sering diberi peluang bercakap, didengar dan tidak diperlekeh biasanya lebih berani bersuara. Anak yang selalu dipotong cakapnya, ditegur di depan orang atau dilabel pemalu pula cenderung untuk menarik diri.
+
+### 6 cara melatih anak berani bercakap
+
+1. **Bina tabiat berbual di rumah.** Gunakan waktu makan malam untuk bertanya soalan terbuka, bukan soalan yang hanya dijawab ya atau tidak. Contohnya, "Apa perkara paling lucu yang berlaku di sekolah hari ini?" Kemudian dengar sehingga habis tanpa memotong atau membetulkan cara dia bercakap.
+
+2. **Beri tugasan kecil di luar rumah.** Biarkan anak membayar di kaunter, bertanya harga di kedai atau memesan minuman sendiri di kedai makan. Pada mulanya dia mungkin malu, jadi berdiri sahaja di sebelahnya. Keyakinan datang daripada pengalaman kecil yang berulang.
+
+3. **Jangan label anak di depan orang lain.** Ayat seperti "Dia ini pemalu sikit" mungkin bertujuan membantu, tetapi anak mendengar dan mempercayainya. Lebih baik beri anak masa untuk menyesuaikan diri tanpa sebarang label.
+
+4. **Hargai pendapat anak walaupun berbeza.** Apabila anak memberi pendapat yang tidak sama dengan kita, jangan terus menolaknya. Tanya, "Kenapa kamu rasa begitu?" Anak yang berani berhujah biasanya datang daripada rumah yang mendengar pendapatnya, walaupun tidak semua permintaannya dipenuhi.
+
+5. **Galakkan aktiviti yang melibatkan bercakap di depan orang.** Bercerita, pidato, bahas, nasyid dan teater sekolah memberi peluang anak berlatih dalam suasana yang selamat. Cuti sekolah ialah masa yang sesuai untuk mencari program di perpustakaan, masjid atau pusat komuniti berhampiran.
+
+6. **Puji usaha, bukan hanya keputusan.** Apabila anak berani bercakap, walaupun tersekat-sekat, puji keberaniannya. Tidak perlu menang pertandingan. Yang penting dia rasa dia pernah mencuba dan berjaya melaluinya.
+
+### Ibu bapa ialah contoh pertama
+
+Anak belajar cara bercakap dengan memerhati kita. Jika kita bercakap dengan sopan kepada juruwang, berani bertanya apabila tidak faham, dan mendengar ketika orang lain bercakap, anak akan meniru tingkah laku itu.
+
+Cuba libatkan anak dalam perbualan keluarga, contohnya ketika merancang percutian atau memilih menu makan malam. Apabila anak rasa pendapatnya dikira, dia akan lebih berani menyuarakannya di luar rumah.
+
+### Bagaimana jika anak memang pendiam
+
+Tidak semua anak akan menjadi pendebat, dan itu tidak mengapa. Ada anak yang pendiam tetapi yakin dengan dirinya. Matlamat kita bukan mengubah personaliti anak, tetapi memastikan apabila dia perlu bersuara, dia tidak takut.
+
+Namun jika anak terlalu takut bercakap sehingga tidak mahu bercakap langsung di sekolah atau dengan orang luar untuk tempoh yang lama, bincang dengan guru atau pakar kanak-kanak. Bantuan awal memudahkan anak.
+
+### Soalan lazim
+
+**Pada umur berapa anak boleh mula dilatih bercakap di depan orang?** Latihan boleh bermula seawal usia prasekolah melalui aktiviti mudah seperti bercerita kepada keluarga atau menyanyi bersama. Mulakan dalam suasana yang selesa dan tingkatkan sedikit demi sedikit.
+
+**Adakah memaksa anak bercakap di depan orang akan membantu?** Paksaan biasanya membuatkan anak lebih takut. Lebih berkesan jika ibu bapa memberi peluang kecil secara berulang, berdiri di sisi anak dan memuji setiap percubaannya.
+
+**Apakah aktiviti cuti sekolah yang sesuai untuk membina keyakinan anak?** Kelas bercerita, pidato, teater kanak-kanak, nasyid atau program komuniti di perpustakaan dan masjid. Pilih aktiviti yang anak minati supaya dia seronok mengambil bahagian.
+
+### Penutup
+
+Kisah murid 10 tahun ini mengingatkan kita bahawa kanak-kanak mampu melakukan perkara luar biasa apabila diberi peluang dan sokongan. Keyakinan bermula di rumah, melalui perbualan harian dan pengalaman kecil. Kongsikan artikel ini dengan keluarga dan rakan, dan cuba satu tips mulai malam ini.
+
+Sumber: [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443071/usia-10-tahun-nik-ziyad-petah-berbahas-bak-wakil-rakyat-di-parlimen), [Sinar Harian](https://www.sinarharian.com.my/article/806646/berita/nasional/luar-biasa---anwar-syed-saddiq-puji-kepetahan-murid-tahun-empat-berhujah-di-parlimen)

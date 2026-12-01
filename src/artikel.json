@@ -104,6 +104,20 @@
       "topic": "Makanan & kesihatan",
       "short": "Elaun pasca cuti bersalin EPCB",
       "publish_at": "2026-12-01T17:12:00+08:00"
+    },
+    {
+      "slug": "banjir-kilat-anak-terkandas-di-sekolah",
+      "date": "2026-12-02",
+      "topic": "Kecemasan",
+      "short": "Anak terkandas banjir di sekolah",
+      "publish_at": "2026-12-02T12:40:00+08:00"
+    },
+    {
+      "slug": "cara-melatih-anak-berani-bercakap",
+      "date": "2026-12-02",
+      "topic": "Pendidikan",
+      "short": "Latih anak berani bercakap",
+      "publish_at": "2026-12-02T22:34:00+08:00"
     }
   ]
 }
