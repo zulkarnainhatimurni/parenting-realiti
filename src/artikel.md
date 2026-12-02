@@ -1244,3 +1244,125 @@ Namun jika anak terlalu takut bercakap sehingga tidak mahu bercakap langsung di 
 Kisah murid 10 tahun ini mengingatkan kita bahawa kanak-kanak mampu melakukan perkara luar biasa apabila diberi peluang dan sokongan. Keyakinan bermula di rumah, melalui perbualan harian dan pengalaman kecil. Kongsikan artikel ini dengan keluarga dan rakan, dan cuba satu tips mulai malam ini.
 
 Sumber: [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443071/usia-10-tahun-nik-ziyad-petah-berbahas-bak-wakil-rakyat-di-parlimen), [Sinar Harian](https://www.sinarharian.com.my/article/806646/berita/nasional/luar-biasa---anwar-syed-saddiq-puji-kepetahan-murid-tahun-empat-berhujah-di-parlimen)
+
+## Artikel 19: Kertas SPM 2026 Bocor dan Calon Perlu Duduki Semula: 6 Cara Ibu Bapa Menyokong Anak
+
+**Meta description:** Kertas SPM 2026 bocor dan calon perlu duduki semula pada Januari 2027. Ini 6 cara ibu bapa menyokong emosi dan persediaan anak.
+
+**Keyword sekunder:** SPM 2026 duduki semula, tekanan peperiksaan anak, sokong anak SPM, jadual SPM Januari 2027, emosi remaja
+
+Isu kertas SPM bocor menggemparkan ibu bapa dan calon minggu ini. Lembaga Peperiksaan telah mengesahkan kebocoran beberapa kertas soalan SPM 2026, dan calon yang terlibat perlu menduduki semula kertas tersebut pada bulan Januari 2027.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, perkara pertama yang saya fikirkan bukanlah jadual peperiksaan. Saya terfikir tentang perasaan anak-anak yang sudah belajar bersungguh-sungguh, sudah berasa lega selepas menjawab, dan kini perlu mengulanginya. Bagi mereka, ini bukan sekadar perubahan tarikh. Ia beban emosi yang nyata.
+
+### Apa yang berlaku
+
+Menurut laporan [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1740591/soalan-spm-bocor-calon-perlu-duduki-semula-5-kertas-terkesan-3-lagi), lima kertas yang terkesan perlu diduduki semula, manakala tiga kertas lagi ditangguhkan. [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443667/kertas-spm-bocor-calon-terjejas-duduki-semula-peperiksaan-11-hingga-21) dan [Buletin TV3](https://www.buletintv3.my/nasional/kertas-spm-bocor-calon-terjejas-perlu-duduki-semula-peperiksaan-11-hingga-21-januari-2027/) melaporkan peperiksaan semula itu akan diadakan dari 11 hingga 21 Januari 2027. Antara kertas yang terlibat ialah Biologi.
+
+Lembaga Peperiksaan juga telah [memohon maaf](https://www.hmetro.com.my/mutakhir/2026/12/1443716/spm-bocor-lembaga-peperiksaan-mohon-maaf) kepada calon dan ibu bapa. Menurut laporan [JendelaDBP](https://dewanmasyarakat.jendeladbp.my/2026/12/02/41344/), Pengarah Peperiksaan menyatakan bahawa calon tidak sepatutnya menanggung apa-apa beban hasil daripada pengkhianatan ini, dan peperiksaan semula diadakan supaya tiada calon mendapat kelebihan yang tidak adil. Mata pelajaran lain yang tidak terjejas diteruskan mengikut jadual asal.
+
+Senarai penuh kertas yang terlibat dan tarikh terperinci sebaiknya disemak terus melalui pihak sekolah atau kenyataan rasmi Kementerian Pendidikan, bukan melalui tangkap layar yang dikongsi dalam kumpulan WhatsApp.
+
+### Kenapa anak mungkin terkesan lebih daripada yang kita sangka
+
+Bagi calon SPM, peperiksaan ini ialah kemuncak persekolahan selama sebelas tahun. Mereka sudah menyusun tenaga, masa tidur dan emosi untuk satu tempoh tertentu. Apabila tempoh itu dipanjangkan secara tiba-tiba, ramai yang berasa marah, kecewa, penat atau tidak bermotivasi.
+
+Ada juga calon yang jujur berasa seolah-olah mereka dihukum atas kesalahan orang lain. Perasaan ini wajar dan perlu diakui, bukan dipandang ringan.
+
+### 6 cara ibu bapa menyokong anak
+
+1. **Dengar dahulu sebelum memberi nasihat.** Biarkan anak meluahkan rasa marah atau kecewa. Elakkan ayat seperti "Tidak mengapa, ulang sahaja" pada awal perbualan. Anak perlu rasa perasaannya difahami sebelum dia bersedia mendengar cadangan kita.
+
+2. **Susun pelan bersama-sama.** Duduk dengan anak dan senaraikan kertas yang perlu diulang, tarikhnya dan berapa minggu yang masih ada. Apabila semuanya tertulis, beban di kepala terasa lebih ringan dan boleh diurus.
+
+3. **Seimbangkan ulang kaji dan rehat.** Cuti panjang ini tidak perlu dihabiskan sepenuhnya untuk mengulang kaji. Contohnya, ulang kaji pada waktu pagi dan biarkan anak bersukan, keluar bersama keluarga atau berjumpa rakan pada waktu petang. Otak yang cukup rehat lebih mudah mengingat.
+
+4. **Fokus pada kertas yang masih berjalan bulan ini.** Jangan sampai kebimbangan tentang Januari membuatkan anak terlupa peperiksaan yang berada di depan mata. Selesaikan satu demi satu.
+
+5. **Ajar anak tentang integriti.** Jika anak menerima pautan soalan yang didakwa bocor melalui Telegram atau WhatsApp, nasihatkan dia supaya tidak membuka dan tidak menyebarkannya. Terangkan bahawa kejujuran lebih bernilai daripada markah, terutamanya dalam situasi seperti ini.
+
+6. **Hadkan pendedahan kepada berita dan komen media sosial.** Semakin banyak anak membaca spekulasi dan komen orang ramai, semakin bercelaru fikirannya. Galakkan dia mendapatkan maklumat daripada sekolah sahaja.
+
+### Jaga asas: tidur, makan dan rutin
+
+Dalam keadaan tertekan, perkara asas sering diabaikan. Pastikan anak tidur sekurang-kurangnya tujuh hingga lapan jam, makan dengan teratur dan tidak berjaga terlalu lewat untuk mengulang kaji. Rutin harian yang konsisten memberi rasa kawalan kepada remaja apabila perkara lain terasa di luar kawalan.
+
+Ibu bapa juga perlu menjaga nada sendiri. Jika kita kelihatan cemas dan marah setiap kali isu ini disebut, anak akan menyerap kebimbangan yang sama.
+
+### Bila perlu mendapatkan bantuan
+
+Perhatikan perubahan tingkah laku anak. Jika anak tidak lalu makan, sukar tidur, kerap menangis, menarik diri daripada keluarga atau bercakap tentang mahu berputus asa, jangan pandang ringan. Hubungi guru kaunseling sekolah atau dapatkan bantuan profesional. Sokongan awal sangat membantu.
+
+### Soalan lazim
+
+**Bilakah calon SPM 2026 perlu menduduki semula kertas yang terjejas?** Menurut laporan media, peperiksaan semula dan kertas yang ditangguhkan dijadualkan dari 11 hingga 21 Januari 2027. Semak tarikh tepat setiap kertas melalui pihak sekolah.
+
+**Adakah semua mata pelajaran SPM perlu diduduki semula?** Tidak. Hanya kertas yang terjejas perlu diduduki semula atau ditangguhkan. Mata pelajaran lain diteruskan mengikut jadual asal.
+
+**Bagaimana jika anak saya hilang motivasi untuk mengulang kaji semula?** Mulakan dengan mendengar perasaannya, kemudian bina pelan ulang kaji yang ringan dan realistik. Pecahkan sasaran kepada bahagian kecil dan raikan setiap kemajuan, walaupun sedikit.
+
+### Penutup
+
+Isu kertas SPM bocor ini di luar kawalan calon dan ibu bapa. Namun cara kita bertindak balas di rumah boleh menentukan sama ada anak melalui tempoh ini dengan rasa tertekan atau dengan rasa disokong. Keputusan peperiksaan penting, tetapi kesejahteraan anak lebih penting. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak calon SPM tahun ini.
+
+Sumber: [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1740591/soalan-spm-bocor-calon-perlu-duduki-semula-5-kertas-terkesan-3-lagi), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443667/kertas-spm-bocor-calon-terjejas-duduki-semula-peperiksaan-11-hingga-21), [Buletin TV3](https://www.buletintv3.my/nasional/kertas-spm-bocor-calon-terjejas-perlu-duduki-semula-peperiksaan-11-hingga-21-januari-2027/), [JendelaDBP](https://dewanmasyarakat.jendeladbp.my/2026/12/02/41344/)
+
+## Artikel 20: Basikal Lajak Tular dan Empat Remaja Disaman: 6 Langkah Ibu Bapa Pastikan Anak Selamat Berbasikal Ketika Cuti Sekolah
+
+**Meta description:** Video basikal lajak tular dan empat remaja disaman. Ini 6 langkah ibu bapa memastikan anak selamat berbasikal sepanjang cuti sekolah.
+
+**Keyword sekunder:** keselamatan berbasikal kanak-kanak, bahaya basikal lajak, cuti sekolah, pantau aktiviti anak, keselamatan jalan raya
+
+Isu basikal lajak kembali menjadi perhatian selepas sebuah video perlumbaan basikal lajak di atas jalan raya tular di media sosial. Polis bertindak pantas mengesan mereka yang terlibat, dan empat remaja dikenakan saman.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, berita ini membuatkan saya berfikir panjang. Cuti sekolah baru bermula. Ramai anak berasa bosan di rumah, dan basikal sering menjadi jalan keluar mereka. Ramai ibu bapa pula menganggap ia sekadar "main basikal". Hakikatnya, ada perkara penting yang perlu kita semak sebelum membenarkan anak keluar.
+
+### Apa yang berlaku
+
+[Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740379/video-berlumba-basikal-lajak-tular-4-remaja-disaman-polis), [FMT](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/02/4-remaja-disaman-selepas-video-lumba-basikal-lajak-tular) dan [Buletin TV3](https://www.buletintv3.my/nasional/video-perlumbaan-basikal-lajak-tular-empat-remaja-disaman/) melaporkan empat remaja disaman selepas video perlumbaan basikal lajak mereka tular. Video tersebut menunjukkan aksi menunggang basikal secara berbahaya di atas jalan raya, sambil dirakam oleh rakan yang menunggang motosikal.
+
+Menurut laporan [TV Sarawak](https://www.tvsarawak.my/2026/12/02/aktiviti-basikal-lajak-polis-keluarkan-lapan-saman-sita-dua-basikal/), polis turut menyita basikal yang terlibat dan menggesa ibu bapa serta penjaga memantau aktiviti anak-anak supaya mereka tidak terlibat dalam perbuatan yang boleh membahayakan diri sendiri dan pengguna jalan raya lain.
+
+### Kenapa basikal lajak berbahaya
+
+Basikal lajak bukan basikal biasa. Kebanyakannya telah diubah suai, contohnya brek dibuang, tempat duduk direndahkan dan hendal ditukar, supaya kelihatan menarik dan boleh dipecut laju. Tanpa brek yang berfungsi, penunggang hanya bergantung pada kaki untuk berhenti.
+
+Masalahnya, jalan raya tidak boleh dijangka. Kereta boleh keluar dari simpang secara tiba-tiba, dan pemandu sukar melihat basikal yang rendah, apatah lagi pada waktu senja. Satu kesilapan kecil boleh membawa akibat yang besar, bukan sahaja kepada anak tetapi juga kepada pengguna jalan raya lain.
+
+### Memahami dunia remaja
+
+Kita tidak boleh menyalahkan remaja sepenuhnya. Pada usia ini, mereka sangat mahu diterima oleh rakan sebaya, mahu kelihatan berani dan mahu video mereka mendapat perhatian di media sosial. Keupayaan menilai risiko pula masih berkembang.
+
+Oleh itu, peranan orang dewasa sangat penting. Kita perlu menjadi "brek" kepada anak, bukan dengan menghalang segala-galanya, tetapi dengan membimbing dan menetapkan batas yang jelas.
+
+### 6 langkah ibu bapa pastikan anak selamat berbasikal
+
+1. **Periksa basikal anak.** Pastikan brek depan dan belakang berfungsi, ada lampu dan reflektor, serta tayar dalam keadaan baik. Jika basikal sudah diubah suai, pulihkan semula kepada keadaan asal sebelum anak menunggangnya.
+
+2. **Wajibkan topi keledar.** Topi keledar mengurangkan risiko kecederaan kepala jika berlaku kemalangan. Jadikan ia peraturan yang tidak boleh dirunding, sama seperti memakai tali pinggang keledar dalam kereta.
+
+3. **Tanya dengan santai, bukan menyoal siasat.** Tanya anak, "Petang ini keluar dengan siapa? Hendak ke mana?" Kenali rakan-rakannya dan tempat mereka selalu berkumpul. Sesekali tanya juga apa yang sedang tular dalam kalangan rakannya, supaya kita tahu trend yang sedang diikuti.
+
+4. **Tetapkan peraturan yang jelas.** Contohnya, tidak boleh menunggang di jalan utama, mesti pulang sebelum Maghrib dan tidak boleh merakam aksi berbahaya untuk media sosial. Terangkan sebab setiap peraturan. Anak lebih mudah patuh apabila dia memahami alasannya.
+
+5. **Sediakan ruang yang selamat untuk melepaskan tenaga.** Bawa anak ke taman, trek basikal atau kawasan lapang yang jauh daripada lalu lintas. Lebih baik lagi, temani dia berbasikal pada hujung minggu. Masa bersama ini juga mengeratkan hubungan.
+
+6. **Terangkan akibatnya secara jujur.** Jelaskan bahawa jika berlaku sesuatu, bukan anak sahaja yang terkesan. Ibu bapa juga perlu hadir ke balai polis, menjawab pertanyaan dan menanggung akibatnya. Lebih serius lagi jika ada orang lain yang tercedera.
+
+### Jadi contoh di jalan raya
+
+Anak belajar daripada apa yang mereka lihat. Jika kita sendiri mematuhi peraturan jalan raya, memakai topi keledar ketika menunggang motosikal dan tidak memandu secara berbahaya, anak akan menganggap keselamatan sebagai perkara biasa, bukan sekadar leteran ibu bapa.
+
+### Soalan lazim
+
+**Apakah itu basikal lajak?** Basikal lajak ialah basikal yang telah diubah suai, biasanya dengan brek dibuang dan tempat duduk direndahkan, supaya boleh ditunggang laju dan kelihatan bergaya. Ubah suai ini menjadikannya sangat berbahaya di jalan raya.
+
+**Bolehkah remaja dikenakan tindakan kerana menunggang basikal lajak?** Ya. Dalam kes yang tular ini, empat remaja dikenakan saman dan basikal yang terlibat disita oleh pihak polis.
+
+**Bagaimana cara memantau anak tanpa membuatkan dia rasa dikongkong?** Bina perbualan yang santai dan berterusan, kenali rakan-rakannya, dan tetapkan beberapa peraturan utama sahaja dengan penerangan yang jelas. Berikan kepercayaan secara berperingkat apabila anak menunjukkan dia bertanggungjawab.
+
+### Penutup
+
+Kes basikal lajak yang tular ini menjadi peringatan bahawa cuti sekolah memerlukan perhatian lebih daripada ibu bapa. Anak perlukan ruang untuk bermain dan meneroka, tetapi mereka juga perlukan bimbingan dan batas yang jelas. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang mempunyai anak lelaki usia sekolah.
+
+Sumber: [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740379/video-berlumba-basikal-lajak-tular-4-remaja-disaman-polis), [FMT](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/02/4-remaja-disaman-selepas-video-lumba-basikal-lajak-tular), [Buletin TV3](https://www.buletintv3.my/nasional/video-perlumbaan-basikal-lajak-tular-empat-remaja-disaman/), [TV Sarawak](https://www.tvsarawak.my/2026/12/02/aktiviti-basikal-lajak-polis-keluarkan-lapan-saman-sita-dua-basikal/)

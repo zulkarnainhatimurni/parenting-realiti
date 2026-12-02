@@ -118,6 +118,20 @@
       "topic": "Pendidikan",
       "short": "Latih anak berani bercakap",
       "publish_at": "2026-12-02T22:34:00+08:00"
+    },
+    {
+      "slug": "kertas-spm-bocor-duduki-semula-sokong-anak",
+      "date": "2026-12-03",
+      "topic": "Pendidikan",
+      "short": "SPM bocor, sokong anak",
+      "publish_at": "2026-12-03T12:34:00+08:00"
+    },
+    {
+      "slug": "basikal-lajak-keselamatan-anak-cuti-sekolah",
+      "date": "2026-12-03",
+      "topic": "Keselamatan",
+      "short": "Basikal lajak dan keselamatan anak",
+      "publish_at": "2026-12-03T15:40:00+08:00"
     }
   ]
 }
