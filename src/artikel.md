@@ -1366,3 +1366,57 @@ Anak belajar daripada apa yang mereka lihat. Jika kita sendiri mematuhi peratura
 Kes basikal lajak yang tular ini menjadi peringatan bahawa cuti sekolah memerlukan perhatian lebih daripada ibu bapa. Anak perlukan ruang untuk bermain dan meneroka, tetapi mereka juga perlukan bimbingan dan batas yang jelas. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang mempunyai anak lelaki usia sekolah.
 
 Sumber: [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740379/video-berlumba-basikal-lajak-tular-4-remaja-disaman-polis), [FMT](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/02/4-remaja-disaman-selepas-video-lumba-basikal-lajak-tular), [Buletin TV3](https://www.buletintv3.my/nasional/video-perlumbaan-basikal-lajak-tular-empat-remaja-disaman/), [TV Sarawak](https://www.tvsarawak.my/2026/12/02/aktiviti-basikal-lajak-polis-keluarkan-lapan-saman-sita-dua-basikal/)
+
+## Artikel 21: Tiket ECRL Mula Dijual 5 Disember: Panduan Harga Tiket Kanak-kanak dan Tips Naik Tren Bersama Anak
+
+**Meta description:** Tiket ECRL dijual online mulai 5 Disember. Ketahui harga, diskaun kanak-kanak 2 hingga 12 tahun dan tips naik tren bersama anak.
+
+**Keyword sekunder:** harga tiket ECRL, diskaun tiket kanak-kanak ECRL, ECRL Gombak Kota Bharu, cuti sekolah naik tren, tips travel dengan anak
+
+Tiket ECRL mula dijual secara dalam talian pada Sabtu, 5 Disember 2026, dan ramai ibu bapa sudah mula mengira kos untuk membawa keluarga pulang ke kampung di Pantai Timur. Bagi keluarga yang mempunyai anak kecil, berita ini lebih menarik kerana kanak-kanak berumur 2 hingga 12 tahun layak mendapat potongan tambang sehingga separuh harga.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya faham cuti sekolah yang panjang memerlukan perancangan, terutama dari segi kos. Namun sebelum terus membeli tiket, ada beberapa perkara yang wajar ibu bapa semak supaya perjalanan lebih jimat dan selamat.
+
+### Apa yang diumumkan
+
+Menurut laporan [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/tiket-tren-ecrl-dijual-bermula-sabtu-ini/), Malaysia Rail Link Sdn Bhd (MRL) memaklumkan jualan tiket dalam talian dibuka pada Sabtu ini pukul 12.01 tengah hari melalui laman rasmi ECRL. Perkhidmatan penumpang bagi keseluruhan laluan Gombak ke Kota Bharu, sejauh 523 kilometer, serta jualan di kaunter stesen pula bermula pada 12 Disember.
+
+Tambang kelas ekonomi sehala dari Gombak ke Kota Bharu ialah RM125 bagi tren Transit dan RM147 bagi tren Ekspres. Tren Ekspres berhenti di empat stesen sahaja, iaitu Gombak, Kota SAS, Kuala Terengganu dan Kota Bharu, manakala tren Transit berhenti di kesemua 16 stesen. Harga tiket adalah dinamik, jadi harga yang dipaparkan mungkin berbeza mengikut masa pembelian.
+
+Sempena pelancaran, potongan 30 peratus diberikan bagi kelas ekonomi dari 12 Disember hingga 12 Januari 2027, menjadikan tambang Transit serendah RM88. Tambang konsesi pula memberi potongan sehingga 50 peratus kepada kanak-kanak berumur 2 hingga 12 tahun, warga emas, pemegang kad OKU dan pesara kerajaan, serta 40 peratus kepada pelajar berumur 13 hingga 24 tahun.
+
+[Kosmo](https://www.kosmo.com.my/2026/12/03/tiket-ecrl-mula-dijual-sabtu-ini-pembelian-di-kaunter-12-disember/) turut melaporkan bahawa promosi 30 peratus tidak terpakai bersama tambang konsesi. Tren beroperasi setiap hari dari 6 pagi hingga tengah malam, dengan 12 perjalanan sehari pada Isnin hingga Khamis dan 16 perjalanan sehari pada Jumaat hingga Ahad.
+
+### 6 tips ibu bapa sebelum dan semasa naik ECRL bersama anak
+
+1. **Kira kos untuk seisi keluarga, bukan seorang.** Oleh sebab promosi dan diskaun konsesi tidak boleh digabungkan, bandingkan dahulu mana satu lebih menjimatkan bagi setiap ahli keluarga. Bagi anak yang layak tambang konsesi, potongan sehingga 50 peratus mungkin lebih berbaloi berbanding promosi 30 peratus. Semak harga beberapa kali kerana tambang adalah dinamik.
+
+2. **Pilih jenis tren mengikut umur dan tabiat anak.** Tren Ekspres berhenti di stesen yang lebih sedikit dan sampai lebih cepat, sesuai untuk anak kecil yang mudah bosan. Tren Transit mengambil masa lebih lama, tetapi ada anak yang seronok melihat banyak stesen di sepanjang perjalanan.
+
+3. **Rancang waktu perjalanan mengikut rutin anak.** Jika membawa bayi atau anak kecil, pilih waktu perjalanan yang bertepatan dengan waktu tidurnya. Perjalanan terasa lebih singkat, dan anak tidak terlalu letih apabila tiba.
+
+4. **Sediakan beg perjalanan yang lengkap.** Bawa snek, air minuman, baju sejuk kerana suhu dalam tren biasanya sejuk, bank kuasa, buku atau mainan kecil, serta ubat asas seperti ubat demam. Barang-barang kecil ini mengelakkan anak meragam di pertengahan perjalanan.
+
+5. **Ajar anak apa yang perlu dilakukan jika terpisah.** Sebelum bertolak, beritahu anak supaya tidak berlari mencari ibu bapa jika terpisah. Dia perlu berdiri di tempatnya, mencari petugas beruniform dan menyebut nama ibu bapa. Bagi anak kecil, tulis nombor telefon ibu bapa pada tangan atau letakkan kad di dalam poketnya.
+
+6. **Pegang tangan anak di platform.** Ketika menunggu, menaiki dan menuruni tren, pastikan anak sentiasa dipegang. Jangan benarkan anak bermain berhampiran pintu atau tepi platform walaupun tren belum tiba. Pengalaman pertama menaiki tren jauh selalunya membuatkan anak terlalu teruja.
+
+### Kenapa perancangan awal penting
+
+Cuti sekolah dan musim balik kampung biasanya menyaksikan permintaan tiket yang tinggi. Dengan perkhidmatan yang baru bermula, ibu bapa yang merancang awal mempunyai lebih banyak pilihan tarikh dan waktu perjalanan. Perancangan awal juga memberi masa untuk berbincang dengan anak tentang apa yang akan berlaku semasa perjalanan, supaya mereka lebih tenang dan bersedia.
+
+Bagi keluarga yang biasa memandu jauh, perjalanan dengan tren juga memberi peluang ibu bapa berehat dan meluangkan masa bersama anak tanpa perlu menumpukan perhatian pada jalan raya.
+
+### Soalan lazim
+
+**Bilakah tiket ECRL mula dijual?** Jualan dalam talian dibuka pada Sabtu, 5 Disember 2026, pukul 12.01 tengah hari melalui laman rasmi ECRL. Jualan di kaunter stesen bermula pada 12 Disember 2026, sama dengan tarikh perkhidmatan penuh Gombak ke Kota Bharu.
+
+**Berapakah diskaun tiket untuk kanak-kanak?** Kanak-kanak berumur 2 hingga 12 tahun layak menerima tambang konsesi dengan potongan sehingga 50 peratus. Diskaun ini tidak boleh digabungkan dengan promosi pelancaran 30 peratus, jadi pilih mana yang lebih menjimatkan.
+
+**Tren mana lebih sesuai untuk keluarga dengan anak kecil?** Tren Ekspres lebih cepat kerana berhenti di empat stesen sahaja, sesuai untuk anak yang mudah bosan. Tren Transit lebih murah dan berhenti di semua 16 stesen, sesuai jika destinasi anda ialah stesen di pertengahan laluan.
+
+### Penutup
+
+Tiket ECRL yang mula dijual minggu ini membuka pilihan baru untuk keluarga yang mahu pulang ke Pantai Timur atau bercuti bersama anak. Dengan sedikit perancangan dari segi kos, jenis tren dan persediaan keselamatan, perjalanan pertama menaiki tren jauh boleh menjadi pengalaman yang menyeronokkan untuk seisi keluarga. Kongsikan artikel ini dengan keluarga dan rakan yang sedang merancang balik kampung cuti sekolah ini.
+
+Sumber: [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/tiket-tren-ecrl-dijual-bermula-sabtu-ini/), [Kosmo](https://www.kosmo.com.my/2026/12/03/tiket-ecrl-mula-dijual-sabtu-ini-pembelian-di-kaunter-12-disember/)
