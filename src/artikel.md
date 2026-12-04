@@ -1420,3 +1420,61 @@ Bagi keluarga yang biasa memandu jauh, perjalanan dengan tren juga memberi pelua
 Tiket ECRL yang mula dijual minggu ini membuka pilihan baru untuk keluarga yang mahu pulang ke Pantai Timur atau bercuti bersama anak. Dengan sedikit perancangan dari segi kos, jenis tren dan persediaan keselamatan, perjalanan pertama menaiki tren jauh boleh menjadi pengalaman yang menyeronokkan untuk seisi keluarga. Kongsikan artikel ini dengan keluarga dan rakan yang sedang merancang balik kampung cuti sekolah ini.
 
 Sumber: [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/tiket-tren-ecrl-dijual-bermula-sabtu-ini/), [Kosmo](https://www.kosmo.com.my/2026/12/03/tiket-ecrl-mula-dijual-sabtu-ini-pembelian-di-kaunter-12-disember/)
+
+## Artikel 22: Tabika Autisme KEMAS di Setiap Kawasan Parlimen Menjelang 2028: Apa Ibu Bapa Perlu Tahu dan Langkah Intervensi Awal di Rumah
+
+**Meta description:** KEMAS sasar satu tabika autisme bagi setiap kawasan Parlimen menjelang 2028. Ini maksudnya untuk ibu bapa dan langkah awal di rumah.
+
+**Keyword sekunder:** Tabika Tunas Istimewa KEMAS, tadika anak autisme, yuran tadika autisme, intervensi awal autisme, tanda awal autisme kanak-kanak
+
+Tabika autisme KEMAS akan diperluas sehingga setiap kawasan Parlimen mempunyai sekurang-kurangnya satu menjelang 2028. Bagi ibu bapa yang mempunyai anak autisme, berita ini memberi sedikit kelegaan kerana yuran tadika swasta untuk anak berkeperluan khas boleh mencecah sekurang-kurangnya RM500 sebulan, satu jumlah yang berat bagi banyak keluarga.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihat sendiri betapa besarnya perbezaan apabila seseorang anak mendapat sokongan pada usia awal. Pengumuman ini baik, tetapi tahun-tahun awal anak tidak menunggu. Ada banyak perkara yang ibu bapa boleh mulakan dari sekarang.
+
+### Apa yang diumumkan
+
+Menurut laporan [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/satu-parlimen-satu-tabika-autisme-menjelang-2028/), Timbalan Perdana Menteri yang juga Menteri Kemajuan Desa dan Wilayah memaklumkan perkara ini selepas perhimpunan bulanan kementerian pada 2 Disember 2026. Sasaran yang ditetapkan ialah satu kawasan Parlimen, satu Tabika Tunas Istimewa (Autisme), kerana permintaan terlalu tinggi.
+
+Ketika ini terdapat 19 tabika autisme di bawah KEMAS. Mulai 1 Januari 2027, sebanyak 132 lagi akan ditambah secara berperingkat di seluruh negara. [Bernama](https://www.bernama.com/en/general/news.php?id=2642589) turut melaporkan sasaran yang sama dan menyebut bahawa yuran di tabika KEMAS hanya bersifat token. Yuran itu tidak bertujuan menampung kos, sebaliknya sebagai tanda komitmen ibu bapa.
+
+Modul pembelajaran tabika ini dibangunkan bersama beberapa universiti awam, dan pelaksanaannya melibatkan kerjasama dengan Jabatan Kebajikan Masyarakat serta Kementerian Perpaduan Negara.
+
+### Kenapa intervensi awal penting
+
+Tahun-tahun awal kehidupan ialah tempoh yang sangat penting untuk perkembangan bahasa, komunikasi dan kemahiran sosial anak. Sokongan yang diberikan lebih awal biasanya membantu anak menyesuaikan diri dengan lebih baik apabila memasuki alam persekolahan.
+
+Setiap anak autisme adalah berbeza. Ada yang cepat menunjukkan kemajuan dalam pertuturan, dan ada yang lebih selesa berkomunikasi melalui gambar atau isyarat. Tujuan intervensi bukan mengubah siapa anak itu, tetapi membantu dia berkomunikasi, berdikari dan memahami dunia di sekelilingnya.
+
+Namun 2028 masih dua tahun lagi, dan tempat di kawasan tertentu mungkin belum dibuka dalam masa terdekat. Sebab itu ibu bapa tidak perlu menunggu tabika dibuka untuk mula membantu anak.
+
+### 6 langkah ibu bapa dari sekarang
+
+1. **Perhatikan perkembangan anak dan jangan tunggu.** Jika anda berasa tidak sedap hati, contohnya anak lambat bercakap, tidak menoleh apabila namanya dipanggil atau sukar bertentang mata, jangan tangguhkan. Kebimbangan ibu bapa wajar diambil serius.
+
+2. **Dapatkan saringan perkembangan.** Bawa anak berjumpa doktor di klinik kesihatan atau pakar kanak-kanak dan nyatakan kebimbangan anda dengan jelas. Saringan awal membantu ibu bapa memahami keperluan anak dan langkah seterusnya.
+
+3. **Bina rutin harian yang konsisten.** Ramai kanak-kanak, terutama anak autisme, berasa lebih tenang apabila rutin harian dapat dijangka. Gunakan jadual bergambar yang mudah untuk menunjukkan aktiviti seperti mandi, makan, bermain dan tidur.
+
+4. **Bercakap dengan ayat pendek dan jelas.** Gunakan perkataan yang ringkas, ulang dengan sabar dan beri anak masa untuk memberi respons. Puji setiap kali anak mencuba berkomunikasi, sama ada melalui perkataan, isyarat atau gambar.
+
+5. **Kurangkan masa skrin, tambah masa bermain bersama.** Interaksi dengan ibu bapa, seperti bermain, bernyanyi dan membaca bersama, lebih bermakna untuk perkembangan komunikasi berbanding menonton video secara bersendirian.
+
+6. **Cari sokongan untuk diri sendiri.** Membesarkan anak berkeperluan khas boleh meletihkan. Sertai kumpulan sokongan ibu bapa, berkongsi pengalaman dan dapatkan maklumat daripada mereka yang melalui perkara yang sama. Ibu bapa yang disokong lebih mampu menyokong anak.
+
+### Bersedia apabila tabika dibuka di kawasan anda
+
+Pantau pengumuman rasmi KEMAS di kawasan anda. Apabila tabika dibuka, dapatkan maklumat tentang cara pendaftaran secepat mungkin. Sementara itu, simpan rekod perkembangan anak dan laporan daripada doktor atau pakar, kerana dokumen ini berguna apabila anda berurusan dengan mana-mana pusat pendidikan atau intervensi.
+
+### Soalan lazim
+
+**Berapa banyak tabika autisme KEMAS yang ada sekarang?** Ketika ini terdapat 19 Tabika Tunas Istimewa (Autisme) di bawah KEMAS. Sebanyak 132 lagi akan ditambah secara berperingkat mulai 1 Januari 2027, dengan sasaran satu bagi setiap kawasan Parlimen menjelang 2028.
+
+**Berapakah yuran tabika autisme KEMAS?** Yuran yang dikenakan hanya bersifat token sebagai tanda komitmen ibu bapa, dan bukan untuk menampung kos. Sebagai perbandingan, yuran tadika swasta untuk anak autisme dilaporkan sekurang-kurangnya RM500 sebulan.
+
+**Apa yang boleh ibu bapa lakukan sementara menunggu tempat di tabika?** Dapatkan saringan perkembangan di klinik kesihatan, bina rutin harian yang konsisten, gunakan jadual bergambar, kurangkan masa skrin dan banyakkan interaksi bersama anak. Sertai juga kumpulan sokongan ibu bapa.
+
+### Penutup
+
+Peluasan tabika autisme KEMAS ialah langkah yang memberi harapan kepada ramai keluarga, terutama dari segi kos. Namun langkah paling penting tetap bermula di rumah, melalui pemerhatian yang teliti, saringan awal dan interaksi harian yang penuh kesabaran. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak, anak saudara atau cucu istimewa.
+
+Sumber: [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/satu-parlimen-satu-tabika-autisme-menjelang-2028/), [Bernama](https://www.bernama.com/en/general/news.php?id=2642589)
