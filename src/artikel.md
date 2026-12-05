@@ -1713,3 +1713,59 @@ Jangan paksa anak untuk segera menjadi berani. Peluk mereka, dengar cerita merek
 Cuti sekolah ialah masa terbaik untuk mencipta kenangan bersama anak, dan pantai sentiasa menjadi pilihan keluarga. Dengan meninjau kawasan, mengekalkan pengawasan yang rapat dan mengajar anak cara bertindak, risiko dapat dikurangkan. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang merancang membawa anak bercuti ke pantai.
 
 Sumber: [Sinar Harian](https://www.sinarharian.com.my/article/806921/berita/semasa/saya-rebut-anak-daripada-enam-anjing-liar), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1738847/mangsa-serangan-anjing-di-pantai-balok-jalani-pembedahan), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740063/3-anjing-liar-serang-budak-4-tahun-di-pantai-balok-ditangkap), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443507/3-anjing-liar-serang-kanak-kanak-di-pantai-balok-ditangkap), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1444434/kecederaan-kanak-kanak-4-tahun-diserang-6-anjing-semakin-baik), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1743391/budak-cedera-diserang-enam-ekor-anjing-kian-pulih-dibenar-keluar)
+
+## Artikel 27: Pengantin di Melalap Dapat 100kg Beras: 6 Cara Ibu Bapa Rancang Kos Kenduri Kahwin Anak Tanpa Berhutang
+
+**Meta description:** Pengantin di DUN Melalap bakal terima 100kg beras mulai 2027. Ketahui 6 cara ibu bapa merancang kos kenduri kahwin anak tanpa berhutang.
+
+**Keyword sekunder:** kos kenduri kahwin, bantuan pengantin, perancangan kewangan keluarga, majlis perkahwinan sederhana, simpanan perkahwinan anak
+
+Kos kenduri kahwin kembali menjadi perbualan ramai selepas pengumuman bahawa pengantin di kawasan DUN Melalap, Sabah, akan menerima sumbangan 100 kilogram beras mulai tahun depan. Berita ini kelihatan ringan pada mulanya, tetapi di sebaliknya terdapat realiti yang dialami oleh banyak keluarga: kos majlis perkahwinan semakin membebankan, sehingga ada yang tidak mampu menyediakan keperluan asas seperti beras untuk kenduri.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihat isu ini dari sudut yang lebih panjang. Anak-anak yang kita besarkan hari ini akan berkahwin suatu hari nanti. Cara kita merancang dan cara kita menunjukkan contoh akan menentukan sama ada majlis itu nanti membawa kegembiraan atau beban hutang bertahun-tahun.
+
+### Apa yang diumumkan
+
+Menurut laporan [Bernama](https://www.bernama.com/bm/am/news.php?id=2644126), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1745169/pengantin-di-melalap-bakal-dapat-sumbangan-100kg-beras-mulai-tahun) dan [Kosmo](https://www.kosmo.com.my/2026/12/05/kahwin-tahun-depan-dapat-100-kilo-beras/), Ahli Dewan Undangan Negeri (ADUN) Melalap di Tenom, Sabah, mengumumkan bahawa pasangan pengantin dalam kawasan DUN tersebut akan menerima sumbangan beras sebanyak 100 kilogram mulai tahun depan. Sumbangan itu terdiri daripada 10 kampit beras seberat 10 kilogram setiap satu.
+
+Bantuan ini dikhususkan kepada penduduk dalam kawasan DUN Melalap. Menurut laporan Kosmo, idea ini tercetus selepas ramai penduduk datang ke pusat khidmat untuk meminta bantuan kerana tidak mampu membeli beras bagi majlis perkahwinan.
+
+### Realiti kos kenduri yang jarang dibincangkan
+
+Majlis perkahwinan di negara kita sering melibatkan banyak komponen: hantaran, pelamin, katering, pakaian, khemah, cenderahati dan pelbagai lagi. Setiap satu kelihatan kecil apabila dilihat secara berasingan, tetapi jumlah keseluruhannya boleh menjadi sangat besar.
+
+Selain kos sebenar, terdapat juga tekanan sosial. Ramai ibu bapa berasa perlu mengikut standard majlis saudara-mara atau jiran. Akibatnya, ada keluarga yang meminjam wang, menggunakan kad kredit atau mengeluarkan simpanan persaraan semata-mata untuk majlis yang berlangsung satu hari.
+
+### 6 cara ibu bapa merancang kos kenduri kahwin anak
+
+1. **Bincang awal dengan anak.** Apabila anak sudah dewasa dan mula merancang perkahwinan, adakan perbincangan terbuka. Tanya jenis majlis yang mereka inginkan dan berapa bajet yang realistik. Elakkan membuat keputusan berdasarkan jangkaan orang lain.
+
+2. **Tetapkan bajet sebelum memilih pakej.** Tentukan jumlah maksimum yang mampu dibelanjakan tanpa berhutang, kemudian barulah memilih katering, pelamin dan perkhidmatan lain. Urutan ini membantu keluarga kekal dalam kemampuan.
+
+3. **Utamakan perkara yang benar-benar penting.** Akad nikah ialah teras majlis. Perkara lain boleh disesuaikan mengikut kemampuan. Majlis sederhana yang tidak meninggalkan hutang lebih menenangkan berbanding majlis besar yang membebankan keluarga selepas itu.
+
+4. **Mula menyimpan dari sekarang.** Bagi ibu bapa yang anaknya masih kecil, inilah masa terbaik untuk mula menyimpan sedikit demi sedikit. Simpanan ini bukan untuk majlis yang mewah, tetapi supaya keluarga tidak perlu meminjam apabila tiba masanya.
+
+5. **Semak bantuan yang tersedia.** Sesetengah kawasan mempunyai program bantuan untuk pasangan pengantin atau keluarga berpendapatan rendah. Tanya pusat khidmat wakil rakyat atau pejabat agama di kawasan anda, dan pastikan anda menyemak syarat kelayakan terlebih dahulu kerana kebanyakan bantuan terhad kepada penduduk kawasan tertentu.
+
+6. **Libatkan keluarga secara gotong-royong.** Budaya rewang atau gotong-royong masih boleh membantu mengurangkan kos. Sumbangan tenaga daripada saudara-mara dan jiran bukan sahaja menjimatkan, malah mengeratkan hubungan keluarga.
+
+### Mendidik anak tentang nilai majlis sejak kecil
+
+Kanak-kanak belajar banyak perkara melalui pemerhatian. Apabila mereka menghadiri kenduri saudara-mara, mereka melihat bagaimana orang dewasa bercakap tentang majlis, sama ada memuji kemewahan atau menghargai kebersamaan.
+
+Ibu bapa boleh menggunakan peluang ini untuk menerangkan bahawa nilai sesebuah majlis bukan terletak pada jumlah lauk atau saiz khemah, tetapi pada keberkatan, kegembiraan dan kehadiran orang tersayang. Pelajaran kecil ini membentuk cara anak menilai perbelanjaan apabila mereka dewasa kelak.
+
+### Soalan lazim
+
+**Siapakah yang layak menerima sumbangan 100kg beras di Melalap?** Menurut laporan media, sumbangan ini dikhususkan kepada pasangan pengantin yang merupakan penduduk dalam kawasan DUN Melalap, Sabah, dan akan bermula tahun depan. Butiran lanjut boleh disemak dengan pusat khidmat ADUN berkenaan.
+
+**Bagaimanakah cara mengurangkan kos kenduri kahwin?** Tetapkan bajet terlebih dahulu, utamakan perkara yang penting, dan pertimbangkan majlis yang lebih sederhana. Bantuan gotong-royong keluarga juga boleh mengurangkan kos dengan ketara.
+
+**Bilakah ibu bapa patut mula menyimpan untuk perkahwinan anak?** Lebih awal lebih baik. Jumlah kecil yang disimpan secara konsisten sejak anak masih kecil akan memberi ruang kewangan yang lebih selesa apabila tiba masanya.
+
+### Penutup
+
+Sumbangan 100 kilogram beras di Melalap mengingatkan kita bahawa kos perkahwinan ialah cabaran sebenar bagi banyak keluarga. Dengan perancangan awal, perbincangan terbuka dan contoh yang baik kepada anak, ibu bapa boleh memastikan majlis perkahwinan anak kelak menjadi detik gembira, bukan permulaan kepada hutang. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang sedang merancang kenduri anak.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2644126), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1745169/pengantin-di-melalap-bakal-dapat-sumbangan-100kg-beras-mulai-tahun), [Kosmo](https://www.kosmo.com.my/2026/12/05/kahwin-tahun-depan-dapat-100-kilo-beras/)
