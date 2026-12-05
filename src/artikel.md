@@ -1478,3 +1478,113 @@ Pantau pengumuman rasmi KEMAS di kawasan anda. Apabila tabika dibuka, dapatkan m
 Peluasan tabika autisme KEMAS ialah langkah yang memberi harapan kepada ramai keluarga, terutama dari segi kos. Namun langkah paling penting tetap bermula di rumah, melalui pemerhatian yang teliti, saringan awal dan interaksi harian yang penuh kesabaran. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak, anak saudara atau cucu istimewa.
 
 Sumber: [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/satu-parlimen-satu-tabika-autisme-menjelang-2028/), [Bernama](https://www.bernama.com/en/general/news.php?id=2642589)
+
+## Artikel 23: Calon SPM Duduki Semula Kertas pada Januari 2027: 6 Cara Ibu Bapa Jaga Emosi dan Rutin Belajar Anak Sepanjang Cuti Sekolah
+
+**Meta description:** Calon SPM terjejas perlu duduki semula kertas pada 11 hingga 21 Januari 2027. Ini 6 cara ibu bapa jaga emosi dan rutin belajar anak semasa cuti.
+
+**Keyword sekunder:** peperiksaan ulangan SPM, SPM 2026 duduki semula, jadual belajar cuti sekolah, emosi calon SPM, sokongan ibu bapa SPM
+
+Cuti sekolah akhir tahun sudah bermula. Ramai murid sudah pulang ke kampung atau bercuti bersama keluarga. Namun bagi calon yang terjejas, mereka perlu duduki semula kertas SPM pada bulan Januari, iaitu peperiksaan ulangan selepas kes kertas soalan bocor. Ketika rakan-rakan berehat, mereka perlu membuka buku semula.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya percaya cabaran terbesar anak-anak ini sekarang bukan pada isi pelajaran. Mereka sudah belajar bersungguh-sungguh selama berbulan-bulan. Yang lebih berat ialah perasaan kecewa, letih dan rasa tidak adil. Di sinilah peranan ibu bapa menjadi sangat penting sepanjang cuti ini.
+
+### Apa yang berlaku
+
+Menurut [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/peperiksaan-semula-kertas-spm-bocor-disifatkan-wajar/), Lembaga Peperiksaan, Kementerian Pendidikan Malaysia, menetapkan peperiksaan semula bagi kertas yang terjejas pada 11 hingga 21 Januari 2027. Tarikh yang sama turut dilaporkan oleh [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443667/kertas-spm-bocor-calon-terjejas-duduki-semula-peperiksaan-11-hingga-21) dan [Buletin TV3](https://www.buletintv3.my/nasional/kertas-spm-bocor-calon-terjejas-perlu-duduki-semula-peperiksaan-11-hingga-21-januari-2027/). [Sinar Harian](https://www.sinarharian.com.my/article/807320/berita/nasional/calon-spm-terpaksa-batalkan-ibadah-umrah) melaporkan bahawa lima kertas perlu diduduki semula, termasuk Matematik Kertas 2, Sejarah Kertas 1 dan Biologi.
+
+Keputusan ini memberi kesan kepada perancangan banyak keluarga. [Sinar Harian](https://www.sinarharian.com.my/article/807320/berita/nasional/calon-spm-terpaksa-batalkan-ibadah-umrah) dan [Kosmo](https://www.kosmo.com.my/2026/12/04/jangan-tunggu-januari-kesian-anak-kami/) melaporkan ada ibu bapa yang sudah membayar deposit percutian, malah ada yang merancang menunaikan umrah pada bulan Januari. Perdana Menteri pula, menurut [FMT](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/anwar-gesa-segerakan-peperiksaan-ulangan-spm), menggesa supaya peperiksaan ulangan itu disegerakan. Oleh itu, ibu bapa digalakkan memantau pengumuman rasmi Lembaga Peperiksaan dari semasa ke semasa kerana tarikh mungkin berubah.
+
+### Kenapa emosi anak perlu diutamakan
+
+Bayangkan anak kita sudah menamatkan kertas terakhir dan berasa lega. Tiba-tiba dia diberitahu perlu mengulang beberapa kertas yang dia sudah jawab dengan baik. Perasaan marah, kecewa dan hilang semangat adalah reaksi yang normal.
+
+Jika emosi ini tidak diurus, anak mungkin sukar fokus, mudah memberontak atau hilang motivasi untuk mengulang kaji. Ibu bapa tidak boleh mengubah keputusan peperiksaan ulangan, tetapi kita boleh membantu anak melaluinya dengan lebih tenang.
+
+### 6 cara ibu bapa menyokong anak sepanjang cuti
+
+1. **Beri ruang untuk berehat dahulu.** Jangan terus memaksa anak mengulang kaji keesokan harinya. Beri dia beberapa hari untuk berehat sepenuhnya, tidur secukupnya dan melakukan aktiviti yang dia suka. Otak yang letih tidak dapat menyerap pelajaran dengan baik.
+
+2. **Bina jadual belajar yang ringan bersama anak.** Duduk bersama dan rancang jadual secara bersama, bukan ditetapkan sepenuhnya oleh ibu bapa. Contohnya, dua jam ulang kaji subjek yang terlibat pada waktu pagi, dan petang dibiarkan bebas. Apabila anak berasa mempunyai kawalan, dia lebih mudah komited.
+
+3. **Fokus kepada kertas yang terlibat sahaja.** Anak tidak perlu mengulang kaji semua subjek dari awal. Tumpukan kepada kertas yang perlu diduduki semula, dan gunakan latihan soalan tahun lepas untuk mengekalkan rentak menjawab.
+
+4. **Kurangkan perbualan tentang siapa yang bersalah.** Kita sebagai ibu bapa memang berhak marah. Namun jika anak mendengar kita membebel setiap hari tentang kes kebocoran, dia akan berasa usahanya sia-sia. Lebih baik ucapkan, "Kami bangga kamu sudah menjawab sekali. Kali ini kita habiskan bersama-sama."
+
+5. **Bincang perubahan rancangan keluarga secara terbuka.** Jika percutian atau ibadah keluarga terpaksa ditunda, bincang dengan anak. Jangan buat keputusan secara senyap sehingga anak berasa bersalah kerana keluarga tidak jadi bercuti. Tegaskan bahawa dia tidak bersalah dalam hal ini.
+
+6. **Jaga kesihatan dan rutin harian.** Pastikan anak tidur cukup, makan dengan baik dan bergerak aktif. Aktiviti ringan seperti berjalan pada waktu petang atau bersukan bersama keluarga membantu mengurangkan tekanan dan memulihkan semangat.
+
+### Tanda anak perlukan sokongan lebih
+
+Perhatikan jika anak menunjukkan perubahan yang ketara, seperti terlalu banyak tidur, menarik diri daripada keluarga, hilang selera makan atau sering berkata dia tidak mahu menduduki peperiksaan lagi. Jika keadaan ini berterusan, berbincanglah dengan guru kaunseling sekolah apabila sesi persekolahan bermula, atau dapatkan nasihat profesional. Meminta bantuan bukan tanda lemah, sebaliknya tanda kita prihatin.
+
+### Soalan lazim
+
+**Bilakah peperiksaan semula SPM 2026 bagi kertas yang terjejas?** Peperiksaan semula dijadualkan pada 11 hingga 21 Januari 2027. Perdana Menteri menggesa agar ia disegerakan, jadi ibu bapa perlu memantau pengumuman rasmi Lembaga Peperiksaan untuk sebarang perubahan tarikh.
+
+**Adakah anak perlu mengulang kaji semua subjek semula?** Tidak. Tumpukan kepada kertas yang perlu diduduki semula sahaja. Gunakan latihan soalan dan nota ringkas supaya anak tidak terbeban.
+
+**Bagaimana jika rancangan percutian keluarga sudah dibuat?** Semak sama ada tempahan boleh ditunda atau dipinda. Jika tidak boleh, bincang secara terbuka dengan anak dan pilih jalan terbaik bersama, tanpa membuatkan anak berasa dia punca masalah.
+
+### Penutup
+
+Peperiksaan semula ini memang menguji kesabaran calon dan keluarga. Namun cara ibu bapa bertindak sepanjang cuti sekolah ini akan menentukan sama ada anak menghadapi Januari dengan rasa terbeban atau dengan semangat yang pulih. Rehat yang cukup, jadual yang ringan dan kata-kata yang menyokong boleh membuat perbezaan besar. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak, anak saudara atau jiran yang menduduki SPM tahun ini.
+
+Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/peperiksaan-semula-kertas-spm-bocor-disifatkan-wajar/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443667/kertas-spm-bocor-calon-terjejas-duduki-semula-peperiksaan-11-hingga-21), [Buletin TV3](https://www.buletintv3.my/nasional/kertas-spm-bocor-calon-terjejas-perlu-duduki-semula-peperiksaan-11-hingga-21-januari-2027/), [Sinar Harian](https://www.sinarharian.com.my/article/807320/berita/nasional/calon-spm-terpaksa-batalkan-ibadah-umrah), [Kosmo](https://www.kosmo.com.my/2026/12/04/jangan-tunggu-januari-kesian-anak-kami/), [FMT](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/04/anwar-gesa-segerakan-peperiksaan-ulangan-spm)
+
+## Artikel 24: Bajet Cuti Sekolah dan Persiapan Sekolah 2027: 6 Cara Ibu Bapa Elak Kewangan Sesak pada Bulan Januari
+
+**Meta description:** Sekolah dibuka semula 4 Januari 2027. Ini 6 cara ibu bapa urus bajet cuti sekolah dan persiapan sekolah supaya Januari tidak sesak.
+
+**Keyword sekunder:** persiapan sekolah 2027, bajet keluarga cuti sekolah, jimat beli barang sekolah, kewangan keluarga Januari, ajar anak urus duit
+
+Bajet cuti sekolah dan persiapan sekolah sering datang serentak dan membebankan keluarga. Cuti akhir tahun sudah bermula, dan sesi persekolahan 2027 akan dibuka pada 4 Januari. Dalam tempoh lebih kurang sebulan, duit keluar untuk aktiviti cuti, makan di luar dan perjalanan, kemudian terus disusuli kasut baru, beg, buku dan yuran.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihat corak yang sama berulang setiap tahun. Ramai ibu bapa berasa tertekan pada awal Januari kerana perbelanjaan cuti sudah menghabiskan wang yang sepatutnya diperuntukkan untuk persekolahan. Berita baiknya, keadaan ini boleh dielakkan dengan perancangan yang mudah, bermula hari ini.
+
+### Tarikh penting yang perlu diingat
+
+Menurut [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kpm-umum-sesi-persekolahan-2027-bermula-4-januari/) dan [The Star](https://www.thestar.com.my/news/nation/2026/10/02/school-session-for-2027-starts-on-jan-4), Kementerian Pendidikan Malaysia mengumumkan sesi persekolahan 2027 bermula pada 4 Januari. Maknanya, ibu bapa mempunyai beberapa minggu sahaja untuk menyusun kewangan antara keperluan cuti dan persediaan sekolah.
+
+Isu kos membesarkan anak juga semakin dibincangkan. [The Star](https://www.thestar.com.my/news/nation/2026/12/02/the-growing-financial-burden-of-raising-children) baru-baru ini menyiarkan pengalaman ibu bapa yang berdepan beban perbelanjaan pendidikan, penjagaan anak dan aktiviti tambahan. Walaupun setiap keluarga berbeza, cabarannya hampir sama: pendapatan terhad, keperluan pula banyak.
+
+### Kenapa Januari terasa begitu berat
+
+Bulan Januari menghimpunkan banyak perbelanjaan dalam satu masa. Barang sekolah, yuran, pakaian seragam dan pengangkutan perlu dibayar hampir serentak. Jika perbelanjaan cuti tidak dikawal pada bulan Disember, keluarga akan memasuki Januari dengan baki yang sedikit dan mungkin terpaksa berhutang.
+
+Masalahnya bukan kerana kita boros, tetapi kerana tiada pengasingan yang jelas antara duit untuk berseronok dan duit untuk keperluan. Apabila semua duit berada dalam satu tempat, kita cenderung berbelanja tanpa sedar.
+
+### 6 cara ibu bapa urus bajet cuti dan persiapan sekolah
+
+1. **Asingkan duit sekolah sekarang.** Jangan tunggu hujung bulan. Buka akaun berasingan atau gunakan sampul khas, dan letakkan dahulu anggaran duit untuk persiapan sekolah. Baki selepas itu barulah digunakan untuk aktiviti cuti. Jika urutannya terbalik, Januari pasti terasa sesak.
+
+2. **Buat senarai barang mengikut anak.** Tulis senarai bagi setiap anak, kemudian semak apa yang masih elok digunakan. Beg tahun lepas mungkin masih baik, botol air dan bekas pensel mungkin masih boleh dipakai. Ukur kaki anak untuk melihat sama ada kasut masih muat.
+
+3. **Bezakan kehendak dan keperluan bersama anak.** Kadang-kadang anak meminta barang baharu kerana rakannya memilikinya. Bincang dengan baik dan terangkan perbezaan antara barang yang diperlukan dan barang yang diingini. Perbualan ini lebih berkesan daripada sekadar menolak permintaan.
+
+4. **Beli secara berperingkat.** Jangan tunggu minggu terakhir sebelum sekolah dibuka kerana pada masa itu kedai sesak dan pilihan terhad. Beli satu atau dua barang setiap minggu supaya perbelanjaan terasa lebih ringan dan mudah dipantau.
+
+5. **Tetapkan bajet cuti yang jelas.** Cuti yang menyeronokkan tidak semestinya mahal. Kanak-kanak lebih mengingati masa bersama ibu bapa berbanding jumlah wang yang dibelanjakan. Pergi ke taman, perpustakaan awam, berkelah di rumah atau memasak bersama. Tetapkan had perbelanjaan cuti dan berhenti apabila had itu dicapai.
+
+6. **Libatkan anak dalam mengurus duit.** Anak sekolah rendah pun boleh belajar. Beri mereka senarai barang sekolah dan bajet yang ditetapkan, kemudian biarkan mereka membantu memilih dan membandingkan harga. Mereka belajar bahawa wang itu terhad, dan ibu bapa pula kurang didesak untuk membeli.
+
+### Pelajaran kewangan yang berpanjangan
+
+Persiapan sekolah sebenarnya peluang terbaik untuk mengajar anak tentang nilai wang. Anak yang terlibat dalam perancangan belajar membuat pilihan, menangguhkan kepuasan dan menghargai barang yang dimiliki. Kemahiran ini akan kekal sehingga mereka dewasa dan mula menguruskan wang sendiri.
+
+Bagi ibu bapa pula, tabiat mengasingkan wang lebih awal boleh digunakan sepanjang tahun, bukan sahaja untuk musim persekolahan. Sedikit disiplin pada bulan Disember mampu memberi ketenangan yang besar pada bulan Januari.
+
+### Soalan lazim
+
+**Bilakah sesi persekolahan 2027 bermula?** Sesi persekolahan 2027 bermula pada 4 Januari 2027, seperti yang diumumkan oleh Kementerian Pendidikan Malaysia. Ibu bapa digalakkan menyemak notis sekolah masing-masing untuk maklumat lanjut tentang hari pertama persekolahan.
+
+**Bilakah masa terbaik untuk membeli barang sekolah?** Lebih baik membeli secara berperingkat bermula awal cuti, dan bukannya pada minggu terakhir sebelum sekolah dibuka. Cara ini mengelakkan kesesakan di kedai dan membolehkan ibu bapa membandingkan harga dengan tenang.
+
+**Bagaimana cara mengajar anak tentang bajet?** Beri anak senarai barang dan bajet yang ditetapkan, kemudian libatkan mereka dalam memilih dan membandingkan harga. Terangkan perbezaan antara keperluan dan kehendak dengan contoh yang mudah difahami.
+
+### Penutup
+
+Cuti sekolah sepatutnya menjadi masa yang menggembirakan untuk keluarga, bukan punca tekanan kewangan pada bulan Januari. Dengan mengasingkan duit sekolah lebih awal, membeli secara berperingkat dan melibatkan anak dalam perancangan, ibu bapa boleh menikmati cuti dengan lebih tenang. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang mempunyai ramai anak bersekolah.
+
+Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kpm-umum-sesi-persekolahan-2027-bermula-4-januari/), [The Star](https://www.thestar.com.my/news/nation/2026/10/02/school-session-for-2027-starts-on-jan-4), [The Star](https://www.thestar.com.my/news/nation/2026/12/02/the-growing-financial-burden-of-raising-children)
