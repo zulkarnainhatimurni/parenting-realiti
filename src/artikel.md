@@ -1588,3 +1588,128 @@ Bagi ibu bapa pula, tabiat mengasingkan wang lebih awal boleh digunakan sepanjan
 Cuti sekolah sepatutnya menjadi masa yang menggembirakan untuk keluarga, bukan punca tekanan kewangan pada bulan Januari. Dengan mengasingkan duit sekolah lebih awal, membeli secara berperingkat dan melibatkan anak dalam perancangan, ibu bapa boleh menikmati cuti dengan lebih tenang. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang mempunyai ramai anak bersekolah.
 
 Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kpm-umum-sesi-persekolahan-2027-bermula-4-januari/), [The Star](https://www.thestar.com.my/news/nation/2026/10/02/school-session-for-2027-starts-on-jan-4), [The Star](https://www.thestar.com.my/news/nation/2026/12/02/the-growing-financial-burden-of-raising-children)
+
+## Artikel 25: Simpan SSPN Raih RM303 Juta dalam BMS 2026: 6 Cara Ibu Bapa Mula Menabung untuk Pendidikan Anak
+
+**Meta description:** Simpan SSPN raih deposit RM303.15 juta dalam BMS 2026. Ketahui manfaat SSPN dan 6 cara mudah ibu bapa mula menabung untuk pendidikan anak.
+
+**Keyword sekunder:** simpanan pendidikan anak, pelepasan cukai SSPN, geran sepadan SSPN, tabungan anak, PTPTN
+
+Simpan SSPN kembali menjadi perhatian ibu bapa selepas Bulan Menabung Simpan SSPN (BMS) 2026 berjaya mengumpul deposit sebanyak RM303.15 juta. Angka ini menunjukkan semakin ramai keluarga mula memikirkan kos pendidikan anak secara serius, bukan lagi sekadar menunggu sehingga anak hampir tamat sekolah.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya sering mendengar ibu bapa berkata mereka akan mula menyimpan "apabila ada lebihan nanti". Masalahnya, lebihan itu jarang tiba. Artikel ini menerangkan fakta terkini tentang Simpan SSPN dan langkah mudah untuk memulakan simpanan pendidikan anak, walaupun dengan jumlah yang kecil.
+
+### Apa yang berlaku dalam BMS 2026
+
+Menurut laporan [Kosmo](https://www.kosmo.com.my/2026/12/05/bms-2026-raih-deposit-simpan-sspn-lebih-rm303-juta/) dan [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/simpan-sspn-terima-deposit-rm303-15-juta-sempena-bms-2026/), Perbadanan Tabung Pendidikan Tinggi Nasional (PTPTN) menerima deposit Simpan SSPN berjumlah RM303.15 juta sepanjang kempen BMS 2026. Jumlah ini mewakili 121.26 peratus daripada sasaran awal sebanyak RM250 juta.
+
+Kempen tersebut berlangsung dari 25 September hingga 1 November 2026, dan diadakan sempena Hari Menabung Sedunia pada 31 Oktober. Tahun ini merupakan penganjuran kali kesembilan BMS sejak ia mula diperkenalkan oleh PTPTN pada tahun 2018.
+
+PTPTN turut mengingatkan beberapa manfaat utama Simpan SSPN, iaitu:
+
+1. Pelepasan cukai pendapatan ke atas simpanan bersih sehingga RM8,000 setahun.
+2. Perlindungan takaful percuma kepada pendeposit.
+3. Geran Sepadan sehingga RM10,000 secara percuma bagi keluarga yang layak.
+4. Kadar dividen yang kompetitif, simpanan dijamin kerajaan dan patuh Syariah.
+
+Maklumat lanjut boleh disemak melalui portal rasmi PTPTN atau aplikasi myPTPTN.
+
+### Kenapa simpanan pendidikan perlu bermula awal
+
+Kos pendidikan tidak berhenti pada yuran sekolah. Apabila anak melangkah ke peringkat pengajian tinggi, ibu bapa perlu memikirkan yuran pendaftaran, penginapan, pengangkutan, peralatan dan perbelanjaan harian. Jika semua ini perlu disediakan dalam masa yang singkat, tekanannya amat besar.
+
+Simpanan yang dimulakan awal memberi kelebihan masa. Jumlah bulanan yang kecil, apabila dikumpul selama sepuluh atau lima belas tahun, boleh menjadi dana yang bermakna. Lebih penting lagi, ibu bapa tidak perlu bergantung sepenuhnya kepada pinjaman apabila anak sudah bersedia menyambung pengajian.
+
+### 6 cara ibu bapa mula menabung untuk pendidikan anak
+
+1. **Mulakan dengan jumlah yang mampu.** Tidak perlu menunggu gaji naik. RM20 atau RM50 sebulan sudah memadai sebagai permulaan. Yang paling penting ialah konsisten, bukan jumlah yang besar.
+
+2. **Simpan dahulu, belanja kemudian.** Jadikan simpanan pendidikan sebagai perkara pertama yang ditolak apabila gaji masuk. Jika ada kemudahan potongan automatik melalui bank atau majikan, gunakannya supaya simpanan tidak bergantung kepada ingatan atau baki hujung bulan.
+
+3. **Manfaatkan pelepasan cukai.** Bagi ibu bapa yang membayar cukai pendapatan, simpanan bersih dalam SSPN layak mendapat pelepasan cukai sehingga RM8,000 setahun. Ini bermakna wang yang disimpan untuk anak turut membantu mengurangkan cukai yang perlu dibayar.
+
+4. **Semak kelayakan Geran Sepadan.** PTPTN menawarkan Geran Sepadan sehingga RM10,000 bagi keluarga yang layak. Syarat kelayakan perlu disemak sendiri melalui saluran rasmi PTPTN supaya ibu bapa mendapat maklumat yang tepat dan terkini.
+
+5. **Salurkan wang hadiah anak ke dalam simpanan.** Duit raya, hadiah hari jadi dan pemberian datuk nenek sering habis dibelanjakan untuk mainan. Cuba masukkan sebahagian daripadanya ke dalam akaun simpanan pendidikan anak. Dalam tempoh beberapa tahun, jumlahnya akan terasa perbezaannya.
+
+6. **Libatkan anak dalam proses menabung.** Tunjukkan kepada anak bahawa ada wang yang disimpan khas untuk pendidikan mereka. Terangkan dengan bahasa yang mudah bahawa menyimpan ialah persediaan untuk masa depan. Kanak-kanak yang melihat ibu bapa menyimpan dengan konsisten lebih mudah membina tabiat yang sama.
+
+### Menabung juga satu pelajaran untuk anak
+
+Dalam pengalaman saya bersama kanak-kanak, nilai menabung paling berkesan diajar melalui contoh. Anak yang biasa melihat ibu bapa mengasingkan wang untuk tujuan tertentu akan memahami bahawa wang perlu dirancang, bukan sekadar dibelanjakan.
+
+Ibu bapa boleh menjadikan tarikh simpanan bulanan sebagai rutin keluarga. Contohnya, setiap kali membuat simpanan, ceritakan kepada anak apa yang ingin dicapai. Perbualan kecil seperti ini membina kefahaman anak tentang matlamat dan kesabaran, dua kemahiran yang sangat berguna apabila mereka dewasa.
+
+### Soalan lazim
+
+**Apakah Simpan SSPN?** Simpan SSPN ialah skim simpanan pendidikan yang dikendalikan oleh PTPTN untuk membantu ibu bapa dan penjaga menyimpan bagi pendidikan tinggi anak. Simpanan ini dijamin kerajaan, patuh Syariah dan menawarkan dividen yang kompetitif.
+
+**Berapakah pelepasan cukai yang boleh dituntut melalui SSPN?** Menurut PTPTN, simpanan bersih dalam SSPN layak mendapat pelepasan cukai pendapatan sehingga RM8,000 setahun. Ibu bapa disarankan menyemak syarat terkini dengan Lembaga Hasil Dalam Negeri atau PTPTN sebelum membuat tuntutan.
+
+**Bagaimana cara mengetahui kelayakan Geran Sepadan SSPN?** Kelayakan Geran Sepadan bergantung kepada syarat yang ditetapkan oleh PTPTN. Cara paling tepat ialah menyemak melalui portal rasmi PTPTN atau aplikasi myPTPTN.
+
+### Penutup
+
+Kejayaan BMS 2026 mengumpul RM303.15 juta membuktikan bahawa semakin ramai keluarga mula mengambil langkah awal untuk masa depan pendidikan anak. Simpanan tidak perlu bermula dengan jumlah yang besar. Apa yang diperlukan ialah keputusan untuk bermula hari ini dan disiplin untuk meneruskannya. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang mempunyai anak kecil.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/05/bms-2026-raih-deposit-simpan-sspn-lebih-rm303-juta/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/simpan-sspn-terima-deposit-rm303-15-juta-sempena-bms-2026/)
+
+## Artikel 26: Kanak-kanak Diserang Anjing Liar di Pantai Balok: 7 Langkah Keselamatan Anak Ketika Bercuti di Pantai
+
+**Meta description:** Kanak-kanak 4 tahun diserang anjing liar di Pantai Balok. Ketahui 7 langkah keselamatan anak di pantai dan tindakan segera jika anak digigit anjing.
+
+**Keyword sekunder:** anjing liar serang kanak-kanak, keselamatan anak di pantai, gigitan anjing, cuti sekolah, Pantai Balok Kuantan
+
+Kes kanak-kanak diserang anjing liar di Pantai Balok, Kuantan, mengingatkan ibu bapa bahawa keselamatan anak di tempat awam bukan sahaja tentang air dan ombak. Ketika cuti sekolah sedang berlangsung dan ramai keluarga membawa anak ke pantai, risiko daripada haiwan liar juga perlu diambil kira.
+
+Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya berasa amat tersentuh membaca kisah ini. Ibu kanak-kanak tersebut berada hanya beberapa langkah dari anaknya. Ini menunjukkan bahawa kejadian sebegini boleh berlaku kepada sesiapa sahaja, walaupun ibu bapa sentiasa berada berdekatan.
+
+### Apa yang berlaku di Pantai Balok
+
+Menurut laporan [Sinar Harian](https://www.sinarharian.com.my/article/806921/berita/semasa/saya-rebut-anak-daripada-enam-anjing-liar), seorang kanak-kanak lelaki berusia empat tahun sedang bermain pasir di Pantai Balok pada suatu petang Ahad apabila sekumpulan anjing liar menyerang dan mengheretnya. Ibunya yang mendengar jeritan anak segera bertindak dan berjaya merampas anaknya daripada anjing-anjing tersebut.
+
+Kanak-kanak itu mengalami kecederaan di kepala dan leher. Dia dibawa ke klinik kesihatan berhampiran sebelum dirujuk ke Hospital Tengku Ampuan Afzan, Kuantan. [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1738847/mangsa-serangan-anjing-di-pantai-balok-jalani-pembedahan) melaporkan mangsa menjalani pembedahan, manakala [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740063/3-anjing-liar-serang-budak-4-tahun-di-pantai-balok-ditangkap) dan [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443507/3-anjing-liar-serang-kanak-kanak-di-pantai-balok-ditangkap) melaporkan tiga ekor anjing liar yang terlibat telah ditangkap. Terkini, [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1444434/kecederaan-kanak-kanak-4-tahun-diserang-6-anjing-semakin-baik) dan [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1743391/budak-cedera-diserang-enam-ekor-anjing-kian-pulih-dibenar-keluar) melaporkan keadaan kanak-kanak itu semakin pulih.
+
+Kita doakan agar adik tersebut sembuh sepenuhnya dan keluarganya terus diberi kekuatan.
+
+### Kenapa kanak-kanak kecil lebih berisiko
+
+Kanak-kanak bawah enam tahun bertubuh kecil, jadi kepala dan leher mereka berada pada paras yang mudah dicapai oleh anjing. Mereka juga cenderung berlari atau menjerit apabila takut, dan tindakan ini boleh mencetuskan naluri mengejar pada haiwan. Selain itu, kanak-kanak kecil belum mampu menilai bahaya, jadi mereka mungkin mendekati haiwan tanpa rasa curiga.
+
+Di kawasan terbuka seperti pantai, anjing liar kadangkala bergerak dalam kumpulan. Haiwan yang berkumpul lebih berani dan lebih sukar dikawal berbanding seekor anjing yang bersendirian.
+
+### 7 langkah keselamatan anak ketika bercuti di pantai
+
+1. **Tinjau kawasan sebelum anak bermain.** Sebelum membenarkan anak bermain, perhatikan sama ada terdapat anjing liar berkeliaran, terutamanya yang berkumpul beberapa ekor. Jika ada, pilih kawasan lain yang lebih ramai pengunjung.
+
+2. **Kekalkan anak dalam jarak capaian.** Bagi kanak-kanak kecil, jarak beberapa langkah sudah cukup jauh apabila sesuatu berlaku dengan pantas. Pastikan anak sentiasa berada dalam jarak yang boleh dicapai dengan tangan.
+
+3. **Bahagikan tugas pengawasan.** Jika kedua-dua ibu bapa hadir, tetapkan seorang yang bertanggungjawab memerhati anak pada satu-satu masa. Pengawasan yang jelas lebih berkesan berbanding kedua-duanya menyangka pihak lain sedang memerhati.
+
+4. **Ajar anak cara bertindak apabila anjing mendekat.** Ajar anak supaya tidak berlari dan tidak menjerit. Sebaliknya, berdiri diam, rapatkan tangan ke badan dan elakkan merenung mata anjing tersebut.
+
+5. **Ajar posisi melindungi diri.** Jika anak terjatuh atau diserang, ajar mereka meringkukkan badan dan menggunakan tangan untuk melindungi muka serta leher. Latihan ini boleh dilakukan di rumah dalam bentuk permainan supaya anak lebih mudah mengingatinya.
+
+6. **Ambil tindakan segera jika anak digigit atau dicakar.** Basuh luka dengan sabun dan air yang mengalir untuk beberapa minit, kemudian segera dapatkan rawatan di klinik atau hospital. Maklumkan kepada doktor bahawa luka itu disebabkan oleh anjing liar supaya rawatan yang sesuai dapat diberikan.
+
+7. **Laporkan kepada pihak berkuasa.** Buat laporan kepada pihak berkuasa tempatan atau polis supaya tindakan dapat diambil terhadap anjing liar tersebut sebelum ada mangsa lain.
+
+### Jaga emosi anak selepas kejadian
+
+Kecederaan fizikal boleh sembuh, tetapi kesan emosi kadangkala mengambil masa yang lebih lama. Kanak-kanak yang mengalami serangan haiwan mungkin menjadi takut untuk keluar rumah, kerap menangis pada waktu malam atau takut melihat haiwan lain.
+
+Jangan paksa anak untuk segera menjadi berani. Peluk mereka, dengar cerita mereka dan beri ruang untuk mereka meluahkan perasaan. Jika ketakutan itu berlarutan dan mengganggu rutin harian, dapatkan nasihat daripada pakar kesihatan kanak-kanak.
+
+### Soalan lazim
+
+**Apakah yang perlu dilakukan sejurus anak digigit anjing?** Basuh luka dengan sabun dan air yang mengalir, kemudian segera bawa anak ke klinik atau hospital untuk pemeriksaan. Jangan tunggu sehingga keesokan harinya walaupun luka kelihatan kecil.
+
+**Bagaimana mengajar anak berdepan dengan anjing?** Ajar anak supaya tidak berlari atau menjerit, sebaliknya berdiri diam dengan tangan rapat ke badan. Latih langkah ini melalui permainan di rumah supaya anak lebih mudah mengingatinya ketika berada dalam situasi sebenar.
+
+**Ke mana perlu melaporkan anjing liar yang berbahaya?** Ibu bapa boleh membuat aduan kepada pihak berkuasa tempatan di kawasan berkenaan atau membuat laporan polis, terutamanya jika anjing tersebut telah menyerang orang awam.
+
+### Penutup
+
+Cuti sekolah ialah masa terbaik untuk mencipta kenangan bersama anak, dan pantai sentiasa menjadi pilihan keluarga. Dengan meninjau kawasan, mengekalkan pengawasan yang rapat dan mengajar anak cara bertindak, risiko dapat dikurangkan. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang merancang membawa anak bercuti ke pantai.
+
+Sumber: [Sinar Harian](https://www.sinarharian.com.my/article/806921/berita/semasa/saya-rebut-anak-daripada-enam-anjing-liar), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1738847/mangsa-serangan-anjing-di-pantai-balok-jalani-pembedahan), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1740063/3-anjing-liar-serang-budak-4-tahun-di-pantai-balok-ditangkap), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1443507/3-anjing-liar-serang-kanak-kanak-di-pantai-balok-ditangkap), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1444434/kecederaan-kanak-kanak-4-tahun-diserang-6-anjing-semakin-baik), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1743391/budak-cedera-diserang-enam-ekor-anjing-kian-pulih-dibenar-keluar)
