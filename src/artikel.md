@@ -1769,3 +1769,115 @@ Ibu bapa boleh menggunakan peluang ini untuk menerangkan bahawa nilai sesebuah m
 Sumbangan 100 kilogram beras di Melalap mengingatkan kita bahawa kos perkahwinan ialah cabaran sebenar bagi banyak keluarga. Dengan perancangan awal, perbincangan terbuka dan contoh yang baik kepada anak, ibu bapa boleh memastikan majlis perkahwinan anak kelak menjadi detik gembira, bukan permulaan kepada hutang. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang sedang merancang kenduri anak.
 
 Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2644126), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1745169/pengantin-di-melalap-bakal-dapat-sumbangan-100kg-beras-mulai-tahun), [Kosmo](https://www.kosmo.com.my/2026/12/05/kahwin-tahun-depan-dapat-100-kilo-beras/)
+
+## Artikel 28: Tiga Guru Didakwa Kes Soalan SPM Bocor: 6 Cara Ibu Bapa Ajar Anak Integriti dan Etika Berkongsi di Media Sosial
+
+**Meta description:** Tiga guru berdepan lapan pertuduhan kes soalan SPM bocor. Ini 6 cara ibu bapa ajar anak integriti dan etika berkongsi di WhatsApp.
+
+**Keyword sekunder:** soalan SPM bocor, integriti pelajar, anak dan WhatsApp, etika media sosial remaja, Akta Rahsia Rasmi
+
+Kes soalan SPM bocor kembali menjadi perhatian apabila tiga guru dijangka didakwa di mahkamah, masing-masing berdepan lapan pertuduhan. Bagi ibu bapa, isu ini bukan sekadar berita jenayah. Ia membuka ruang untuk kita berbincang dengan anak tentang integriti, kejujuran dalam peperiksaan, dan tanggungjawab setiap kali mereka menekan butang kongsi di telefon.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat cabaran ini dari dua sudut. Pertama, bagaimana anak-anak kita memahami nilai usaha sendiri. Kedua, bagaimana mereka berdepan dengan maklumat yang tersebar laju dalam kumpulan WhatsApp dan media sosial.
+
+### Apa yang berlaku dalam kes ini
+
+Menurut kenyataan Ketua Polis Perak yang dilaporkan oleh Kosmo, tiga individu yang ditahan sejak 2 Disember lalu masing-masing berdepan lapan pertuduhan di bawah Akta Rahsia Rasmi 1972. Pendakwaan dijadualkan di Mahkamah Sesyen Ipoh, dan kesalahan tersebut membawa hukuman penjara tidak kurang setahun dan tidak melebihi tujuh tahun. Menteri Dalam Negeri sebelum ini mengesahkan ketiga-tiga individu tersebut merupakan guru. Sinar Harian turut melaporkan perkembangan yang sama.
+
+Perdana Menteri juga menegaskan bahawa tindakan tegas akan diambil terhadap mereka yang terlibat. Dalam masa yang sama, calon yang terjejas perlu menduduki semula kertas berkenaan, dan tempoh peperiksaan ulangan telah dipendekkan kepada 11 hingga 18 Januari 2027.
+
+Polis turut menasihati orang ramai supaya tidak membuat sebarang spekulasi yang boleh mengganggu siasatan atau menimbulkan kegusaran dalam masyarakat. Nasihat ini sangat relevan kepada keluarga, kerana spekulasi sering bermula dalam kumpulan sembang yang anak-anak kita sendiri sertai.
+
+### Mengapa isu ini penting untuk ibu bapa
+
+Remaja hari ini membesar dengan telefon di tangan. Apabila sesuatu isu tular, gambar, tangkap layar dan cerita yang belum disahkan beredar dengan sangat cepat. Ramai remaja berkongsi bukan kerana niat jahat, tetapi kerana ingin tahu atau kerana kawan yang menghantarnya terlebih dahulu.
+
+Masalahnya, ramai anak tidak nampak garis pemisah antara sekadar ingin tahu dengan terlibat. Mereka mungkin merasakan bahawa menekan butang kongsi bukanlah satu tindakan yang serius. Di sinilah peranan ibu bapa menjadi sangat penting, bukan untuk menakutkan anak, tetapi untuk membantu mereka memahami kesan setiap pilihan.
+
+### 6 cara ibu bapa ajar anak integriti dan etika berkongsi
+
+1. **Mulakan dengan perbualan, bukan ceramah.** Tanya anak secara santai, contohnya "Kalau kawan hantar gambar soalan peperiksaan dalam kumpulan, apa yang kamu akan buat?" Dengar jawapan mereka sehingga habis sebelum memberi pandangan. Daripada jawapan itu, kita dapat menilai sejauh mana kefahaman mereka.
+
+2. **Ajar satu peraturan yang mudah diingat.** Maklumat yang tidak pasti asal usulnya jangan disimpan dan jangan dikongsi. Jika kumpulan sembang mula menyebarkan bahan yang meragukan, anak boleh memilih untuk tidak memberi respons atau keluar daripada kumpulan tersebut.
+
+3. **Terangkan bahawa berkongsi juga satu tindakan.** Bantu anak faham bahawa setiap perkongsian mempunyai kesan. Ia boleh mengganggu siasatan, menimbulkan kebimbangan, atau menjejaskan rakan-rakan lain yang sedang berusaha dengan jujur.
+
+4. **Tunjukkan contoh melalui tingkah laku kita sendiri.** Anak belajar lebih banyak daripada apa yang mereka lihat. Jika ibu bapa sendiri gemar menyebarkan berita yang belum disahkan dalam kumpulan keluarga, sukar untuk mengharapkan anak bertindak berbeza. Biasakan diri menyemak sumber sebelum berkongsi.
+
+5. **Puji usaha, bukan markah semata-mata.** Anak yang merasakan mereka mesti mendapat keputusan cemerlang walau dengan apa cara sekalipun lebih mudah terpengaruh dengan jalan pintas. Hargai usaha, disiplin dan kemajuan mereka supaya keputusan peperiksaan tidak menjadi satu-satunya ukuran nilai diri.
+
+6. **Sokong calon yang terjejas dari segi emosi.** Bagi keluarga yang mempunyai anak calon SPM, peperiksaan ulangan pada bulan Januari boleh menimbulkan rasa kecewa. Ingatkan anak bahawa mereka tidak bersalah, bantu mereka susun semula jadual ulang kaji, dan pastikan mereka masih mendapat rehat yang cukup sepanjang cuti sekolah.
+
+### Membina budaya jujur di rumah
+
+Integriti tidak dibina dalam sehari. Ia bermula daripada perkara kecil di rumah, seperti mengaku kesilapan, memulangkan baki duit yang terlebih, atau menyiapkan kerja sekolah sendiri walaupun ada jalan yang lebih mudah. Apabila anak melihat ibu bapa menghargai kejujuran lebih daripada kesempurnaan, mereka akan membawa nilai itu ke sekolah dan ke dalam kehidupan dewasa.
+
+Isu kebocoran soalan peperiksaan juga boleh dijadikan bahan perbincangan keluarga tentang tanggungjawab orang dewasa. Anak perlu tahu bahawa sistem pendidikan bergantung kepada kepercayaan, dan setiap individu, sama ada guru, pelajar atau ibu bapa, mempunyai peranan menjaga kepercayaan tersebut.
+
+### Soalan lazim
+
+**Apakah pertuduhan yang dihadapi oleh tiga guru dalam kes soalan SPM bocor?** Menurut kenyataan polis yang dilaporkan media, setiap seorang berdepan lapan pertuduhan di bawah Akta Rahsia Rasmi 1972, dengan hukuman penjara antara setahun hingga tujuh tahun jika disabitkan kesalahan.
+
+**Bilakah peperiksaan ulangan SPM 2026 akan diadakan?** Tempoh peperiksaan ulangan bagi kertas yang terjejas telah dipendekkan kepada 11 hingga 18 Januari 2027. Ibu bapa disarankan merujuk makluman rasmi sekolah dan Lembaga Peperiksaan untuk jadual terkini.
+
+**Apakah yang patut anak lakukan jika menerima gambar soalan peperiksaan dalam kumpulan WhatsApp?** Anak tidak patut menyimpan atau berkongsi bahan tersebut. Mereka boleh memaklumkan kepada ibu bapa atau guru yang dipercayai, dan menjauhkan diri daripada perbincangan yang menyebarkan spekulasi.
+
+### Penutup
+
+Kes soalan SPM bocor ini mengingatkan kita bahawa integriti perlu dipupuk sejak awal, dan rumah ialah tempat terbaik untuk memulakannya. Dengan perbualan yang terbuka, peraturan yang mudah, dan contoh yang baik daripada ibu bapa, anak-anak kita mampu membuat pilihan yang betul walaupun ketika rakan sebaya memilih sebaliknya. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak di sekolah menengah.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/07/spm-bocor-tiga-guru-bakal-berdepan-lapan-pertuduhan/), [Sinar Harian](https://www.sinarharian.com.my/article/807643/berita/semasa/tiga-guru-berdepan-lapan-pertuduhan-setiap-seorang), [Sinar Harian](https://www.sinarharian.com.my/article/807593/berita/nasional/spm-bocor-tindakan-tegas-akan-dikenakan-terhadap-pelaku--pm), [Sinar Harian](https://www.sinarharian.com.my/article/807526/berita/nasional/spm-2026-tempoh-peperiksaan-ulangan-dipendekkan-11-18-januari-2027)
+
+## Artikel 29: MPV Dihempap Lori Sawit di Lahad Datu: 6 Langkah Keselamatan Memandu Bersama Anak Ketika Cuti Sekolah
+
+**Meta description:** Seorang bapa maut, anak-anak cedera apabila MPV dihempap lori sawit di Lahad Datu. Ini 6 langkah keselamatan memandu bersama anak.
+
+**Keyword sekunder:** keselamatan memandu bersama anak, tali pinggang keledar belakang, kerusi keselamatan kanak-kanak, perjalanan jauh cuti sekolah, jarak selamat dengan lori
+
+Keselamatan memandu bersama anak kembali menjadi perhatian selepas sebuah kemalangan di Lahad Datu, Sabah, apabila sebuah MPV yang membawa satu keluarga dihempap lori bermuatan kelapa sawit. Seorang bapa meninggal dunia di tempat kejadian, manakala anak-anaknya cedera. Ketika ramai keluarga sedang merancang perjalanan jauh sempena cuti sekolah, berita ini mengingatkan kita tentang perkara yang boleh kita kawal setiap kali membawa anak di jalan raya.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya ingin menegaskan bahawa kemalangan ini bukan berpunca daripada kecuaian keluarga tersebut. Namun, ia memberi peringatan kepada kita semua bahawa bahaya di jalan raya sering datang daripada kenderaan lain, dan persediaan dalam kereta sendiri amat penting.
+
+### Apa yang berlaku di Lahad Datu
+
+Menurut laporan Sinar Harian dan Kosmo, kemalangan berlaku pada pagi Ahad di Kampung Sri Hak Tungku, Lahad Datu. Sebuah lori 10 tan yang membawa buah kelapa sawit dipercayai hilang kawalan lalu terbalik dan menghempap sebuah Perodua Alza yang datang dari arah bertentangan. MPV tersebut dinaiki seorang bapa bersama ahli keluarganya.
+
+Ketua Polis Daerah Lahad Datu memaklumkan siasatan awal mendapati lori tersebut hilang kawalan dan memasuki laluan bertentangan. Orang awam membantu mengeluarkan beberapa mangsa dan menghantar mereka ke klinik kesihatan berhampiran, manakala anggota bomba mengeluarkan seorang mangsa yang tersepit. Mangsa tersebut, iaitu bapa kepada kanak-kanak terbabit, disahkan meninggal dunia di lokasi. Pemandu lori pula dipercayai melarikan diri. Butiran lanjut masih dalam siasatan pihak berkuasa.
+
+### Mengapa ibu bapa perlu ambil perhatian
+
+Cuti sekolah ialah musim perjalanan jauh. Ramai keluarga pulang ke kampung atau bercuti, dan kebanyakan perjalanan melibatkan jalan luar bandar yang dikongsi bersama kenderaan berat seperti lori. Kita tidak boleh mengawal cara orang lain memandu, tetapi kita boleh memastikan setiap ahli keluarga dalam kereta berada dalam keadaan paling selamat.
+
+### 6 langkah keselamatan memandu bersama anak
+
+1. **Pastikan semua penumpang memakai tali pinggang keledar, termasuk di tempat duduk belakang.** Kanak-kanak sering mahu berbaring di kerusi belakang ketika perjalanan jauh, terutamanya apabila mengantuk. Walaupun mereka merungut, pastikan tali pinggang keledar sentiasa dipakai, termasuk ketika tidur.
+
+2. **Gunakan kerusi keselamatan kanak-kanak yang sesuai.** Anak kecil perlu duduk di kerusi keselamatan yang sesuai dengan umur, berat dan ketinggian mereka. Pastikan kerusi dipasang dengan betul mengikut panduan pengeluar dan diperiksa sebelum perjalanan jauh.
+
+3. **Jaga jarak selamat dengan kenderaan berat.** Elakkan memandu terlalu rapat di belakang lori dan jangan memotong di selekoh atau di kawasan yang pandangan terhad. Apabila melihat lori datang dari arah bertentangan di jalan yang sempit, perlahankan kenderaan dan beri ruang secukupnya.
+
+4. **Rancang perjalanan dan berehat dengan kerap.** Bertolak lebih awal supaya tidak tergesa-gesa, dan berhenti berehat kira-kira setiap dua jam. Rehat membantu pemandu kekal segar dan memberi peluang kepada anak-anak untuk meregangkan badan.
+
+5. **Jangan memandu dalam keadaan mengantuk.** Gabungan pemandu yang letih dan suasana kereta yang bising dengan suara anak-anak boleh menjejaskan tumpuan. Jika rasa mengantuk, berhenti di kawasan rehat yang selamat atau bertukar pemandu.
+
+6. **Ajar anak perkara asas kecemasan.** Anak yang lebih besar perlu tahu nombor kecemasan 999, menghafal nombor telefon ibu bapa, dan tahu cara membuka tali pinggang keledar sendiri. Pengetahuan asas ini membantu mereka bertindak dengan lebih tenang jika berlaku sesuatu yang tidak diingini.
+
+### Persediaan sebelum perjalanan jauh
+
+Selain langkah di atas, semak keadaan kenderaan sebelum bertolak, termasuk tayar, brek, lampu dan minyak hitam. Sediakan kit kecemasan ringkas seperti peti pertolongan cemas, lampu suluh, air minuman dan makanan ringan. Simpan juga salinan maklumat perubatan penting anak, seperti alahan atau ubat yang diambil, di tempat yang mudah dicapai.
+
+Bincangkan juga perancangan perjalanan dengan anak-anak. Apabila mereka tahu bila akan berhenti rehat dan berapa lama perjalanan, mereka lebih mudah bekerjasama dan kurang gelisah di dalam kereta.
+
+### Soalan lazim
+
+**Adakah kanak-kanak wajib memakai tali pinggang keledar di tempat duduk belakang?** Semua penumpang, termasuk di tempat duduk belakang, digalakkan memakai tali pinggang keledar atau menggunakan kerusi keselamatan kanak-kanak yang sesuai. Ibu bapa boleh merujuk panduan rasmi pihak berkuasa pengangkutan untuk syarat terkini.
+
+**Berapa kerap perlu berhenti rehat ketika memandu jauh bersama anak?** Amalan yang baik ialah berhenti kira-kira setiap dua jam, atau lebih awal jika pemandu berasa letih atau anak-anak perlu berehat.
+
+**Bagaimana cara selamat memandu berhampiran lori di jalan luar bandar?** Kekalkan jarak yang selamat, elakkan memotong di selekoh atau kawasan pandangan terhad, dan perlahankan kenderaan apabila lori datang dari arah bertentangan di jalan sempit.
+
+### Penutup
+
+Kemalangan di Lahad Datu ini satu kehilangan yang besar buat keluarga mangsa. Semoga roh arwah dicucuri rahmat, dan isteri serta anak-anaknya cepat sembuh. Bagi kita yang akan membawa anak dalam perjalanan jauh cuti sekolah ini, jadikan berita ini peringatan untuk memastikan setiap perjalanan dirancang dengan selamat. Kongsikan artikel ini dengan keluarga dan rakan yang bakal pulang ke kampung.
+
+Sumber: [Sinar Harian](https://www.sinarharian.com.my/article/807612/berita/semasa/bapa-maut-lima-anak-cedera-mpv-dihempap-lori-muatan-sawit), [Kosmo](https://www.kosmo.com.my/2026/12/06/lelaki-maut-mpv-dihempap-lori-bawa-sawit/)
