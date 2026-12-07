@@ -1881,3 +1881,111 @@ Bincangkan juga perancangan perjalanan dengan anak-anak. Apabila mereka tahu bil
 Kemalangan di Lahad Datu ini satu kehilangan yang besar buat keluarga mangsa. Semoga roh arwah dicucuri rahmat, dan isteri serta anak-anaknya cepat sembuh. Bagi kita yang akan membawa anak dalam perjalanan jauh cuti sekolah ini, jadikan berita ini peringatan untuk memastikan setiap perjalanan dirancang dengan selamat. Kongsikan artikel ini dengan keluarga dan rakan yang bakal pulang ke kampung.
 
 Sumber: [Sinar Harian](https://www.sinarharian.com.my/article/807612/berita/semasa/bapa-maut-lima-anak-cedera-mpv-dihempap-lori-muatan-sawit), [Kosmo](https://www.kosmo.com.my/2026/12/06/lelaki-maut-mpv-dihempap-lori-bawa-sawit/)
+
+## Artikel 30: Dakwaan Cubaan Culik Budak di Sungai Ara Tidak Benar: 6 Cara Ibu Bapa Ajar Anak Keselamatan Diri Tanpa Panik
+
+**Meta description:** Polis sahkan dakwaan cubaan culik budak di Sungai Ara tidak benar. Ini cara ibu bapa semak berita tular dan ajar anak keselamatan diri.
+
+**Keyword sekunder:** keselamatan kanak-kanak, berita tular palsu, cara ajar anak elak penculikan, anak bermain di kawasan parking, kata laluan keluarga
+
+Dakwaan cubaan culik budak di Sungai Ara, Pulau Pinang yang tular di media sosial baru-baru ini telah disahkan tidak benar oleh polis. Namun dalam tempoh beberapa jam sebelum penjelasan itu dikeluarkan, ramai ibu bapa sudah pun berkongsi hantaran tersebut ke kumpulan keluarga dan rakan, sambil meluahkan rasa bimbang. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya faham benar perasaan itu. Berita tentang anak kecil hampir diculik memang menyentuh hati setiap ibu bapa. Tetapi kes ini mengajar kita dua perkara penting: pertama, semak dahulu sebelum berkongsi, dan kedua, persediaan keselamatan anak tetap perlu walaupun sesuatu dakwaan itu tidak benar.
+
+### Apa yang berlaku di Sungai Ara
+
+Menurut laporan Buletin TV3, satu hantaran tular mendakwa seorang kanak-kanak lelaki berusia tujuh tahun hampir diculik di kawasan tempat letak kereta sebuah pangsapuri di Sungai Ara, Bayan Lepas. Bapa kanak-kanak itu turut membuat laporan polis berhubung kejadian yang didakwa berlaku pada malam 4 Disember.
+
+Ketua Polis Daerah Barat Daya, Asisten Komisioner Anuwal Ab Wahab, dalam kenyataannya pada 7 Disember 2026 menjelaskan bahawa semakan rakaman kamera litar tertutup (CCTV) menunjukkan kanak-kanak itu berjalan seorang diri di kawasan tempat letak kereta sebelum menuju ke tangga untuk pulang ke rumah, tanpa diikuti oleh mana-mana individu. Tiada pergerakan mencurigakan dirakam dan kanak-kanak itu tidak mengalami sebarang kecederaan. Laporan tersebut diklasifikasikan sebagai tiada tindakan lanjut.
+
+Polis turut menasihati orang ramai supaya tidak membuat spekulasi atau menyebarkan maklumat yang belum disahkan. Menurut beliau, tindakan boleh diambil terhadap mana-mana pihak yang menyebarkan maklumat palsu yang boleh menimbulkan kebimbangan awam, termasuk di bawah Seksyen 505(b) Kanun Keseksaan dan Seksyen 233 Akta Komunikasi dan Multimedia 1998. Penjelasan yang sama turut dilaporkan oleh Berita Harian dan Free Malaysia Today.
+
+### Kenapa berita palsu tentang kanak-kanak cepat tular
+
+Berita yang melibatkan keselamatan anak mudah tersebar kerana ia menyentuh naluri melindungi dalam diri setiap ibu bapa. Kita rasa bertanggungjawab untuk memberi amaran kepada orang lain secepat mungkin. Malangnya, niat baik itu boleh menyebabkan panik yang tidak perlu, menjejaskan nama baik individu tertentu, dan menyebabkan gambar seorang kanak-kanak tersebar tanpa kawalan. Sebelum menekan butang kongsi, tanya diri sendiri: siapa sumber asal maklumat ini, dan adakah sudah ada kenyataan rasmi daripada polis atau media berita utama?
+
+### 6 cara ibu bapa ajar anak keselamatan diri tanpa menakutkan mereka
+
+1. **Wujudkan kata laluan keluarga.** Pilih satu perkataan atau ayat rahsia yang hanya diketahui oleh ahli keluarga. Jika ada orang datang dan mengaku disuruh oleh ibu atau ayah untuk mengambil anak, tetapi tidak tahu kata laluan itu, anak perlu tahu untuk tidak mengikut orang tersebut.
+
+2. **Ajar anak menjerit dengan ayat yang jelas.** Jika ada orang asing cuba menarik tangannya, ajar anak menjerit "Ini bukan ayah saya!" atau "Ini bukan mak saya!". Jeritan "tolong" sahaja kadang-kadang disangka sebagai anak yang merajuk, tetapi ayat yang jelas akan menarik perhatian orang dewasa di sekeliling.
+
+3. **Hadkan anak kecil bergerak seorang diri di kawasan berisiko.** Kawasan tempat letak kereta, lif dan tangga pangsapuri ialah tempat yang terdedah kepada risiko, bukan sahaja daripada orang asing tetapi juga kenderaan yang keluar masuk. Pada waktu malam, pencahayaan yang malap menyukarkan pemandu melihat kanak-kanak. Bagi anak yang masih kecil, lebih baik ditemani.
+
+4. **Pastikan anak menghafal nombor telefon ibu bapa.** Jangan bergantung sepenuhnya kepada telefon bimbit. Jika anak terpisah atau telefon kehabisan bateri, mereka perlu tahu sekurang-kurangnya satu nombor telefon ibu atau ayah.
+
+5. **Kenal pasti orang dewasa yang selamat.** Ajar anak siapa yang boleh mereka minta bantuan jika berlaku kecemasan, contohnya pengawal keselamatan, jiran yang dikenali, atau ibu yang sedang bersama anak-anaknya. Latih mereka melalui permainan "apa yang kamu akan buat jika..." supaya mereka lebih bersedia.
+
+6. **Bina komunikasi terbuka.** Anak perlu rasa selamat untuk bercerita apa sahaja yang berlaku tanpa takut dimarahi. Anak yang biasa berkongsi cerita akan lebih cepat memberitahu ibu bapa jika ada sesuatu yang membuatnya tidak selesa.
+
+### Cara menyemak berita tular sebelum berkongsi
+
+Biasakan diri untuk menyemak sama ada berita tersebut dilaporkan oleh portal berita utama atau mempunyai kenyataan rasmi polis. Lihat tarikh hantaran kerana ada berita lama yang dikitar semula. Jika ragu-ragu, lebih baik tidak berkongsi. Ibu bapa juga boleh menjadi contoh kepada anak remaja tentang etika menggunakan media sosial dengan berhati-hati sebelum menyebarkan sesuatu.
+
+### Soalan lazim
+
+**Pada usia berapa anak boleh dibenarkan turun ke kawasan parking seorang diri?** Tiada usia tetap kerana ia bergantung kepada kematangan anak dan keadaan persekitaran. Bagi kanak-kanak kecil, terutamanya pada waktu malam, lebih selamat jika mereka ditemani oleh orang dewasa.
+
+**Bagaimana mengajar anak tentang orang asing tanpa membuat mereka takut?** Gunakan bahasa yang tenang dan fokus kepada tindakan yang perlu diambil, bukan cerita menakutkan. Latihan melalui main peranan membantu anak mengingati langkah keselamatan dengan cara yang menyeronokkan.
+
+**Apa yang perlu dibuat jika saya terlanjur berkongsi berita yang palsu?** Padam hantaran tersebut secepat mungkin dan maklumkan kepada kumpulan yang sama bahawa berita itu tidak benar, berserta pautan kenyataan rasmi jika ada.
+
+### Penutup
+
+Kita bersyukur kerana dakwaan di Sungai Ara ini tidak benar dan kanak-kanak tersebut selamat. Namun cuti sekolah ini, ramai anak-anak bermain di kawasan perumahan dan taman. Jadikan kes ini peluang untuk berbincang dengan anak tentang keselamatan diri dengan cara yang tenang, dan untuk kita sendiri lebih berhati-hati sebelum berkongsi berita. Kongsikan artikel ini dengan keluarga dan rakan supaya lebih ramai ibu bapa bersedia.
+
+Sumber: [Buletin TV3](https://www.buletintv3.my/nasional/tular-cubaan-culik-budak-di-sungai-ara-tidak-benar-polis/), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1748905/tular-cubaan-culik-budak-7-tahun-di-sungai-ara-tidak-benar-polis), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/nation/2026/12/07/penang-cops-rule-out-attempted-abduction-of-child-in-sungai-ara)
+
+## Artikel 31: Konsert BTS di Bukit Jalil dan LRT Hingga 1.30 Pagi: 6 Panduan Ibu Bapa Jika Anak Remaja Mahu Pergi Konsert
+
+**Meta description:** Konsert BTS di Bukit Jalil 12 dan 13 Disember, LRT dibuka hingga 1.30 pagi. Panduan ibu bapa jika anak remaja mahu pergi konsert dengan selamat.
+
+**Keyword sekunder:** anak remaja pergi konsert, keselamatan konsert, LRT Bukit Jalil, waktu tren terakhir, penipuan tiket konsert
+
+Konsert BTS di Bukit Jalil hujung minggu ini menjadi buah mulut ramai, terutamanya dalam kalangan remaja yang menggelarkan diri mereka ARMY. Bagi ibu bapa, persoalannya bukan lagi sama ada anak meminati kumpulan ini, tetapi bagaimana mahu memastikan mereka selamat jika dibenarkan pergi. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya pendekatan terbaik ialah merancang bersama anak, bukan sekadar melarang atau melepaskan mereka begitu sahaja.
+
+### Fakta konsert dan perkhidmatan LRT
+
+Menurut laporan Malay Mail dan Kosmo, konsert jelajah dunia BTS "Arirang" akan berlangsung pada Sabtu dan Ahad, 12 dan 13 Disember 2026, bermula jam 7.30 malam di Stadium Nasional Bukit Jalil. Ini merupakan persembahan pertama kumpulan itu di Malaysia sejak 2015.
+
+Rapid KL memaklumkan waktu operasi stesen LRT Bukit Jalil dilanjutkan sehingga 1.30 pagi pada kedua-dua malam tersebut. Namun, waktu terakhir menaiki tren berbeza mengikut laluan. Contohnya, penumpang Laluan Ampang perlu menaiki tren di Bukit Jalil sebelum 1 pagi, manakala penumpang yang mahu ke Laluan Kelana Jaya dan Monorel perlu menaiki tren sebelum 12.30 pagi. Penumpang Laluan Kajang juga perlu menaiki tren sebelum 12.30 pagi kerana perlu bertukar beberapa kali.
+
+Rapid KL menggalakkan orang ramai merancang perjalanan lebih awal, menyemak waktu tren terakhir, menggunakan pengangkutan awam untuk mengelak kesesakan di sekitar Bukit Jalil, serta menggunakan kemudahan Park N' Ride di stesen terpilih. Ketersediaan parkir boleh disemak melalui aplikasi MyRapid PULSE.
+
+### Kenapa ibu bapa perlu terlibat dalam perancangan
+
+Konsert besar bermakna kesesakan orang ramai, perjalanan pulang lewat malam dan kemungkinan anak terpisah daripada rakan-rakan. Jika ibu bapa terus melarang tanpa perbincangan, sesetengah remaja mungkin rasa tidak difahami dan ada yang memilih untuk pergi secara senyap. Keadaan itu lebih berisiko kerana ibu bapa tidak tahu di mana anak berada. Dengan melibatkan diri dalam perancangan, ibu bapa boleh menetapkan syarat keselamatan yang jelas.
+
+### 6 panduan ibu bapa jika anak remaja mahu pergi konsert
+
+1. **Pastikan anak pergi bersama rakan yang dikenali.** Elakkan anak pergi seorang diri. Kenali rakan-rakan yang akan bersamanya dan, jika boleh, simpan nombor telefon salah seorang daripada mereka.
+
+2. **Kongsi lokasi secara langsung sepanjang malam.** Minta anak menghidupkan perkongsian lokasi pada telefonnya. Pastikan telefon dicas penuh sebelum keluar dan bawa bank kuasa (powerbank) sebagai simpanan.
+
+3. **Tetapkan titik pertemuan.** Bincang satu lokasi khusus untuk berkumpul jika anak terpisah daripada rakan-rakannya selepas konsert. Dalam keadaan sesak, rangkaian telefon kadang-kadang perlahan, jadi titik pertemuan yang dipersetujui lebih awal sangat membantu.
+
+4. **Rancang perjalanan pulang dengan teliti.** Semak bersama anak laluan tren yang akan diambil dan waktu terakhir menaiki tren dari Bukit Jalil. Jika ibu bapa mahu menjemput, tetapkan stesen tertentu yang kurang sesak sebagai tempat bertemu, bukannya di hadapan stadium.
+
+5. **Berhati-hati dengan penipuan tiket.** Musim konsert besar sering menarik minat ramai untuk membeli tiket daripada pihak ketiga di media sosial. Ingatkan anak supaya tidak memindahkan wang kepada individu yang tidak dikenali dan berbincang dahulu dengan ibu bapa sebelum membuat sebarang pembayaran.
+
+6. **Sediakan pelan kecemasan.** Pastikan anak tahu nombor kecemasan 999, menghafal sekurang-kurangnya satu nombor telefon ibu bapa, dan tahu untuk meminta bantuan daripada petugas keselamatan atau kakitangan stesen jika berlaku sesuatu.
+
+### Persediaan kecil pada hari konsert
+
+Selain perancangan perjalanan, pastikan anak makan dengan cukup sebelum keluar kerana mereka mungkin beratur lama. Ingatkan anak membawa kad pengenalan atau kad pelajar, sedikit wang tunai sebagai simpanan, serta memakai kasut yang selesa. Simpan telefon dan dompet di dalam beg yang tertutup kerana kawasan yang sesak memudahkan barang tercicir. Jika anak mempunyai masalah kesihatan seperti asma, pastikan ubat dibawa bersama dan rakan-rakannya tahu tentang keadaan tersebut.
+
+### Bincang dengan anak, bukan berleter
+
+Gunakan peluang ini untuk berbincang dengan anak secara matang. Dengar apa yang dia rancang, kemudian tambah syarat keselamatan yang dirasakan perlu. Remaja yang merasakan dirinya dipercayai lebih cenderung untuk mematuhi perjanjian yang dibuat bersama. Selepas konsert, tanyakan pengalamannya. Perbualan seperti ini mengukuhkan hubungan dan membina kepercayaan untuk masa hadapan.
+
+### Soalan lazim
+
+**Sampai pukul berapa LRT Bukit Jalil beroperasi pada malam konsert BTS?** Menurut Rapid KL, stesen LRT Bukit Jalil beroperasi sehingga 1.30 pagi pada 12 dan 13 Disember 2026, tetapi waktu terakhir menaiki tren berbeza mengikut laluan, jadi semak laluan anak lebih awal.
+
+**Adakah selamat membenarkan anak remaja pergi konsert tanpa ibu bapa?** Ia bergantung kepada kematangan anak dan persediaan yang dibuat. Dengan rakan yang dikenali, perkongsian lokasi, titik pertemuan dan pelan perjalanan pulang yang jelas, risiko boleh dikurangkan.
+
+**Bagaimana mengelak tertipu ketika membeli tiket konsert?** Beli hanya melalui saluran rasmi penganjur dan elakkan memindahkan wang kepada individu yang tidak dikenali di media sosial.
+
+### Penutup
+
+Konsert seperti ini mungkin menjadi kenangan yang akan diingati anak sehingga dewasa. Peranan kita sebagai ibu bapa ialah memastikan kenangan itu menyeronokkan dan selamat. Rancang bersama, tetapkan syarat yang jelas dan percayai anak dengan bimbingan. Kongsikan artikel ini dengan ibu bapa lain yang mempunyai anak peminat BTS di rumah.
+
+Sumber: [Malay Mail](https://www.malaymail.com/news/showbiz/2026/12/07/bts-concert-weekend-rapid-kl-extends-bukit-jalil-lrt-hours-until-130am/246337), [Kosmo](https://www.kosmo.com.my/2026/12/07/konsert-bts-lrt-bukit-jalil-beroperasi-hingga-1-30-pagi/)
