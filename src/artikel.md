@@ -1934,58 +1934,58 @@ Kita bersyukur kerana dakwaan di Sungai Ara ini tidak benar dan kanak-kanak ters
 
 Sumber: [Buletin TV3](https://www.buletintv3.my/nasional/tular-cubaan-culik-budak-di-sungai-ara-tidak-benar-polis/), [Berita Harian](https://www.bharian.com.my/berita/kes/2026/12/1748905/tular-cubaan-culik-budak-7-tahun-di-sungai-ara-tidak-benar-polis), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/nation/2026/12/07/penang-cops-rule-out-attempted-abduction-of-child-in-sungai-ara)
 
-## Artikel 31: Konsert BTS di Bukit Jalil dan LRT Hingga 1.30 Pagi: 6 Panduan Ibu Bapa Jika Anak Remaja Mahu Pergi Konsert
+## Artikel 31: Anak Umur 6 Tahun Boleh Masuk Darjah 1 Mulai 2027: 6 Tanda Kesediaan yang Perlu Ibu Bapa Semak
 
-**Meta description:** Konsert BTS di Bukit Jalil 12 dan 13 Disember, LRT dibuka hingga 1.30 pagi. Panduan ibu bapa jika anak remaja mahu pergi konsert dengan selamat.
+**Meta description:** Pindaan Akta Pendidikan diluluskan, anak umur 6 tahun boleh masuk Darjah 1 secara sukarela mulai 2027. Ini tanda kesediaan yang perlu disemak.
 
-**Keyword sekunder:** anak remaja pergi konsert, keselamatan konsert, LRT Bukit Jalil, waktu tren terakhir, penipuan tiket konsert
+**Keyword sekunder:** masuk Darjah 1 umur 6 tahun, pindaan Akta Pendidikan 2026, kesediaan anak ke sekolah, Tahun 1 2027, persediaan prasekolah
 
-Konsert BTS di Bukit Jalil hujung minggu ini menjadi buah mulut ramai, terutamanya dalam kalangan remaja yang menggelarkan diri mereka ARMY. Bagi ibu bapa, persoalannya bukan lagi sama ada anak meminati kumpulan ini, tetapi bagaimana mahu memastikan mereka selamat jika dibenarkan pergi. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya pendekatan terbaik ialah merancang bersama anak, bukan sekadar melarang atau melepaskan mereka begitu sahaja.
+Anak umur 6 tahun boleh masuk Darjah 1 mulai 2027 selepas Dewan Rakyat meluluskan Rang Undang-Undang Pendidikan (Pindaan) 2026. Berita ini disambut dengan pelbagai reaksi. Ada ibu bapa yang teruja kerana anak mereka sudah lama bersedia, ada juga yang bimbang anak masih terlalu kecil. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat soalan paling penting bukan sama ada anak dibenarkan masuk awal, tetapi sama ada anak itu benar-benar sudah sedia.
 
-### Fakta konsert dan perkhidmatan LRT
+### Apa yang diluluskan di Dewan Rakyat
 
-Menurut laporan Malay Mail dan Kosmo, konsert jelajah dunia BTS "Arirang" akan berlangsung pada Sabtu dan Ahad, 12 dan 13 Disember 2026, bermula jam 7.30 malam di Stadium Nasional Bukit Jalil. Ini merupakan persembahan pertama kumpulan itu di Malaysia sejak 2015.
+Menurut laporan The Star dan theSun (Bernama), Dewan Rakyat meluluskan rang undang-undang tersebut pada 7 Disember 2026 melalui undi suara majoriti selepas dibahaskan oleh 30 Ahli Parlimen kerajaan dan pembangkang. Pindaan kepada Akta Pendidikan 1996 ini membenarkan ibu bapa mendaftarkan anak yang belum mencapai umur enam tahun pada 1 Januari tahun persekolahan ke Tahun 1 secara sukarela.
 
-Rapid KL memaklumkan waktu operasi stesen LRT Bukit Jalil dilanjutkan sehingga 1.30 pagi pada kedua-dua malam tersebut. Namun, waktu terakhir menaiki tren berbeza mengikut laluan. Contohnya, penumpang Laluan Ampang perlu menaiki tren di Bukit Jalil sebelum 1 pagi, manakala penumpang yang mahu ke Laluan Kelana Jaya dan Monorel perlu menaiki tren sebelum 12.30 pagi. Penumpang Laluan Kajang juga perlu menaiki tren sebelum 12.30 pagi kerana perlu bertukar beberapa kali.
+Timbalan Menteri Pendidikan, Wong Kah Woh, ketika menggulung perbahasan menjelaskan bahawa pelaksanaan dibuat secara berperingkat dan sukarela bagi tempoh dua tahun, iaitu 2027 dan 2028. Selepas itu, kementerian akan menilai sama ada kemasukan pada umur enam tahun perlu dijadikan wajib atau kekal sebagai pilihan. Jika mahu dijadikan wajib, pindaan baharu perlu dibawa semula ke Dewan Rakyat.
 
-Rapid KL menggalakkan orang ramai merancang perjalanan lebih awal, menyemak waktu tren terakhir, menggunakan pengangkutan awam untuk mengelak kesesakan di sekitar Bukit Jalil, serta menggunakan kemudahan Park N' Ride di stesen terpilih. Ketersediaan parkir boleh disemak melalui aplikasi MyRapid PULSE.
+Menurut theSun, sebanyak 73,509 permohonan diterima bagi kohort pertama murid enam tahun ke Tahun 1 pada 2027. Jumlah ini jauh lebih rendah berbanding unjuran asal sekitar 400,000 kanak-kanak. The Star pula melaporkan kadar penyertaan prasekolah dalam kalangan kanak-kanak lima tahun meningkat kepada 83.92 peratus pada 2025 berbanding 76.65 peratus pada 2020.
 
-### Kenapa ibu bapa perlu terlibat dalam perancangan
+### Kebimbangan yang dibangkitkan
 
-Konsert besar bermakna kesesakan orang ramai, perjalanan pulang lewat malam dan kemungkinan anak terpisah daripada rakan-rakan. Jika ibu bapa terus melarang tanpa perbincangan, sesetengah remaja mungkin rasa tidak difahami dan ada yang memilih untuk pergi secara senyap. Keadaan itu lebih berisiko kerana ibu bapa tidak tahu di mana anak berada. Dengan melibatkan diri dalam perancangan, ibu bapa boleh menetapkan syarat keselamatan yang jelas.
+Ramai Ahli Parlimen membangkitkan isu kesediaan murid, guru dan infrastruktur, serta penilaian yang sesuai untuk kemasukan murid enam tahun. Ada yang mencadangkan saringan kesediaan kanak-kanak dan had 20 hingga 25 murid bagi setiap kelas. Kementerian menegaskan kebajikan murid kekal keutamaan dan maklum balas ibu bapa akan diambil kira. Bagi ibu bapa, keputusan akhir buat masa ini tetap di tangan kita.
 
-### 6 panduan ibu bapa jika anak remaja mahu pergi konsert
+### 6 tanda kesediaan anak sebelum masuk Darjah 1
 
-1. **Pastikan anak pergi bersama rakan yang dikenali.** Elakkan anak pergi seorang diri. Kenali rakan-rakan yang akan bersamanya dan, jika boleh, simpan nombor telefon salah seorang daripada mereka.
+1. **Boleh fokus dalam tempoh yang munasabah.** Perhatikan sama ada anak boleh duduk dan menyiapkan satu aktiviti, seperti mewarna atau menyusun blok, selama 15 hingga 20 minit tanpa mudah terganggu.
 
-2. **Kongsi lokasi secara langsung sepanjang malam.** Minta anak menghidupkan perkongsian lokasi pada telefonnya. Pastikan telefon dicas penuh sebelum keluar dan bawa bank kuasa (powerbank) sebagai simpanan.
+2. **Mampu mengurus diri.** Anak yang sedia biasanya boleh ke tandas sendiri, membuka bekas makanan, memakai kasut dan menjaga barang sendiri. Kemahiran ini sangat penting kerana guru Tahun 1 perlu menguruskan ramai murid serentak.
 
-3. **Tetapkan titik pertemuan.** Bincang satu lokasi khusus untuk berkumpul jika anak terpisah daripada rakan-rakannya selepas konsert. Dalam keadaan sesak, rangkaian telefon kadang-kadang perlahan, jadi titik pertemuan yang dipersetujui lebih awal sangat membantu.
+3. **Bersedia dari segi emosi.** Lihat sama ada anak boleh berpisah dengan ibu bapa tanpa menangis terlalu lama, mampu menenangkan diri apabila kecewa, dan berani meminta bantuan guru.
 
-4. **Rancang perjalanan pulang dengan teliti.** Semak bersama anak laluan tren yang akan diambil dan waktu terakhir menaiki tren dari Bukit Jalil. Jika ibu bapa mahu menjemput, tetapkan stesen tertentu yang kurang sesak sebagai tempat bertemu, bukannya di hadapan stadium.
+4. **Boleh bergaul dan menunggu giliran.** Kemahiran sosial seperti berkongsi, menunggu giliran dan menerima kekalahan semasa bermain menunjukkan anak sedia menyesuaikan diri dalam bilik darjah.
 
-5. **Berhati-hati dengan penipuan tiket.** Musim konsert besar sering menarik minat ramai untuk membeli tiket daripada pihak ketiga di media sosial. Ingatkan anak supaya tidak memindahkan wang kepada individu yang tidak dikenali dan berbincang dahulu dengan ibu bapa sebelum membuat sebarang pembayaran.
+5. **Asas literasi dan numerasi.** Anak tidak perlu sudah lancar membaca, tetapi mengenal huruf, nombor asas dan berminat mendengar cerita membantu mereka mengikuti pembelajaran dengan lebih yakin.
 
-6. **Sediakan pelan kecemasan.** Pastikan anak tahu nombor kecemasan 999, menghafal sekurang-kurangnya satu nombor telefon ibu bapa, dan tahu untuk meminta bantuan daripada petugas keselamatan atau kakitangan stesen jika berlaku sesuatu.
+6. **Mendapat pandangan guru prasekolah.** Guru tadika melihat anak dalam suasana bilik darjah setiap hari. Pandangan mereka sering lebih tepat berbanding pemerhatian kita di rumah sahaja.
 
-### Persediaan kecil pada hari konsert
+### Persediaan ringkas sepanjang cuti sekolah
 
-Selain perancangan perjalanan, pastikan anak makan dengan cukup sebelum keluar kerana mereka mungkin beratur lama. Ingatkan anak membawa kad pengenalan atau kad pelajar, sedikit wang tunai sebagai simpanan, serta memakai kasut yang selesa. Simpan telefon dan dompet di dalam beg yang tertutup kerana kawasan yang sesak memudahkan barang tercicir. Jika anak mempunyai masalah kesihatan seperti asma, pastikan ubat dibawa bersama dan rakan-rakannya tahu tentang keadaan tersebut.
+Cuti sekolah akhir tahun ini boleh dimanfaatkan untuk membantu anak bersedia, tanpa perlu kelas tambahan yang membebankan. Biasakan anak dengan rutin tidur dan bangun awal, latih mereka membuka bekas makanan dan botol air sendiri, dan bacakan buku cerita setiap hari. Bawa anak melawat kawasan sekolah jika berpeluang, dan berbual tentang perkara seronok di sekolah supaya mereka teruja, bukan takut.
 
-### Bincang dengan anak, bukan berleter
+### Jangan jadikan ia perlumbaan
 
-Gunakan peluang ini untuk berbincang dengan anak secara matang. Dengar apa yang dia rancang, kemudian tambah syarat keselamatan yang dirasakan perlu. Remaja yang merasakan dirinya dipercayai lebih cenderung untuk mematuhi perjanjian yang dibuat bersama. Selepas konsert, tanyakan pengalamannya. Perbualan seperti ini mengukuhkan hubungan dan membina kepercayaan untuk masa hadapan.
+Keputusan untuk menghantar anak lebih awal tidak sepatutnya dibuat kerana anak jiran atau saudara mara berbuat demikian. Setiap kanak-kanak berkembang mengikut kadar masing-masing. Anak yang pandai membaca tetapi belum matang dari segi emosi mungkin cepat letih dan hilang minat di sekolah. Sebaliknya, anak yang masuk pada umur tujuh tahun dengan yakin dan gembira mempunyai asas yang kukuh untuk tahun-tahun persekolahan seterusnya.
 
 ### Soalan lazim
 
-**Sampai pukul berapa LRT Bukit Jalil beroperasi pada malam konsert BTS?** Menurut Rapid KL, stesen LRT Bukit Jalil beroperasi sehingga 1.30 pagi pada 12 dan 13 Disember 2026, tetapi waktu terakhir menaiki tren berbeza mengikut laluan, jadi semak laluan anak lebih awal.
+**Adakah anak umur 6 tahun wajib masuk Darjah 1 mulai 2027?** Tidak. Bagi 2027 dan 2028, kemasukan pada umur enam tahun adalah secara sukarela dan ibu bapa boleh memilih sama ada mahu mendaftarkan anak lebih awal atau mengikut umur biasa.
 
-**Adakah selamat membenarkan anak remaja pergi konsert tanpa ibu bapa?** Ia bergantung kepada kematangan anak dan persediaan yang dibuat. Dengan rakan yang dikenali, perkongsian lokasi, titik pertemuan dan pelan perjalanan pulang yang jelas, risiko boleh dikurangkan.
+**Bilakah kemasukan umur 6 tahun mungkin dijadikan wajib?** Kementerian akan menilai pelaksanaan selepas tempoh dua tahun pertama. Sebarang keputusan untuk menjadikannya wajib memerlukan pindaan baharu dibawa ke Dewan Rakyat.
 
-**Bagaimana mengelak tertipu ketika membeli tiket konsert?** Beli hanya melalui saluran rasmi penganjur dan elakkan memindahkan wang kepada individu yang tidak dikenali di media sosial.
+**Bagaimana jika saya tidak pasti anak sudah sedia?** Berbincang dengan guru prasekolah, perhatikan tanda kesediaan seperti kemampuan mengurus diri dan emosi, dan jangan tergesa-gesa membuat keputusan hanya kerana tekanan orang sekeliling.
 
 ### Penutup
 
-Konsert seperti ini mungkin menjadi kenangan yang akan diingati anak sehingga dewasa. Peranan kita sebagai ibu bapa ialah memastikan kenangan itu menyeronokkan dan selamat. Rancang bersama, tetapkan syarat yang jelas dan percayai anak dengan bimbingan. Kongsikan artikel ini dengan ibu bapa lain yang mempunyai anak peminat BTS di rumah.
+Pindaan ini memberi ibu bapa lebih banyak pilihan, dan pilihan itu datang bersama tanggungjawab untuk benar-benar mengenali kesediaan anak sendiri. Masuk sekolah lebih awal bukan perlumbaan. Yang paling penting, anak gembira dan yakin untuk belajar sepanjang tahun-tahun persekolahan mereka. Kongsikan artikel ini dengan ibu bapa lain yang mempunyai anak berumur lima tahun pada tahun ini.
 
-Sumber: [Malay Mail](https://www.malaymail.com/news/showbiz/2026/12/07/bts-concert-weekend-rapid-kl-extends-bukit-jalil-lrt-hours-until-130am/246337), [Kosmo](https://www.kosmo.com.my/2026/12/07/konsert-bts-lrt-bukit-jalil-beroperasi-hingga-1-30-pagi/)
+Sumber: [The Star](https://www.thestar.com.my/news/nation/2026/12/07/six-year-olds-to-be-enrolled-into-year-one-in-stages-from-2027-says-education-ministry), [theSun](https://thesun.my/news/malaysia-news/dewan-rakyat-passes-education-act-amendment-bill-2026-allowing-six-year-olds-into-year-one/)
