@@ -1989,3 +1989,55 @@ Keputusan untuk menghantar anak lebih awal tidak sepatutnya dibuat kerana anak j
 Pindaan ini memberi ibu bapa lebih banyak pilihan, dan pilihan itu datang bersama tanggungjawab untuk benar-benar mengenali kesediaan anak sendiri. Masuk sekolah lebih awal bukan perlumbaan. Yang paling penting, anak gembira dan yakin untuk belajar sepanjang tahun-tahun persekolahan mereka. Kongsikan artikel ini dengan ibu bapa lain yang mempunyai anak berumur lima tahun pada tahun ini.
 
 Sumber: [The Star](https://www.thestar.com.my/news/nation/2026/12/07/six-year-olds-to-be-enrolled-into-year-one-in-stages-from-2027-says-education-ministry), [theSun](https://thesun.my/news/malaysia-news/dewan-rakyat-passes-education-act-amendment-bill-2026-allowing-six-year-olds-into-year-one/)
+
+## Artikel 32: Jerung Yu Sambaran Terdampar di Pantai Kuala Nerus: 6 Tips Keselamatan Bawa Anak ke Pantai Musim Tengkujuh
+
+**Meta description:** Jerung yu sambaran lebih 200kg terdampar di Kuala Nerus, Terengganu. Ini tips keselamatan bawa anak ke pantai ketika musim tengkujuh.
+
+**Keyword sekunder:** jerung terdampar Terengganu, bull shark Malaysia, keselamatan anak di pantai, musim tengkujuh, cuti sekolah pantai timur
+
+Jerung yu sambaran yang terdampar di pantai Kuala Nerus, Terengganu baru-baru ini menjadi perhatian ramai, apatah lagi ketika musim cuti sekolah apabila ramai keluarga merancang untuk ke pantai. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, berita ini membuatkan saya berfikir semula tentang cara kita membawa anak-anak bermain di pantai, terutamanya di pantai timur ketika musim tengkujuh. Artikel ini bukan bertujuan menakutkan, tetapi mengingatkan kita tentang langkah keselamatan yang mudah dan praktikal.
+
+### Apa yang berlaku di Kuala Nerus
+
+Menurut laporan Bernama, seekor jerung yu sambaran atau bull shark (Carcharhinus leucas) betina ditemui terdampar di Pengkalan Jie, kawasan pantai belakang Universiti Malaysia Terengganu (UMT), Kampung Kubang Badak, Kuala Nerus, sekitar tengah malam. Beratnya dianggarkan melebihi 200 kilogram, namun berat sebenar tidak dapat dipastikan kerana ikan itu telah diproses oleh nelayan sebelum pasukan penyelidik tiba.
+
+Pensyarah Biologi Marin UMT, Prof Madya Dr Maizah Mohd Abdullah, berkata berdasarkan keterangan nelayan dan penduduk, mereka mendengar bunyi sebelum melihat jerung itu mengejar seekor anjing di sepanjang pantai. Jerung itu mungkin berenang terlalu dekat ke pantai ketika memburu makanan dan gagal kembali ke laut. Beliau menegaskan cerita tersebut berdasarkan maklumat komuniti, namun ia bukan sesuatu yang mustahil kerana kejadian serupa pernah dilaporkan di luar negara. Berita Harian dan Harian Metro turut melaporkan penemuan ini serta nasihat supaya orang ramai menjauhi pantai.
+
+### Fakta penting tentang yu sambaran
+
+Menurut pakar tersebut, yu sambaran mampu menyesuaikan diri dengan perubahan kemasinan air, termasuk di muara dan sungai. Spesies ini memburu di kawasan air cetek dan keruh, dan lebih aktif pada waktu malam. Keadaan air yang keruh semasa musim tengkujuh mungkin memudahkannya memburu. Ia merupakan pemangsa bergigi tajam yang boleh membahayakan manusia. Yu sambaran juga bukan spesies asing di perairan negara kita, dengan rekod terdahulu di Pantai Telaga Papan, Setiu dan Pulau Bidong.
+
+Orang ramai, terutamanya nelayan dan penduduk berhampiran, dinasihatkan berwaspada, mengelakkan aktiviti di kawasan berkenaan pada waktu senja dan malam, serta tidak mendekati, menyentuh atau cuba menolak semula jerung yang terdampar ke laut.
+
+### 6 tips keselamatan bawa anak ke pantai musim tengkujuh
+
+1. **Elakkan mandi laut ketika musim tengkujuh.** Ombak kuat, arus deras dan air yang keruh menyukarkan kita melihat apa yang ada di dalam air. Bermain pasir di kawasan yang selamat sudah cukup menyeronokkan bagi kanak-kanak.
+
+2. **Jauhkan anak dari gigi air.** Walaupun tidak mandi, ombak besar boleh tiba-tiba menghempas ke pantai. Tetapkan satu jarak selamat dari gigi air dan pastikan anak faham sempadan itu.
+
+3. **Elakkan pantai pada waktu senja dan malam.** Selain jarak penglihatan yang terhad, pakar menyebut yu sambaran lebih aktif pada waktu malam. Rancang aktiviti pantai pada waktu siang.
+
+4. **Jangan benarkan anak mandi di muara atau kuala sungai.** Kawasan ini mempunyai arus yang berbeza dan air yang keruh. Yu sambaran juga diketahui boleh memasuki muara dan sungai.
+
+5. **Ajar anak jangan dekati haiwan terdampar.** Jika ternampak ikan besar, jerung atau haiwan laut lain di pantai, anak perlu tahu untuk menjauhkan diri, tidak menyentuh dan segera memberitahu orang dewasa. Keadaan sebenar haiwan itu tidak diketahui dan ia mungkin berbahaya.
+
+6. **Patuhi papan tanda dan nasihat pihak berkuasa.** Jika ada amaran atau larangan aktiviti air di sesuatu pantai, patuhi tanpa kompromi. Semak juga ramalan cuaca dan amaran ombak sebelum bertolak.
+
+### Pengawasan tetap kunci utama
+
+Sentiasa pastikan ada sekurang-kurangnya seorang dewasa yang khusus memerhati anak-anak tanpa terganggu oleh telefon. Kanak-kanak bergerak dengan pantas dan suka meneroka. Pakaikan jaket keselamatan kepada anak kecil jika berada berhampiran air, dan bawa kit pertolongan cemas ringkas. Ajar juga anak untuk sentiasa memberitahu ke mana mereka mahu pergi, walaupun hanya beberapa langkah dari tempat keluarga berkumpul. Tetapkan satu titik pertemuan yang mudah dikenali, seperti pondok atau pokok besar, sekiranya anak terpisah.
+
+### Soalan lazim
+
+**Adakah yu sambaran berbahaya kepada manusia?** Menurut pakar biologi marin UMT, yu sambaran ialah pemangsa yang bergigi tajam dan boleh membahayakan manusia, jadi orang ramai perlu berwaspada dan tidak mendekatinya.
+
+**Bolehkah bawa anak ke pantai ketika musim tengkujuh?** Boleh, tetapi elakkan mandi laut, jauhkan anak dari gigi air, pilih waktu siang dan patuhi amaran pihak berkuasa serta ramalan cuaca.
+
+**Apa yang perlu dilakukan jika terjumpa jerung terdampar?** Jangan dekati, sentuh atau cuba menolaknya ke laut. Jauhkan diri dan maklumkan kepada pihak berkuasa atau nelayan tempatan.
+
+### Penutup
+
+Pantai tetap tempat yang seronok untuk anak-anak, tetapi musim tengkujuh menuntut kita lebih berhati-hati. Penemuan jerung di Kuala Nerus ini peringatan bahawa laut menyimpan banyak perkara yang tidak dapat kita lihat dari darat. Rancang aktiviti dengan bijak supaya percutian bersama keluarga kekal selamat. Kongsikan artikel ini dengan keluarga yang bakal pulang ke kampung di pantai timur.
+
+Sumber: [Utusan Sarawak (Bernama)](https://utusansarawak.com.my/bull-shark-lebih-200-kg-dipercayai-kejar-mangsa-sebelum-terdampar-di-pantai-pakar/), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1748039/yu-sambaran-200kg-terdampar-orang-ramai-diminta-jauhi-pantai), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1445316/bull-shark-lebih-200-kg-dipercayai-kejar-anjing-sebelum-terdampar-di-pantai)
