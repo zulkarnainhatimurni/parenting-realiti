@@ -2041,3 +2041,107 @@ Sentiasa pastikan ada sekurang-kurangnya seorang dewasa yang khusus memerhati an
 Pantai tetap tempat yang seronok untuk anak-anak, tetapi musim tengkujuh menuntut kita lebih berhati-hati. Penemuan jerung di Kuala Nerus ini peringatan bahawa laut menyimpan banyak perkara yang tidak dapat kita lihat dari darat. Rancang aktiviti dengan bijak supaya percutian bersama keluarga kekal selamat. Kongsikan artikel ini dengan keluarga yang bakal pulang ke kampung di pantai timur.
 
 Sumber: [Utusan Sarawak (Bernama)](https://utusansarawak.com.my/bull-shark-lebih-200-kg-dipercayai-kejar-mangsa-sebelum-terdampar-di-pantai-pakar/), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1748039/yu-sambaran-200kg-terdampar-orang-ramai-diminta-jauhi-pantai), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1445316/bull-shark-lebih-200-kg-dipercayai-kejar-anjing-sebelum-terdampar-di-pantai)
+
+## Artikel 33: Kemasukan SBP dan SMKA 2027 Ditunda ke 19 Januari: 6 Persediaan Asrama yang Ibu Bapa Boleh Buat Sekarang
+
+**Meta description:** Kemasukan pelajar baharu SBP dan SMKA 2027 ditunda ke 19 Januari. Ketahui sebabnya dan 6 persediaan asrama yang ibu bapa boleh buat sekarang.
+
+**Keyword sekunder:** tarikh masuk SBP 2027, kemasukan SMKA 2027, persediaan anak masuk asrama, sekolah buka 4 Januari 2027, SPM ulangan 2026
+
+Kemasukan SBP dan SMKA 2027 bagi pelajar baharu telah ditunda ke 19 Januari 2027, sedangkan sekolah lain tetap dibuka pada 4 Januari 2027. Bagi keluarga yang anaknya baru menerima tawaran ke sekolah berasrama penuh atau sekolah menengah agama, perubahan ini mungkin mengejutkan, terutamanya jika persiapan sudah dibuat mengikut tarikh asal. Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihat tempoh tambahan ini sebagai peluang, bukan sekadar cuti yang lebih panjang. Artikel ini menerangkan apa yang berlaku dan bagaimana ibu bapa boleh menggunakan masa ini dengan sebaik mungkin.
+
+### Apa yang diumumkan
+
+Menurut laporan Bernama dan Berita RTM, Menteri Pendidikan, Fadhlina Sidek, mengumumkan perkara ini di Dewan Rakyat pada 7 Disember 2026 ketika menggulung perbahasan berkaitan isu kebocoran kertas soalan SPM 2026. Kemasukan pelajar baharu ke Sekolah Berasrama Penuh (SBP), Sekolah Menengah Kebangsaan Agama (SMKA) dan sekolah-sekolah khusus dilewatkan ke 19 Januari 2027. Sekolah lain kekal dibuka pada 4 Januari 2027.
+
+Sebabnya, Kementerian Pendidikan (KPM) mahu memberi laluan kepada calon SPM 2026 yang terlibat untuk menduduki peperiksaan ulangan yang dijadualkan dari 11 hingga 18 Januari 2027. Langkah ini turut menyelesaikan isu kapasiti penginapan di asrama. Menurut menteri, pelajar baharu akan masuk lewat sedikit, iaitu selepas kertas ulangan selesai.
+
+Bagi calon SPM yang perlu menduduki semula kertas tersebut, KPM memaklumkan bahawa penginapan dan makanan di asrama sepanjang tempoh peperiksaan ulangan akan diuruskan dan ditanggung sepenuhnya oleh kementerian. Menteri turut menyebut bahawa ibu bapa hanya perlu menghantar anak kembali ke asrama untuk menduduki peperiksaan. Pegawai kementerian, kaunselor dan guru juga dilaporkan turun padang memberi sokongan moral dan psikososial kepada calon yang terjejas.
+
+### Kenapa tempoh dua minggu ini penting
+
+Bagi kanak-kanak yang sudah teruja untuk memulakan kehidupan di asrama, penundaan ini boleh menimbulkan rasa kecewa atau keliru. Ada yang mungkin tertanya-tanya sama ada tawaran mereka masih sah. Pada masa yang sama, tempoh lebih kurang dua minggu ini memberi ruang kepada ibu bapa untuk membuat persediaan yang lebih teliti, bukan sahaja dari segi barang, tetapi juga dari segi kemahiran hidup dan emosi anak.
+
+### 6 persediaan asrama yang ibu bapa boleh buat sekarang
+
+1. **Terangkan perubahan tarikh dengan jelas.** Beritahu anak sebab tarikh masuk ditunda dan tarikh baharunya. Tulis tarikh 19 Januari 2027 pada kalendar keluarga supaya anak dapat melihatnya setiap hari. Penjelasan yang jelas mengurangkan rasa cemas.
+
+2. **Rancang logistik jika ada adik-beradik lain.** Jika ada anak lain yang memulakan sekolah pada 4 Januari, ibu bapa perlu membuat dua persiapan berasingan. Rancang cuti kerja, pengangkutan dan perbelanjaan lebih awal, terutamanya jika asrama terletak jauh dari rumah.
+
+3. **Latih kemahiran hidup harian.** Gunakan masa ini untuk membiasakan anak membasuh dan menyidai pakaian sendiri, mengemas katil, menyusun barang dalam almari kecil dan bangun awal tanpa dikejutkan. Kemahiran kecil ini sangat membantu pada minggu pertama di asrama.
+
+4. **Ajar pengurusan duit poket.** Berbincang tentang jumlah wang saku mingguan dan cara membelanjakannya. Anak yang biasa merancang perbelanjaan kecil kurang tertekan apabila perlu mengurus wang sendiri.
+
+5. **Bincangkan soal emosi dan rindu rumah.** Ramai pelajar baharu mengalami rindu rumah pada minggu-minggu awal. Beritahu anak bahawa perasaan itu normal, kongsikan cara untuk menghubungi keluarga mengikut peraturan sekolah, dan tekankan bahawa anak boleh mendapatkan bantuan warden, guru atau kaunselor.
+
+6. **Semak semula senarai barang dan dokumen.** Gunakan tempoh tambahan ini untuk menyemak senarai keperluan yang diberikan sekolah, menandakan nama pada pakaian dan barang peribadi, serta menyimpan salinan dokumen penting dalam satu fail.
+
+### Untuk keluarga calon SPM yang terjejas
+
+Jika anak anda calon SPM 2026 yang perlu menduduki semula kertas, tekanan yang dirasai mereka mungkin lebih besar daripada yang kita sangka. Elakkan menyalahkan atau membandingkan. Bantu anak menyusun jadual ulang kaji yang realistik, pastikan rehat dan tidur mencukupi, dan dengar keluhan mereka. Sokongan emosi daripada keluarga sama pentingnya dengan persediaan akademik.
+
+### Soalan lazim
+
+**Bilakah pelajar baharu SBP dan SMKA perlu mendaftar pada tahun 2027?** Menurut pengumuman Menteri Pendidikan, kemasukan pelajar baharu ke SBP, SMKA dan sekolah-sekolah khusus ditetapkan pada 19 Januari 2027. Ikut juga makluman rasmi daripada sekolah masing-masing.
+
+**Adakah sekolah lain turut ditunda?** Tidak. Sekolah lain kekal dibuka pada 4 Januari 2027.
+
+**Kenapa kemasukan SBP dan SMKA ditunda?** Untuk memberi laluan kepada calon SPM 2026 yang terlibat menduduki peperiksaan ulangan dari 11 hingga 18 Januari 2027, di samping menyelesaikan isu kapasiti asrama.
+
+### Penutup
+
+Penundaan kemasukan SBP dan SMKA 2027 mungkin mengubah perancangan banyak keluarga, tetapi tempoh tambahan ini boleh dimanfaatkan untuk menyediakan anak dengan lebih baik. Persediaan kemahiran hidup dan emosi sering lebih menentukan kelancaran minggu pertama di asrama berbanding barang yang dibawa. Kongsikan artikel ini dengan keluarga dan rakan yang anaknya akan memasuki SBP atau SMKA tahun depan.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2644880), [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kemasukan-murid-ke-sekolah-kekal-4-januari-sbp-smka-pada-19-januari/), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1748277/sekolah-buka-4-januari-tapi-kemasukan-sbp-smka-dilewatkan-ke-19)
+
+## Artikel 34: Banjir Kilat di Jitra dan Klang: 7 Langkah Keselamatan Anak Ketika Banjir Musim Cuti Sekolah
+
+**Meta description:** Banjir kilat melanda Jitra dan Klang selepas hujan lebat. Ini 7 langkah keselamatan anak ketika banjir yang ibu bapa perlu tahu musim cuti sekolah.
+
+**Keyword sekunder:** banjir kilat Jitra, banjir Klang, bahaya main air banjir, leptospirosis kanak-kanak, beg kecemasan banjir
+
+Keselamatan anak ketika banjir kembali menjadi kebimbangan ramai ibu bapa selepas beberapa kawasan dilanda banjir kilat baru-baru ini, termasuk pekan Jitra di Kedah dan beberapa kawasan di Klang, Selangor. Musim cuti sekolah bermaksud anak-anak lebih banyak berada di rumah, dan bagi kebanyakan kanak-kanak, air yang bertakung di jalan kelihatan seperti tempat bermain. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya ingin berkongsi beberapa perkara penting yang perlu kita ajar dan sediakan, kerana banjir kilat datang dengan pantas dan sering tidak memberi masa untuk berfikir panjang.
+
+### Apa yang berlaku di Jitra dan Klang
+
+Menurut laporan Buletin TV3, hujan lebat berterusan lebih dua jam pada malam 7 Disember 2026 menyebabkan Pekan Jitra di daerah Kubang Pasu, Kedah dilanda banjir kilat sehingga beberapa kenderaan terkandas. Pegawai Pertahanan Awam Daerah Kubang Pasu dipetik berkata hujan lebat dan masalah sistem perparitan menyebabkan air melimpah ke jalan, dengan paras air mencecah kira-kira 0.3 meter di kawasan terjejas. Tiada pusat pemindahan sementara dibuka dan keadaan dilaporkan terkawal, namun penduduk dinasihatkan bersedia untuk berpindah sekiranya air terus naik. Kosmo, Harian Metro dan Berita Harian turut melaporkan kejadian ini, dengan jalan di hadapan deretan kedai digambarkan seperti lautan.
+
+Pada masa yang sama, Harian Metro melaporkan banjir di kawasan Bukit Raja dan i-City, manakala Kosmo melaporkan penduduk di Klang tidak lena tidur kerana terpaksa mengalihkan kereta apabila air naik. Kosmo turut melaporkan ramalan MetMalaysia bahawa hujan berterusan berpotensi berlaku di timur Semenanjung, dengan orang ramai dinasihatkan mengikuti maklumat cuaca melalui saluran rasmi.
+
+### Kenapa banjir kilat lebih berisiko kepada kanak-kanak
+
+Banjir kilat berlaku dengan cepat, kadangkala dalam masa satu hingga dua jam sahaja, dan tidak terhad kepada kawasan tepi sungai. Apabila sistem perparitan tidak dapat menampung hujan lebat, taman perumahan biasa juga boleh dinaiki air. Kanak-kanak pula lebih kecil, kurang memahami bahaya dan mudah tertarik dengan air. Air yang kelihatan tenang mungkin menyembunyikan longkang terbuka, lubang, kaca dan sisa buangan.
+
+### 7 langkah keselamatan anak ketika banjir
+
+1. **Larang anak bermain air banjir.** Terangkan dengan bahasa mudah bahawa air banjir bukan kolam. Di bawah permukaan mungkin ada longkang terbuka dan lubang yang tidak kelihatan. Air separas lutut juga boleh menjatuhkan kanak-kanak kecil, terutamanya jika ada arus.
+
+2. **Jaga kebersihan selepas terdedah kepada air banjir.** Air banjir sering bercampur dengan air longkang dan kotoran haiwan, termasuk air kencing tikus yang dikaitkan dengan penyakit leptospirosis. Jika anak terkena air banjir, mandikan dengan sabun dan bersihkan sebarang luka dengan baik.
+
+3. **Jangan ambil ringan demam selepas banjir.** Jika anak demam, sakit badan, cirit-birit atau mengalami ruam selepas terdedah kepada air banjir, dapatkan rawatan doktor dan maklumkan bahawa anak pernah terkena air banjir.
+
+4. **Jangan meredah air ketika memandu.** Kedalaman air sukar dianggarkan dari dalam kereta. Jika ragu-ragu, berpatah balik dan cari laluan lain. Terkandas di tengah air bersama anak kecil di tempat duduk belakang ialah situasi yang sangat sukar dan berbahaya.
+
+5. **Sediakan beg kecemasan keluarga.** Masukkan dokumen penting dalam beg plastik kedap air, ubat-ubatan anak, lampu suluh, power bank, pakaian ganti, makanan ringan serta susu dan lampin jika ada bayi. Simpan beg ini di tempat tinggi yang mudah dicapai.
+
+6. **Ajar anak nombor kecemasan dan alamat rumah.** Pastikan anak tahu nombor kecemasan 999 dan boleh menyebut alamat rumah dengan jelas. Tetapkan juga satu tempat berkumpul keluarga sekiranya perlu berpindah.
+
+7. **Ikut maklumat cuaca daripada sumber rasmi.** Rujuk laman web dan media sosial rasmi MetMalaysia serta aplikasi myCuaca. Elakkan menyebarkan mesej tular yang tidak jelas sumbernya kerana ia boleh menimbulkan panik.
+
+### Libatkan anak dalam persediaan
+
+Kanak-kanak lebih tenang apabila mereka tahu apa yang perlu dilakukan. Ajak anak menyusun beg kecemasan bersama-sama dan berlatih secara ringkas apa yang perlu dibuat jika air mula naik. Aktiviti seperti ini menjadikan mereka sebahagian daripada penyelesaian, bukan sekadar penonton yang ketakutan.
+
+### Soalan lazim
+
+**Bolehkah kanak-kanak bermain air banjir jika airnya cetek?** Tidak digalakkan. Air banjir boleh menyembunyikan longkang terbuka, lubang dan objek tajam, serta mengandungi kuman daripada air longkang dan kotoran haiwan.
+
+**Apakah tanda yang perlu diberi perhatian selepas anak terkena air banjir?** Demam, sakit badan, cirit-birit atau ruam kulit. Dapatkan rawatan doktor dan maklumkan bahawa anak pernah terdedah kepada air banjir.
+
+**Apakah yang perlu dimasukkan dalam beg kecemasan banjir?** Dokumen penting dalam beg kedap air, ubat-ubatan, lampu suluh, power bank, pakaian ganti, makanan ringan, serta susu dan lampin bagi keluarga yang mempunyai bayi.
+
+### Penutup
+
+Banjir kilat di Jitra dan Klang mengingatkan kita bahawa air boleh naik dengan pantas walaupun di kawasan bandar. Musim tengkujuh masih berterusan dan cuti sekolah masih panjang, jadi inilah masa terbaik untuk mengajar anak tentang bahaya air banjir dan menyediakan keluarga lebih awal. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang tinggal di kawasan rendah.
+
+Sumber: [Buletin TV3](https://www.buletintv3.my/nasional/pekan-jitra-dilanda-banjir-kilat/), [Kosmo](https://www.kosmo.com.my/2026/12/08/pekan-jitra-bertukar-lautan-dilanda-banjir-kilat/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1445917/hujan-lebat-lebih-2-jam-pekan-jitra-dilanda-banjir-kilat), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1749157/hujan-lebat-lebih-2-jam-pekan-jitra-dilanda-banjir-kilat), [Harian Metro: Banjir Bukit Raja dan i-City](https://www.hmetro.com.my/mutakhir/2026/12/1445905/aliran-air-dari-empat-sumber-punca-banjir-di-bukit-raja-dan-i-city-pam-air), [Kosmo: Klang](https://www.kosmo.com.my/2026/12/08/video-klang-wonderland-kembali-lagi-penduduk-tak-lena-tidur-alih-kereta/), [Kosmo: Ramalan hujan berterusan](https://www.kosmo.com.my/2026/12/07/hujan-berterusan-di-pantai-timur-hingga-14-disember/)
