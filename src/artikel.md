@@ -2145,3 +2145,111 @@ Kanak-kanak lebih tenang apabila mereka tahu apa yang perlu dilakukan. Ajak anak
 Banjir kilat di Jitra dan Klang mengingatkan kita bahawa air boleh naik dengan pantas walaupun di kawasan bandar. Musim tengkujuh masih berterusan dan cuti sekolah masih panjang, jadi inilah masa terbaik untuk mengajar anak tentang bahaya air banjir dan menyediakan keluarga lebih awal. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang tinggal di kawasan rendah.
 
 Sumber: [Buletin TV3](https://www.buletintv3.my/nasional/pekan-jitra-dilanda-banjir-kilat/), [Kosmo](https://www.kosmo.com.my/2026/12/08/pekan-jitra-bertukar-lautan-dilanda-banjir-kilat/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1445917/hujan-lebat-lebih-2-jam-pekan-jitra-dilanda-banjir-kilat), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1749157/hujan-lebat-lebih-2-jam-pekan-jitra-dilanda-banjir-kilat), [Harian Metro: Banjir Bukit Raja dan i-City](https://www.hmetro.com.my/mutakhir/2026/12/1445905/aliran-air-dari-empat-sumber-punca-banjir-di-bukit-raja-dan-i-city-pam-air), [Kosmo: Klang](https://www.kosmo.com.my/2026/12/08/video-klang-wonderland-kembali-lagi-penduduk-tak-lena-tidur-alih-kereta/), [Kosmo: Ramalan hujan berterusan](https://www.kosmo.com.my/2026/12/07/hujan-berterusan-di-pantai-timur-hingga-14-disember/)
+
+## Artikel 35: Subvarian COVID-19 Perijove Dikesan di Malaysia: 7 Cara Lindungi Anak dan Warga Emas Ketika Cuti Sekolah
+
+**Meta description:** KKM sahkan subvarian COVID-19 Perijove (PJ.2.1) dikesan di Malaysia. Ini 7 cara ibu bapa lindungi anak dan warga emas ketika cuti sekolah.
+
+**Keyword sekunder:** Perijove PJ.2.1, COVID-19 kanak-kanak, balik kampung cuti sekolah, warga emas berisiko, nasihat KKM
+
+Subvarian COVID-19 Perijove kini menjadi perbualan ramai ibu bapa selepas Kementerian Kesihatan Malaysia (KKM) mengesahkan bahawa ia sudah dikesan di negara ini. Berita ini datang pada waktu yang sangat sensitif, iaitu ketika cuti sekolah, apabila ramai keluarga merancang untuk pulang ke kampung, bertemu datuk dan nenek, serta membawa anak-anak ke tempat yang sesak. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat berita ini bukan sebagai sebab untuk panik, tetapi sebagai peringatan supaya kita kembali kepada amalan asas yang pernah kita lakukan dengan baik suatu ketika dahulu.
+
+### Apa yang KKM umumkan tentang Perijove
+
+Menurut laporan Kosmo pada 9 Disember 2026, KKM memaklumkan bahawa subvarian SARS-CoV-2 PJ.2.1, yang digelar "Perijove", telah dikesan di Malaysia. Subvarian ini berasal daripada keturunan Omicron JN.1 dan telah diklasifikasikan oleh Pertubuhan Kesihatan Sedunia (WHO) sebagai varian di bawah pemantauan pada 19 November.
+
+Subvarian ini dikesan melalui pengawasan genomik klinikal oleh Makmal Kesihatan Awam Kebangsaan, dengan sampel diambil pada 8 Oktober dan disahkan melalui penjujukan genom penuh pada 5 November. Pengawasan persekitaran turut mengesannya dalam sampel dari pintu masuk antarabangsa dan sampel air kumbahan. Harian Metro dan Berita Harian turut melaporkan bahawa subvarian ini dikesan dalam sampel air kumbahan pesawat di KLIA.
+
+Perkara yang paling penting untuk ibu bapa tahu ialah penilaian risikonya. WHO menilai risiko tambahan kepada kesihatan awam global sebagai rendah, dan menurut KKM, belum terdapat bukti mencukupi bahawa subvarian ini menyebabkan penyakit yang lebih teruk. KKM juga menyatakan bahawa tiada keperluan untuk saringan tambahan atau sekatan perjalanan khusus di pintu masuk antarabangsa buat masa ini.
+
+KKM menasihatkan orang ramai supaya tidak panik, terus mengamalkan kebersihan tangan dan adab batuk serta bersin, memakai pelitup muka apabila bergejala terutamanya di tempat awam dan sesak, mengurangkan interaksi dengan orang lain jika bergejala, serta mendapatkan pemeriksaan jika keadaan bertambah teruk. Kumpulan berisiko tinggi seperti warga emas, individu yang mempunyai penyakit kronik dan mereka yang mempunyai sistem imun lemah dinasihatkan mendapatkan vaksinasi COVID-19 mengikut saranan KKM.
+
+### Kenapa ibu bapa perlu ambil perhatian sekarang
+
+Kanak-kanak yang sihat biasanya mampu pulih daripada jangkitan pernafasan biasa, tetapi mereka juga mudah menjadi pembawa kepada orang lain. Anak-anak suka memeluk, mencium dan memegang muka datuk serta nenek mereka. Pada musim cuti sekolah, perjumpaan keluarga besar berlaku hampir setiap hari, dan di sinilah kumpulan yang paling berisiko, iaitu warga emas, paling terdedah.
+
+### 7 cara melindungi anak dan warga emas ketika cuti sekolah
+
+1. **Pantau keadaan kesihatan anak sebelum bertolak.** Jika anak demam, batuk atau selesema, pertimbangkan untuk menangguhkan perjumpaan dengan datuk dan nenek, atau sekurang-kurangnya hadkan sentuhan rapat sehingga anak pulih.
+
+2. **Pakaikan pelitup muka apabila anak bergejala.** Ini selari dengan nasihat KKM, terutamanya apabila berada di pusat beli-belah, pasar malam atau majlis keluarga yang ramai orang. Sediakan pelitup muka bersaiz kanak-kanak supaya selesa dipakai.
+
+3. **Biasakan basuh tangan sebelum bersalam.** Ajar anak membasuh tangan atau menggunakan pembersih tangan sebelum bersalam dan memeluk orang tua, serta selepas pulang dari tempat awam.
+
+4. **Ajar adab batuk dan bersin.** Tunjukkan kepada anak cara menutup mulut dan hidung dengan siku atau tisu ketika batuk atau bersin, kemudian buang tisu ke dalam tong sampah dan basuh tangan.
+
+5. **Biarkan anak yang sakit berehat di rumah.** Jangan bawa anak yang tidak sihat ke tempat sesak. Rehat yang cukup membantu anak pulih lebih cepat dan mengurangkan risiko jangkitan kepada orang lain.
+
+6. **Kenal pasti tanda anak perlu berjumpa doktor.** Demam yang tidak turun, pernafasan laju atau sesak, anak terlalu lemah atau langsung tidak mahu minum adalah tanda untuk segera mendapatkan rawatan. Jangan tunggu keadaan menjadi lebih teruk.
+
+7. **Rujuk sumber rasmi dan elak menyebarkan mesej panik.** Ikuti kenyataan KKM melalui saluran rasmi. Mesej tular yang tidak jelas sumbernya hanya menambah kebimbangan, terutamanya dalam kumpulan WhatsApp keluarga yang dianggotai warga emas.
+
+### Bercakap dengan anak tanpa menakutkan mereka
+
+Anak-anak yang pernah melalui zaman pandemik mungkin masih ingat suasana ketika itu. Terangkan dengan bahasa yang mudah bahawa ada kuman baharu, tetapi kita boleh menjaga diri dengan membasuh tangan dan menjaga datuk serta nenek. Apabila anak memahami sebabnya, mereka lebih mudah bekerjasama.
+
+### Soalan lazim
+
+**Adakah subvarian Perijove lebih bahaya kepada kanak-kanak?** Setakat ini, menurut KKM, belum terdapat bukti mencukupi bahawa subvarian ini menyebabkan penyakit yang lebih teruk. Ibu bapa tetap perlu memantau gejala anak dan mendapatkan rawatan jika keadaan bertambah teruk.
+
+**Perlukah saya membatalkan rancangan balik kampung?** KKM menyatakan tiada sekatan perjalanan khusus buat masa ini. Rancangan boleh diteruskan dengan mengamalkan langkah pencegahan, dan pertimbangkan untuk menangguhkan perjumpaan dengan warga emas jika ada ahli keluarga yang bergejala.
+
+**Siapakah yang dinasihatkan mendapatkan vaksin COVID-19?** KKM menasihatkan kumpulan berisiko tinggi seperti warga emas, individu dengan penyakit kronik dan mereka yang mempunyai sistem imun lemah untuk mendapatkan vaksinasi mengikut saranan KKM. Dapatkan nasihat doktor untuk keadaan ahli keluarga masing-masing.
+
+### Penutup
+
+Berita tentang subvarian COVID-19 Perijove tidak perlu merosakkan percutian keluarga. Apa yang diperlukan ialah sedikit lebih berhati-hati, terutamanya apabila anak bertemu datuk dan nenek. Amalan mudah seperti membasuh tangan, memakai pelitup muka ketika bergejala dan membiarkan anak yang sakit berehat sudah cukup untuk melindungi orang yang kita sayang. Kongsikan artikel ini dengan keluarga, terutamanya mereka yang sedang merancang untuk pulang ke kampung pada cuti sekolah ini.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/09/perijove-dikesan-di-malaysia/), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1751658/perijove-dikesan-di-malaysia-kkm-terus-pantau), [Harian Metro](https://www.hmetro.com.my/utama/2026/12/1446764/dikesan-dalam-air-kumbahan-pesawat-di-klia-kkm-sahkan-subvarian-sars-cov-2), [Berita Harian: Air kumbahan](https://www.bharian.com.my/berita/nasional/2026/12/1752634/subvarian-sars-cov-2-pj21-perijove-dikesan-dalam-air-kumbahan)
+
+## Artikel 36: Kos Kelas Tambahan Anak Semakin Tinggi: 6 Cara Pilih Aktiviti Cuti Sekolah Tanpa Membebankan Bajet Keluarga
+
+**Meta description:** Kos kelas tambahan anak semakin tinggi. Ini 6 cara memilih aktiviti cuti sekolah yang bermakna tanpa membebankan bajet keluarga.
+
+**Keyword sekunder:** kos membesarkan anak, kelas cuti sekolah, bajet keluarga, aktiviti percuma kanak-kanak, yuran kelas tambahan
+
+Kos kelas tambahan anak menjadi antara perbelanjaan yang paling cepat meningkat bagi banyak keluarga hari ini. Setiap kali cuti sekolah tiba, kumpulan WhatsApp ibu bapa dipenuhi iklan kelas renang, kod komputer, seni, bahasa dan tuisyen awal tahun. Ramai ibu bapa berasa tertekan, seolah-olah anak akan ketinggalan jika tidak dihantar ke mana-mana kelas. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya ingin berkongsi cara memilih aktiviti untuk anak dengan lebih bijak, supaya anak mendapat manfaat dan kewangan keluarga kekal terkawal.
+
+### Gambaran sebenar kos membesarkan anak
+
+Laporan The Star pada 2 Disember 2026 berkongsi pengalaman beberapa ibu tentang beban kewangan membesarkan anak. Seorang ibu kepada empat orang anak berusia antara satu hingga tujuh tahun menganggarkan perbelanjaan kira-kira RM4,000 sebulan untuk pendidikan, penjagaan anak, makanan dan insurans kesihatan. Beliau turut menyatakan bahawa ramai ibu bapa kelas menengah tidak memilih pusat pengayaan yang terkenal kerana yuran pendaftarannya yang tinggi, dan sesetengah aktiviti kokurikulum datang bersama yuran tahunan yang semakin membebankan.
+
+Seorang lagi ibu kepada seorang anak berusia sembilan tahun menganggarkan perbelanjaan kira-kira RM30,000 setahun untuk sekolah swasta, tuisyen, kelas piano dan renang, tidak termasuk makanan dan perbelanjaan lain.
+
+Dalam laporan berasingan oleh akhbar yang sama, data Jabatan Perangkaan menunjukkan kadar kesuburan Malaysia menurun kepada 1.5 anak bagi setiap wanita pada tahun 2025, berbanding 1.6 pada tahun 2024. Kos membesarkan anak disebut sebagai antara faktor yang mempengaruhi keputusan pasangan untuk menambah anak.
+
+### Kenapa tekanan memilih kelas semakin terasa
+
+Tekanan ini bukan sekadar soal wang. Ibu bapa mudah terpengaruh dengan apa yang dilakukan oleh keluarga lain di media sosial. Apabila melihat anak kawan menghadiri tiga atau empat kelas, kita mula tertanya-tanya sama ada kita sudah memberi yang terbaik. Hakikatnya, perkembangan anak tidak diukur melalui bilangan kelas yang dihadiri.
+
+### 6 cara memilih aktiviti cuti sekolah tanpa membebankan bajet
+
+1. **Mulakan dengan minat anak.** Tanya anak apa yang dia benar-benar suka, bukan apa yang diambil oleh kawan-kawannya atau apa yang kita sendiri impikan. Anak yang berminat akan lebih bersungguh-sungguh dan wang yang dibelanjakan lebih bermakna.
+
+2. **Pilih satu aktiviti dahulu.** Daftar satu kelas sahaja dan lihat respons anak selama beberapa minggu. Jika anak menunjukkan minat yang berterusan, barulah pertimbangkan untuk menambah aktiviti lain.
+
+3. **Cari kelas yang dibayar mengikut sesi.** Ibu dalam laporan The Star menggunakan pilihan bayar mengikut kelas, termasuk kelas renang di rumah jiran, berbanding pusat yang mengenakan yuran pendaftaran tinggi. Pilihan seperti ini lebih fleksibel dan tidak mengikat keluarga dengan kontrak panjang.
+
+4. **Manfaatkan aktiviti percuma.** Perpustakaan awam, taman permainan, aktiviti masjid atau surau, dan program komuniti sering menawarkan pengalaman pembelajaran tanpa kos. Melibatkan anak dalam kerja rumah seperti memasak dan berkebun juga mengajar kemahiran berdikari.
+
+5. **Tetapkan bajet aktiviti bulanan.** Tentukan jumlah maksimum yang mampu dibelanjakan untuk aktiviti anak setiap bulan dan patuhi jumlah tersebut. Asingkan juga simpanan untuk persediaan sekolah awal tahun seperti pakaian, kasut dan buku.
+
+6. **Utamakan masa bersama keluarga.** Kelas boleh dicari pada bila-bila masa, tetapi zaman kanak-kanak tidak boleh diulang. Masa membaca bersama, bermain dan berbual dengan anak memberi kesan yang besar kepada perkembangan emosi mereka.
+
+### Libatkan anak dalam merancang
+
+Anak yang lebih besar boleh diajak berbincang tentang bajet aktiviti. Terangkan secara mudah bahawa keluarga mempunyai jumlah tertentu untuk aktiviti setiap bulan, dan minta anak memilih aktiviti yang paling dia mahu dalam had tersebut. Cara ini mengajar anak tentang nilai wang, membuat pilihan dan bertanggungjawab terhadap keputusan sendiri. Anak juga lebih menghargai kelas yang dihadiri apabila dia terlibat dalam memilihnya, dan kurang merungut apabila tidak dapat menyertai semua aktiviti yang diikuti oleh rakan-rakannya.
+
+### Soalan lazim
+
+**Adakah anak akan ketinggalan jika tidak menghadiri kelas tambahan ketika cuti sekolah?** Tidak semestinya. Cuti sekolah juga masa untuk anak berehat dan meneroka minat sendiri. Aktiviti di rumah dan dalam komuniti boleh memberi pembelajaran yang sama bernilai.
+
+**Bagaimana cara mengetahui kelas yang sesuai untuk anak?** Perhatikan apa yang anak suka lakukan pada masa lapang, cuba satu sesi percubaan jika ada, dan tanya pendapat anak selepas sesi tersebut sebelum membuat komitmen jangka panjang.
+
+**Berapakah jumlah yang sesuai untuk dibelanjakan bagi aktiviti anak?** Tiada angka tetap kerana ia bergantung kepada pendapatan dan komitmen setiap keluarga. Yang penting, perbelanjaan aktiviti tidak menjejaskan keperluan asas dan simpanan keluarga.
+
+### Penutup
+
+Kos kelas tambahan anak memang semakin tinggi, tetapi kita masih boleh memberi pengalaman yang bermakna kepada anak tanpa membebankan kewangan keluarga. Mulakan dengan minat anak, pilih dengan bijak dan jangan lupa bahawa masa bersama ibu bapa adalah aktiviti yang paling dihargai oleh anak. Kongsikan artikel ini dengan ibu bapa lain yang sedang memikirkan aktiviti cuti sekolah untuk anak mereka.
+
+Sumber: [The Star: The growing financial burden of raising children](https://www.thestar.com.my/news/nation/2026/12/02/the-growing-financial-burden-of-raising-children), [The Star: Cash perks not enough to lift birth rates](https://www.thestar.com.my/news/nation/2026/12/02/cash-perks-not-enough-to-lift-birth-rates)
