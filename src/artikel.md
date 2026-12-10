@@ -2253,3 +2253,112 @@ Anak yang lebih besar boleh diajak berbincang tentang bajet aktiviti. Terangkan 
 Kos kelas tambahan anak memang semakin tinggi, tetapi kita masih boleh memberi pengalaman yang bermakna kepada anak tanpa membebankan kewangan keluarga. Mulakan dengan minat anak, pilih dengan bijak dan jangan lupa bahawa masa bersama ibu bapa adalah aktiviti yang paling dihargai oleh anak. Kongsikan artikel ini dengan ibu bapa lain yang sedang memikirkan aktiviti cuti sekolah untuk anak mereka.
 
 Sumber: [The Star: The growing financial burden of raising children](https://www.thestar.com.my/news/nation/2026/12/02/the-growing-financial-burden-of-raising-children), [The Star: Cash perks not enough to lift birth rates](https://www.thestar.com.my/news/nation/2026/12/02/cash-perks-not-enough-to-lift-birth-rates)
+
+## Artikel 37: Wabak Rubela di Selangor: Apa Ibu Bapa Perlu Tahu dan Kenapa Ibu Mengandung Perlu Berwaspada
+
+**Meta description:** Wabak rubela di Gombak catat 57 kes. Fahami simptom rubela, risiko kepada ibu mengandung dan langkah semak vaksin MMR anak.
+
+**Keyword sekunder:** simptom rubela, rubela ibu mengandung, vaksin MMR kanak-kanak, campak Jerman, wabak rubela Gombak
+
+Wabak rubela di Selangor menjadi perhatian ramai ibu bapa minggu ini selepas Jabatan Kesihatan Negeri Selangor (JKNS) mengesahkan 57 kes di sebuah institusi pendidikan dalam daerah Gombak. Bagi kebanyakan orang dewasa yang sihat, rubela biasanya ringan. Namun sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya melihat isu ini dari sudut yang berbeza. Rubela bukan sekadar demam dan ruam. Ia boleh memberi kesan besar kepada satu kumpulan dalam keluarga kita yang sering terlepas pandang, iaitu ibu yang sedang mengandung.
+
+### Apa yang berlaku di Gombak
+
+Menurut kenyataan JKNS yang dilaporkan oleh [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/wabak-rubela-di-institusi-pendidikan-selangor-57-kes-direkodkan) dan [Kosmo](https://www.kosmo.com.my/2026/12/10/57-kes-rubela-dikesan-di-institusi-pendidikan-selangor/), sebanyak 57 kes rubela direkodkan setakat 9 Disember 2026. Daripada jumlah itu, lima kes disahkan melalui ujian makmal, 43 kes mempunyai kaitan epidemiologi dengan kes yang disahkan, dan sembilan kes lagi serasi secara klinikal.
+
+Wabak ini telah diisytiharkan sejak 16 November selepas pengesahan makmal. Pejabat Kesihatan Daerah Gombak sedang bekerjasama dengan pihak pengurusan institusi berkenaan, termasuk melakukan pengesanan kes secara aktif bagi memastikan rawatan segera dan memutuskan rantaian jangkitan. Mereka yang dijangkiti diberi rawatan mengikut simptom serta diarahkan menjalani pemantauan dan pengasingan, seperti yang dilaporkan oleh [The Sun](https://thesun.my/news/malaysia-news/people-issues/57-cases-reported-in-rubella-outbreak-at-selangor-educational-institution/).
+
+### Apakah itu rubela dan apakah simptomnya
+
+Rubela ialah jangkitan virus yang juga dikenali sebagai campak Jerman atau campak tiga hari. Menurut JKNS, simptom yang biasa dilihat ialah:
+
+1. Demam ringan.
+2. Ruam pada kulit.
+3. Pembengkakan kelenjar limfa.
+
+Kebanyakan kes adalah ringan dan tiada rawatan khusus untuk rubela. Rawatan yang diberikan bertujuan melegakan simptom. Inilah sebabnya ramai orang memandang ringan penyakit ini. Namun, sifatnya yang ringan itu juga yang menjadikan ia mudah merebak tanpa disedari, kerana orang yang dijangkiti mungkin masih bergerak seperti biasa.
+
+### Kenapa ibu mengandung perlu lebih berwaspada
+
+JKNS menasihatkan wanita hamil yang terdedah kepada kes rubela supaya mendapatkan penilaian kesihatan walaupun tidak menunjukkan sebarang simptom. Menurut [Media Selangor](https://mediaselangor.com/ms/2026/12/411955), ibu hamil yang mempunyai simptom juga perlu segera mendapatkan pemeriksaan.
+
+Nasihat ini penting kerana jangkitan rubela semasa mengandung, terutamanya pada peringkat awal kehamilan, boleh memberi kesan kepada bayi dalam kandungan. Di sinilah kita sebagai ibu bapa perlu berfikir lebih jauh. Anak kita mungkin hanya demam sehari dua, tetapi jika dia rapat dengan ibu saudara, kakak atau jiran yang sedang hamil, risikonya berpindah kepada orang lain.
+
+### Langkah praktikal untuk ibu bapa
+
+Berikut ialah langkah mudah yang saya sendiri amalkan dan galakkan kepada ibu bapa lain:
+
+1. **Semak buku rekod kesihatan anak.** Pastikan vaksin MMR (campak, beguk dan rubela) telah diberikan mengikut Jadual Imunisasi Kebangsaan. Jika ada dos yang tertinggal, bawa anak ke klinik kesihatan berdekatan dan bertanya kepada jururawat.
+2. **Jangan tunggu jika anak demam dan berruam.** Bawa anak berjumpa doktor dan maklumkan jika ada orang di sekeliling yang mempunyai simptom yang sama.
+3. **Lindungi ahli keluarga yang hamil.** Jika ada ahli keluarga yang mengandung di rumah, elakkan hubungan rapat antara mereka dan anak yang bergejala sehingga doktor membuat pemeriksaan.
+4. **Bijak semasa cuti sekolah.** Musim cuti penuh dengan kenduri, perhimpunan keluarga dan perjalanan balik kampung. Jika anak atau kita sendiri tidak sihat, tidak salah untuk menangguhkan kehadiran demi menjaga orang lain.
+5. **Rujuk saluran rasmi.** JKNS meminta orang ramai merujuk maklumat daripada saluran rasmi JKNS dan Kementerian Kesihatan Malaysia, dan tidak menyebarkan maklumat yang belum disahkan.
+6. **Amalkan kebersihan asas.** Ajar anak menutup mulut ketika batuk atau bersin, membasuh tangan dan tidak berkongsi botol minuman.
+
+### Peranan vaksin dalam melindungi komuniti
+
+Rubela boleh dicegah melalui vaksin MMR. Apabila majoriti kanak-kanak dan orang dewasa dalam komuniti mendapat perlindungan, peluang virus untuk merebak menjadi lebih kecil. Ini secara tidak langsung melindungi mereka yang lebih berisiko, termasuk ibu hamil dan bayi yang masih terlalu kecil untuk menerima vaksin. Jadi apabila kita melengkapkan vaksin anak, kita bukan sahaja menjaga anak sendiri, tetapi turut menjaga keluarga dan jiran sekeliling.
+
+### Soalan lazim
+
+**Adakah rubela sama dengan campak biasa?** Tidak. Rubela ialah penyakit yang berbeza walaupun simptomnya seperti ruam dan demam kelihatan hampir sama. Rubela juga dikenali sebagai campak Jerman atau campak tiga hari, dan biasanya lebih ringan.
+
+**Bagaimana saya tahu sama ada anak saya sudah menerima vaksin MMR?** Semak buku rekod kesihatan kanak-kanak yang diberikan oleh klinik kesihatan. Jika buku tersebut hilang atau anda kurang pasti, bawa anak ke klinik kesihatan dan pihak klinik boleh membantu menyemak rekod imunisasi.
+
+**Apa yang perlu dilakukan jika ibu mengandung terdedah kepada orang yang disyaki rubela?** Mengikut nasihat JKNS, dapatkan penilaian kesihatan segera walaupun tiada simptom, dan maklumkan kepada doktor tentang pendedahan tersebut supaya pemeriksaan yang sesuai dapat dilakukan.
+
+### Penutup
+
+Wabak rubela di Gombak mengingatkan kita bahawa penyakit yang kelihatan ringan tetap perlu diambil serius, terutamanya apabila ada ahli keluarga yang lebih berisiko. Langkah paling mudah bermula di rumah: semak buku vaksin anak, bertindak segera apabila anak bergejala dan jaga mereka yang sedang mengandung. Kongsikan artikel ini dengan kumpulan keluarga anda, terutamanya jika ada ahli keluarga yang sedang hamil.
+
+Sumber: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/wabak-rubela-di-institusi-pendidikan-selangor-57-kes-direkodkan), [Kosmo](https://www.kosmo.com.my/2026/12/10/57-kes-rubela-dikesan-di-institusi-pendidikan-selangor/), [Media Selangor](https://mediaselangor.com/ms/2026/12/411955), [The Sun](https://thesun.my/news/malaysia-news/people-issues/57-cases-reported-in-rubella-outbreak-at-selangor-educational-institution/)
+
+## Artikel 38: Skim Pelaburan Emas Tidak Berlesen: Cara Ibu Bapa Lindungi Simpanan Anak
+
+**Meta description:** Polis serbu 29 premis kedai emas berkait skim pelaburan tanpa lesen. Ketahui tanda bahaya dan cara selamat simpan duit untuk anak.
+
+**Keyword sekunder:** skim pelaburan emas, semak lesen BNM, simpanan pendidikan anak, penipuan pelaburan, beli emas fizikal
+
+Skim pelaburan emas kembali menjadi perbualan selepas polis mengumumkan serbuan ke atas 29 premis sebuah rangkaian kedai emas di seluruh negara. Ramai ibu bapa di Malaysia memilih emas sebagai simpanan untuk anak kerana dianggap selamat dan nilainya tahan lama. Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya faham keinginan untuk melihat duit simpanan anak berkembang. Namun kes ini mengingatkan kita bahawa ada beza yang sangat besar antara membeli emas dan menyerahkan emas kepada pihak lain atas nama pelaburan.
+
+### Apa yang berlaku
+
+Menurut laporan [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/polis-beku-34-akaun-rm3-18-juta-serbu-29-premis-berkait-skim-emas), polis membekukan 34 akaun bank bernilai RM3.18 juta dan menyerbu 29 premis termasuk kilang, cawangan dan ibu pejabat rangkaian kedai emas tersebut. Seramai 12 individu ditahan, iaitu 10 oleh pasukan siasatan pengubahan wang haram (AMLA) Bukit Aman dan dua oleh Jabatan Siasatan Jenayah Komersial. Operasi itu turut melibatkan Lembaga Hasil Dalam Negeri dan CyberSecurity Malaysia.
+
+Polis turut merampas dua kenderaan bernilai kira-kira RM120,000, 100 unit saham syarikat, serta barang kemas dan wang tunai bernilai kira-kira RM827,945. Kes disiasat di bawah Seksyen 420 Kanun Keseksaan kerana menipu dan Seksyen 4(1) Akta Pencegahan Pengubahan Wang Haram, Pencegahan Pembiayaan Keganasan dan Hasil daripada Aktiviti Haram 2001.
+
+Menurut laporan Bernama yang disiarkan oleh [The Sun](https://thesun.my/news/gold-investment-scheme-police-freeze-rm3-18mil/), skim tersebut dipercayai beroperasi selama kira-kira setahun. Pelabur menyerahkan barang kemas dan emas dengan janji pulangan, dan emas tersebut akan dipulangkan selepas tempoh tertentu. Sebahagian mangsa tidak menerima pulangan seperti yang dijanjikan. Semakan Bank Negara Malaysia (BNM) mendapati syarikat itu tidak mempunyai lesen atau kebenaran untuk menerima deposit atau menawarkan pelaburan kepada orang ramai. Setakat ini, sembilan laporan polis telah diterima dan polis menjangkakan lebih ramai mangsa akan tampil. Pihak syarikat pula menyatakan akan memberikan kerjasama penuh kepada pihak berkuasa. Siasatan masih berjalan dan semua pihak perlu menunggu proses undang-undang.
+
+### Kenapa ibu bapa mudah tertarik
+
+Ibu bapa sentiasa memikirkan kos pendidikan anak pada masa hadapan. Apabila melihat kawan atau saudara menerima pulangan setiap bulan, mudah untuk kita rasa ketinggalan. Emas pula sesuatu yang dekat dengan budaya kita, jadi tawaran yang melibatkan emas terasa lebih meyakinkan berbanding pelaburan lain. Di sinilah kita perlu berhenti seketika dan bertanya beberapa soalan penting sebelum membuat keputusan.
+
+### Tanda bahaya skim pelaburan
+
+1. **Janji pulangan tetap dan tinggi.** Pelaburan yang sah mempunyai risiko dan tiada siapa boleh menjamin keuntungan.
+2. **Anda diminta menyerahkan aset.** Apabila emas atau wang berada di tangan pihak lain, anda bergantung sepenuhnya kepada kejujuran mereka.
+3. **Tiada lesen yang jelas.** Syarikat yang mengambil deposit atau menawarkan pelaburan kepada orang ramai perlu mempunyai kelulusan pihak berkuasa.
+4. **Tekanan untuk menyertai segera.** Ayat seperti tawaran terhad atau slot hampir penuh ialah taktik biasa.
+5. **Dipromosikan oleh orang yang dipercayai.** Ramai mangsa menyertai kerana diajak oleh kawan atau saudara, bukan kerana memahami produk tersebut.
+
+### Langkah praktikal melindungi simpanan anak
+
+1. **Semak dengan BNM sebelum melabur.** Laman web BNM menyediakan senarai institusi berlesen dan senarai amaran pengguna kewangan. Semakan ini hanya mengambil masa beberapa minit.
+2. **Pilih saluran simpanan yang jelas.** Untuk tujuan pendidikan, pilihan seperti Skim Simpanan Pendidikan Nasional (SSPN) atau akaun simpanan di institusi berlesen lebih mudah difahami dan dipantau.
+3. **Jika membeli emas, simpan sendiri.** Beli emas fizikal daripada peniaga yang sah, simpan resit dan sijil, dan elakkan menyerahkannya kembali kepada mana-mana pihak dengan janji pulangan.
+4. **Bincang dengan pasangan.** Keputusan kewangan keluarga lebih selamat apabila dibuat bersama dan tidak tergesa-gesa.
+5. **Buat laporan jika menjadi mangsa.** Simpan semua dokumen, resit dan perbualan, kemudian buat laporan polis secepat mungkin.
+
+### Soalan lazim
+
+**Adakah membeli emas untuk anak satu pilihan yang salah?** Tidak. Membeli emas fizikal daripada peniaga sah dan menyimpannya sendiri ialah pilihan simpanan yang biasa. Risiko timbul apabila emas diserahkan kepada pihak lain dengan janji pulangan atau keuntungan tetap.
+
+**Bagaimana cara menyemak sama ada sesebuah syarikat pelaburan sah?** Semak senarai institusi berlesen dan senarai amaran pengguna kewangan di laman web rasmi Bank Negara Malaysia. Jika nama syarikat tidak terdapat dalam senarai berlesen, jangan teruskan.
+
+**Apa yang perlu dilakukan jika saya sudah menyertai skim seperti ini?** Kumpulkan semua bukti seperti resit, perjanjian dan rekod pemindahan, kemudian buat laporan polis. Polis menjangkakan lebih ramai mangsa akan tampil dalam kes ini.
+
+### Penutup
+
+Simpanan untuk anak ialah hasil titik peluh kita sebagai ibu bapa. Jangan biarkan janji pulangan yang manis menghapuskan usaha bertahun-tahun. Semak lesen, pilih saluran yang jelas dan simpan sendiri aset yang anda beli. Kongsikan artikel ini dengan keluarga dan rakan, kerana mungkin ada yang sedang mempertimbangkan pelaburan seperti ini.
+
+Sumber: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/polis-beku-34-akaun-rm3-18-juta-serbu-29-premis-berkait-skim-emas), [Free Malaysia Today (English)](https://www.freemalaysiatoday.com/category/nation/2026/12/10/rm3-18mil-frozen-as-police-raid-gold-shop-chain-nationwide), [The Sun](https://thesun.my/news/gold-investment-scheme-police-freeze-rm3-18mil/), [Sarawak Tribune](https://www.sarawaktribune.com/police-seize-sri-semantan-gold-business-12-arrested/)
