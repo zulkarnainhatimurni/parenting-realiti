@@ -2362,3 +2362,117 @@ Ibu bapa sentiasa memikirkan kos pendidikan anak pada masa hadapan. Apabila meli
 Simpanan untuk anak ialah hasil titik peluh kita sebagai ibu bapa. Jangan biarkan janji pulangan yang manis menghapuskan usaha bertahun-tahun. Semak lesen, pilih saluran yang jelas dan simpan sendiri aset yang anda beli. Kongsikan artikel ini dengan keluarga dan rakan, kerana mungkin ada yang sedang mempertimbangkan pelaburan seperti ini.
 
 Sumber: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/polis-beku-34-akaun-rm3-18-juta-serbu-29-premis-berkait-skim-emas), [Free Malaysia Today (English)](https://www.freemalaysiatoday.com/category/nation/2026/12/10/rm3-18mil-frozen-as-police-raid-gold-shop-chain-nationwide), [The Sun](https://thesun.my/news/gold-investment-scheme-police-freeze-rm3-18mil/), [Sarawak Tribune](https://www.sarawaktribune.com/police-seize-sri-semantan-gold-business-12-arrested/)
+
+## Artikel 39: Braces Haram di Salun: Panduan Ibu Bapa Sebelum Anak Remaja Pasang Pendakap Gigi
+
+**Meta description:** Salun di Klang diserbu kerana tawar braces haram. Panduan ibu bapa untuk berbincang dengan anak remaja dan memilih doktor gigi yang sah.
+
+**Keyword sekunder:** pendakap gigi palsu, braces fesyen remaja, doktor gigi berdaftar, Akta Pergigian 2018, kos braces anak
+
+Isu braces haram kembali menjadi perhatian apabila Jabatan Kesihatan Negeri Selangor (JKNS) menyerbu sebuah salun kecantikan di Klang yang dipercayai menawarkan khidmat pemasangan pendakap gigi tanpa kebenaran. Sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihat berita ini sebagai peringatan penting. Ramai remaja hari ini melihat braces sebagai aksesori gaya, bukan rawatan. Di sinilah peranan ibu bapa menjadi sangat penting.
+
+### Apa yang berlaku di Klang
+
+Menurut laporan Kosmo dan Malay Mail pada 11 Disember 2026, Unit Penguatkuasaan Pergigian JKNS menyerbu sebuah salun di Jalan Tengku Kelana, Klang, kira-kira jam 3.10 petang, dengan bantuan pihak polis dari Balai Polis Klang Selatan. Serbuan itu dibuat selepas tiga bulan risikan, bermula daripada aduan yang diterima pada bulan Julai.
+
+Seorang wanita tempatan berusia 20-an, yang dipercayai pelajar kolej swasta dan bekerja secara sambilan di salun tersebut, telah diambil keterangan. Premis itu hanya menerima pelanggan yang membuat temu janji melalui WhatsApp, manakala promosi dibuat di TikTok bersama servis lain seperti kuku, kening, rambut, pengantin dan inai. Kes ini disiasat di bawah Seksyen 62(1) Akta Pergigian 2018 (Akta 804) dan Akta Kemudahan dan Perkhidmatan Jagaan Kesihatan Swasta 1998 (Akta 586).
+
+### Kenapa braces bukan servis kecantikan
+
+Perkara paling penting yang perlu difahami oleh ibu bapa dan anak-anak ialah pendakap gigi merupakan rawatan pergigian. Braces berfungsi menggerakkan kedudukan gigi secara berperingkat. Proses ini memerlukan pemeriksaan, perancangan dan pemantauan oleh pengamal pergigian yang terlatih dan berdaftar.
+
+Apabila braces dipasang oleh individu yang tidak mempunyai latihan, kedudukan gigi boleh menjadi lebih teruk dan gusi boleh terjejas. Kementerian Kesihatan Malaysia juga telah lama memberi peringatan tentang bahaya pendakap gigi palsu. Satu lagi persoalan yang jarang difikirkan ialah tanggungjawab. Jika berlaku masalah selepas pemasangan di salun atau di rumah, kepada siapa kita hendak merujuk? Salun bukan klinik, dan tiada rekod rawatan yang boleh dijadikan rujukan oleh doktor gigi selepas itu.
+
+### Kenapa remaja mudah tertarik
+
+Saya faham mengapa tawaran seperti ini mudah menarik perhatian. Rawatan braces di klinik memerlukan kos yang tinggi dan tempoh yang panjang. Di media sosial pula, tawaran murah dipaparkan dengan menarik, lengkap dengan pilihan warna getah yang sesuai dengan cita rasa remaja.
+
+Remaja juga sangat dipengaruhi rakan sebaya. Apabila kawan memakai braces, ia dilihat sebagai sesuatu yang bergaya. Yang lebih membimbangkan, ada remaja yang mencari servis ini secara senyap tanpa memberitahu ibu bapa kerana bimbang dimarahi atau dihalang.
+
+### Bercakap dengan anak remaja tentang penampilan
+
+Isu braces fesyen sebenarnya membuka ruang untuk perbualan yang lebih besar tentang penampilan dan keyakinan diri. Remaja berada pada usia yang sangat peka terhadap pandangan orang lain. Daripada terus menolak, cuba fahami apa yang anak rasakan. Adakah dia kurang yakin dengan senyumannya? Adakah dia pernah diejek? Jawapan kepada soalan seperti ini membantu kita membimbing anak dengan lebih berkesan.
+
+Dalam pengalaman saya bekerja dengan kanak-kanak, anak yang merasakan dirinya didengari lebih mudah menerima nasihat. Jadi, gunakan peluang ini untuk berkongsi nilai bahawa kesihatan dan keselamatan perlu diutamakan berbanding tren semasa. Ingatkan juga bahawa apa yang dipaparkan di media sosial tidak semestinya selamat atau sah.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Mulakan perbualan secara terbuka.** Tanyakan kepada anak sama ada kawan-kawannya memakai braces fesyen dan sama ada dia pernah terfikir untuk mencubanya. Gunakan nada yang tenang. Jika kita terus memarahi, anak mungkin akan menyembunyikan perkara ini.
+
+2. **Bawa anak berjumpa doktor gigi untuk pemeriksaan.** Jika gigi anak memang memerlukan pembetulan, mulakan dengan pemeriksaan oleh doktor gigi. Klinik pergigian kerajaan boleh menjadi langkah pertama untuk mendapatkan penilaian awal.
+
+3. **Ajar anak cara menyemak kesahihan.** Doktor gigi yang sah berdaftar dengan Majlis Pergigian Malaysia. Terangkan kepada anak tanda-tanda amaran, contohnya tempahan hanya melalui WhatsApp, rawatan di salun atau di rumah, dan harga yang terlalu murah berbanding klinik.
+
+4. **Bincang tentang kos secara jujur.** Jika rawatan memang diperlukan, bincangkan bersama anak tentang kos dan cara keluarga boleh merancangnya. Anak yang memahami situasi kewangan keluarga lebih kurang terdorong mencari jalan pintas.
+
+5. **Laporkan iklan yang meragukan.** Jika anda menemui iklan pemasangan braces oleh pihak yang tidak berdaftar, buat aduan kepada jabatan kesihatan negeri. Kes di Klang ini sendiri bermula daripada aduan orang awam.
+
+### Soalan lazim
+
+**Adakah salah memasang braces di salun kecantikan?** Ya. Pemasangan pendakap gigi ialah rawatan pergigian, dan kes di Klang disiasat di bawah Akta Pergigian 2018 serta Akta 586.
+
+**Bagaimana saya tahu doktor gigi itu sah?** Semak sama ada doktor gigi tersebut berdaftar dengan Majlis Pergigian Malaysia dan rawatan dijalankan di klinik pergigian yang berdaftar.
+
+**Apa yang perlu dilakukan jika anak sudah memakai braces dari salun?** Bawa anak berjumpa doktor gigi berdaftar secepat mungkin untuk pemeriksaan, dan jangan cuba menanggalkannya sendiri di rumah.
+
+### Penutup
+
+Senyuman yang cantik memang penting untuk keyakinan diri anak, tetapi gigi yang sihat jauh lebih penting. Jangan sampai keinginan untuk berjimat sedikit akhirnya membawa kepada kos rawatan pembetulan yang lebih tinggi. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak remaja, kerana perbualan yang kita mulakan hari ini mungkin menyelamatkan gigi anak kita esok.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/11/pelajar-kolej-tawar-braces-haram-dalam-salun/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/11/not-quite-a-smile-makeover-klang-salon-raided-over-alleged-illegal-braces-service/246821)
+
+## Artikel 40: Anak Sesak Nafas: Hak Rawatan Kecemasan di Klinik Swasta dan Apa Ibu Bapa Perlu Buat
+
+**Meta description:** KKM tegaskan klinik swasta wajib beri rawatan kecemasan awal. Panduan ibu bapa apabila anak sesak nafas, dari tanda bahaya hingga cara membuat aduan.
+
+**Keyword sekunder:** rawatan kecemasan klinik swasta, Akta 586, anak asma serangan, bila perlu call 999, aduan KKM
+
+Rawatan kecemasan klinik swasta menjadi topik hangat selepas Kementerian Kesihatan Malaysia (KKM) mengeluarkan kenyataan berhubung satu hantaran tular yang mendakwa sebuah klinik swasta tidak menerima pesakit yang mengalami kesukaran bernafas. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, isu ini membuatkan saya terfikir: jika anak saya tiba-tiba sesak nafas pada tengah malam, adakah saya benar-benar tahu apa yang perlu dilakukan?
+
+### Apa kata KKM
+
+Menurut laporan Bernama yang diterbitkan pada 11 Disember 2026, KKM mengambil maklum hantaran tular di media sosial tersebut. KKM menegaskan bahawa di bawah Akta Kemudahan dan Perkhidmatan Jagaan Kesihatan Swasta 1998 (Akta 586), setiap klinik swasta bertanggungjawab menyediakan rawatan kecemasan awal mengikut keupayaan fasiliti masing-masing, serta memastikan pesakit dirujuk ke hospital dengan selamat sekiranya rawatan lanjut diperlukan.
+
+KKM turut menyatakan bahawa pihaknya memandang serius setiap dakwaan seperti ini dan akan meneliti perkara tersebut, termasuk mendapatkan penjelasan daripada pihak berkaitan, sebelum mengambil tindakan sewajarnya. Butiran seperti nama klinik dan identiti pesakit tidak dinyatakan dalam kenyataan tersebut, jadi kita tidak wajar membuat andaian tentang kes itu.
+
+### Kenapa ibu bapa perlu ambil tahu
+
+Kesukaran bernafas pada kanak-kanak boleh berpunca daripada pelbagai sebab, termasuk serangan asma, alahan atau jangkitan saluran pernafasan. Dalam keadaan seperti ini, setiap minit sangat berharga. Ibu bapa yang panik mungkin membuang masa berpusing mencari klinik, sedangkan tindakan yang paling tepat ialah terus ke tempat yang mampu memberikan rawatan.
+
+Memahami tanggungjawab klinik swasta juga membantu kita bertindak dengan lebih yakin. Rawatan kecemasan awal bukan satu ihsan, sebaliknya tanggungjawab yang digariskan di bawah undang-undang, mengikut keupayaan fasiliti.
+
+### Langkah praktikal ketika anak sesak nafas
+
+1. **Kenal pasti tanda bahaya.** Jika anak kelihatan sangat lemah, bibir kebiruan, tercungap-cungap atau tidak mampu bercakap, jangan tunggu. Hubungi 999 atau bawa anak terus ke jabatan kecemasan hospital yang paling hampir.
+
+2. **Kenali fasiliti berhampiran rumah.** Ketahui lebih awal klinik yang dibuka 24 jam dan hospital yang mempunyai jabatan kecemasan berhampiran kediaman anda. Simpan nombor dan lokasinya dalam telefon supaya tidak perlu mencari ketika kecemasan.
+
+3. **Sediakan pelan untuk anak yang mempunyai asma atau alahan.** Bincang dengan doktor anak tentang langkah yang perlu diambil apabila serangan berlaku. Pastikan inhaler atau ubat yang dipreskripsikan sentiasa tersedia, belum tamat tempoh dan dibawa bersama ketika keluar atau pulang ke kampung pada musim cuti sekolah.
+
+4. **Utamakan anak, bukan pertengkaran.** Jika anda merasakan permintaan rawatan ditolak, jangan berlama-lama berbalah di kaunter. Bawa anak ke fasiliti lain atau hubungi 999 dengan segera.
+
+5. **Buat aduan selepas anak selamat.** Setelah keadaan anak stabil, catat masa, tempat dan apa yang berlaku, kemudian kemukakan aduan kepada KKM. Maklumat yang jelas membantu pihak berkuasa menyiasat.
+
+### Senarai semak kecemasan untuk keluarga
+
+Selain langkah di atas, ada beberapa persediaan kecil yang boleh dibuat di rumah. Pertama, tulis nombor kecemasan, alamat rumah dan nama hospital terdekat di satu tempat yang mudah dilihat, contohnya di pintu peti sejuk. Ini membantu ahli keluarga lain atau penjaga yang mungkin tidak biasa dengan kawasan anda.
+
+Kedua, simpan satu salinan rekod kesihatan ringkas anak, seperti senarai alahan, ubat yang sedang diambil dan nama doktor yang merawat. Maklumat ini sangat berguna kepada petugas perubatan ketika kecemasan, terutamanya jika ibu bapa sendiri sedang panik.
+
+Ketiga, pastikan penjaga, datuk dan nenek atau pengasuh tahu apa yang perlu dilakukan jika anak tiba-tiba sukar bernafas. Pada musim cuti sekolah, ramai anak tinggal bersama ahli keluarga lain, jadi maklumat ini perlu dikongsi lebih awal.
+
+Akhir sekali, ajar anak yang lebih besar cara meminta bantuan dan menghubungi 999. Kanak-kanak yang tahu apa yang perlu dilakukan boleh membantu adik-beradik atau rakan ketika orang dewasa tiada berhampiran.
+
+### Soalan lazim
+
+**Adakah klinik swasta wajib memberikan rawatan kecemasan?** Menurut KKM, di bawah Akta 586 setiap klinik swasta bertanggungjawab memberikan rawatan kecemasan awal mengikut keupayaan fasiliti dan merujuk pesakit ke hospital dengan selamat jika perlu.
+
+**Bilakah saya perlu terus menghubungi 999?** Apabila anak menunjukkan tanda bahaya seperti bibir kebiruan, tercungap-cungap, sangat lemah atau tidak mampu bercakap, hubungi 999 atau terus ke jabatan kecemasan hospital.
+
+**Apa yang perlu disediakan untuk anak yang menghidap asma?** Pastikan ubat dan inhaler sentiasa ada dan belum tamat tempoh, serta bincang dengan doktor tentang pelan tindakan ketika serangan berlaku.
+
+### Penutup
+
+Kita semua berharap tidak akan berhadapan dengan saat anak sukar bernafas. Namun persediaan awal membezakan antara panik dan tindakan yang tepat. Kenali fasiliti berhampiran, sediakan ubat anak, dan ketahui hak rawatan kecemasan. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang mempunyai anak kecil atau anak yang menghidap asma.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2646998), [Utusan Sarawak](https://utusansarawak.com.my/klinik-swasta-bertanggungjawab-beri-rawatan-kecemasan-awal-kkm/)
