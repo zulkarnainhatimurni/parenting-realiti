@@ -2476,3 +2476,177 @@ Akhir sekali, ajar anak yang lebih besar cara meminta bantuan dan menghubungi 99
 Kita semua berharap tidak akan berhadapan dengan saat anak sukar bernafas. Namun persediaan awal membezakan antara panik dan tindakan yang tepat. Kenali fasiliti berhampiran, sediakan ubat anak, dan ketahui hak rawatan kecemasan. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya mereka yang mempunyai anak kecil atau anak yang menghidap asma.
 
 Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2646998), [Utusan Sarawak](https://utusansarawak.com.my/klinik-swasta-bertanggungjawab-beri-rawatan-kecemasan-awal-kkm/)
+
+## Artikel 41: Wabak Rubela IPT Selangor Meningkat 59 Kes: Apa Keluarga Perlu Tahu Apabila Pelajar Pulang ke Rumah
+
+**Meta description:** Kes rubela di sebuah IPT di Selangor meningkat kepada 59. Panduan ibu bapa apabila pelajar pulang ke rumah dan ada ahli keluarga mengandung.
+
+**Keyword sekunder:** rubela 59 kes, rubela IPT Selangor, rubela ibu mengandung, vaksin MMR, campak Jerman, pelajar universiti pulang ke rumah
+
+Wabak rubela di Selangor terus mendapat perhatian apabila Kementerian Kesihatan Malaysia (KKM) mengesahkan jumlah kes meningkat kepada 59. Selepas saya berkongsi tentang wabak ini beberapa hari lalu, ramai ibu bapa bertanya soalan yang hampir sama: bagaimana mahu melindungi keluarga, terutamanya apabila ada ahli keluarga yang belajar atau bekerja di kawasan terlibat. Artikel ini menyambung [artikel sebelum ini tentang wabak rubela dan ibu mengandung](https://zulkarnainhatimurni.github.io/parenting-realiti/artikel/wabak-rubela-selangor-ibu-mengandung-vaksin-mmr.html) dengan fokus kepada perkembangan terkini dan soalan yang paling kerap ditanya.
+
+### Perkembangan terkini wabak rubela
+
+Menurut kenyataan KKM yang dilaporkan oleh Buletin TV3 pada 11 Disember 2026, dua kes baharu jangkitan rubela dikesan membabitkan penuntut sebuah institusi pengajian tinggi (IPT) di Selangor. Ini menjadikan jumlah keseluruhan 59 kes sehingga 10 Disember. Wabak ini diisytiharkan sejak 16 November.
+
+Sebelum ini, Jabatan Kesihatan Negeri Selangor (JKNS) melaporkan 57 kes, iaitu lima kes disahkan melalui ujian makmal, 43 kes mempunyai kaitan epidemiologi dan sembilan kes berdasarkan keserasian gejala klinikal. KKM menyatakan sumber asal jangkitan masih belum dapat dipastikan, dan jangkitan dipercayai merebak melalui kontak rapat dalam kalangan pelajar di kediaman serta aktiviti harian di kampus.
+
+Satu perkara penting yang perlu diperbetulkan ialah persepsi bahawa wabak ini melibatkan murid sekolah. Berdasarkan kenyataan terkini, kes melibatkan penuntut IPT. Pembelajaran secara dalam talian sehingga 13 Januari turut dilaksanakan bagi mengurangkan interaksi fizikal. Langkah kawalan seperti pengesanan kes aktif, pemantauan kontak rapat, nyahkuman persekitaran dan aktiviti imunisasi tambahan juga sedang dijalankan oleh pihak kesihatan bersama pengurusan universiti.
+
+### Kenapa keluarga perlu lebih peka sekarang
+
+Apabila kelas bertukar kepada mod dalam talian, ramai pelajar mungkin pulang ke rumah keluarga masing-masing. Ini bukan sesuatu yang perlu ditakuti, tetapi ia bermakna kesedaran perlu dibawa ke peringkat keluarga. Rubela merebak melalui titisan pernafasan apabila individu yang dijangkiti batuk atau bersin. Kebanyakan kes adalah ringan, dengan gejala seperti demam ringan, ruam dan pembengkakan kelenjar limfa.
+
+Risiko sebenar adalah kepada ibu mengandung. JKNS menjelaskan bahawa jangkitan semasa hamil, terutamanya pada trimester pertama, boleh menyebabkan keguguran atau Sindrom Rubela Kongenital. Oleh itu, jika di rumah ada kakak, adik atau isteri yang sedang mengandung, maklumat ini sangat penting.
+
+### Jawapan kepada soalan yang paling kerap ditanya
+
+Daripada komen yang saya terima, tiga soalan paling kerap muncul. Pertama, sama ada perlu memakai pelitup muka. Kedua, sama ada rubela sama seperti Covid-19. Ketiga, apa yang perlu dilakukan jika suami atau ahli keluarga bekerja di kawasan yang terlibat sedangkan ada anak kecil di rumah.
+
+Rubela dan Covid-19 disebabkan oleh virus yang berbeza, tetapi kedua-duanya boleh merebak melalui titisan pernafasan. Sebab itu langkah asas seperti memakai pelitup muka ketika berada berhampiran orang yang batuk atau bersin, mencuci tangan dan tidak berkongsi botol minuman tetap membantu. Bagi ahli keluarga yang bekerja di kawasan terlibat, perkara paling penting ialah memantau gejala. JKNS menasihatkan sesiapa yang mengalami demam dan ruam supaya segera mendapatkan pemeriksaan perubatan, dan individu bergejala perlu mengelakkan kontak rapat dengan orang lain. Perlu diingat, lelaki juga boleh dijangkiti dan membawa virus pulang ke rumah.
+
+### Langkah praktikal untuk keluarga
+
+1. **Pantau gejala dalam beberapa minggu ini.** Jika ada ahli keluarga yang baru pulang dari IPT terlibat, perhatikan sebarang demam, ruam atau bengkak kelenjar. Jangan panik, tetapi jangan juga ambil mudah.
+
+2. **Dapatkan rawatan awal jika bergejala.** Bawa individu yang demam dan berruam ke klinik serta maklumkan kepada doktor sekiranya mereka mempunyai kaitan dengan kawasan wabak.
+
+3. **Lindungi ibu mengandung.** JKNS menegaskan bahawa wanita hamil yang terdedah kepada kes rubela perlu segera mendapatkan penilaian perubatan walaupun tiada gejala. Jangan tunggu ruam muncul.
+
+4. **Semak rekod imunisasi anak.** Buka semula buku rekod kesihatan anak dan pastikan vaksin MMR (campak, beguk dan rubela) telah lengkap. Jika tidak pasti, bawa buku tersebut ke klinik kesihatan berhampiran untuk semakan.
+
+5. **Amalkan kebersihan asas di rumah.** Galakkan semua ahli keluarga mencuci tangan, menutup mulut ketika batuk atau bersin, dan tidak berkongsi cawan atau botol minuman.
+
+6. **Kongsi maklumat yang betul.** Sebarkan maklumat daripada sumber rasmi sahaja dan elakkan menyebarkan khabar angin yang boleh menimbulkan stigma terhadap pelajar.
+
+### Elakkan stigma terhadap pelajar
+
+Sebagai bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya cara kita bercakap tentang wabak ini sama penting dengan langkah kesihatan. Pelajar yang pulang ke rumah bukan pembawa masalah. Mereka anak, adik dan abang kepada seseorang. Yang kita perlukan ialah keluarga yang peka, bukan keluarga yang takut. Sokongan dan maklumat yang tepat membantu mereka berani mendapatkan rawatan awal jika bergejala.
+
+### Soalan lazim
+
+**Berapakah jumlah kes rubela terkini di Selangor?** Menurut KKM, jumlahnya meningkat kepada 59 kes sehingga 10 Disember 2026, membabitkan penuntut sebuah IPT di Selangor.
+
+**Adakah pelitup muka membantu mencegah rubela?** Rubela merebak melalui titisan pernafasan, jadi memakai pelitup muka ketika berada berhampiran orang yang batuk atau bersin, bersama amalan mencuci tangan, boleh membantu mengurangkan risiko.
+
+**Apa yang perlu dilakukan oleh ibu mengandung yang terdedah?** JKNS menasihatkan wanita hamil yang terdedah kepada kes rubela supaya segera mendapatkan penilaian perubatan walaupun tidak menunjukkan sebarang gejala.
+
+### Penutup
+
+Wabak rubela ini masih dipantau oleh pihak kesihatan, dan kebanyakan kes adalah ringan. Namun, keluarga yang mempunyai ibu mengandung perlu lebih berhati-hati, terutamanya apabila ada ahli keluarga yang baru pulang dari kawasan terlibat. Pantau gejala, semak rekod vaksin anak dan dapatkan nasihat doktor apabila perlu. Kongsikan artikel ini dalam kumpulan keluarga anda supaya lebih ramai mendapat maklumat yang tepat.
+
+Sumber: [Buletin TV3: Kes Rubela di IPT Selangor meningkat kepada 59](https://www.buletintv3.my/nasional/kes-rubela-di-ipt-selangor-meningkat-kepada-59/), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1755666/2-kes-baharu-jangkitan-rubela-di-uiam-jumlah-meningkat-59-kes-kkm), [NST](https://www.nst.com.my/news/nation/2026/12/1597246/two-new-rubella-cases-iium-total-rises-59), [Buletin TV3: Wabak rubela di institusi pendidikan Selangor catat 57 kes](https://www.buletintv3.my/nasional/wabak-rubela-di-institusi-pendidikan-selangor-catat-57-kes/)
+
+## Artikel 42: Waktu Tidur Anak Lari Masa Cuti Sekolah: Cara Ubah Semula Rutin Sebelum Sekolah Buka 4 Januari
+
+**Meta description:** Anak tidur lewat sepanjang cuti sekolah? Ketahui berapa jam tidur yang disyorkan dan cara ubah rutin tidur anak sebelum sekolah buka 4 Januari 2027.
+
+**Keyword sekunder:** waktu tidur anak, rutin tidur kanak-kanak, berapa jam anak perlu tidur, anak tidur lewat cuti sekolah, persediaan sekolah 2027
+
+Waktu tidur anak sering menjadi perkara pertama yang "lari" apabila cuti sekolah bermula. Anak tidur lewat malam kerana menonton atau bermain gajet, kemudian bangun hampir tengah hari. Pada awalnya ia nampak tidak mengapa, kerana tiada sekolah. Namun dengan sesi persekolahan 2027 bagi sekolah harian bermula pada 4 Januari, ibu bapa hanya mempunyai lebih kurang tiga minggu untuk membawa rutin tidur anak kembali ke landasan. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya melihat sendiri bagaimana anak yang kurang tidur pada minggu pertama sekolah lebih mudah meragam, sukar fokus dan cepat penat.
+
+### Tarikh buka sekolah 2027
+
+Menteri Pendidikan, Fadhlina Sidek, mengumumkan bahawa sesi persekolahan 2027 bagi sekolah harian bermula pada 4 Januari, manakala kolej vokasional bermula pada 5 Januari. Bagi sekolah berasrama khusus, murid sedia ada pulang ke asrama pada 3 Januari, manakala kemasukan murid baharu Tingkatan 1 dan Tingkatan 4 ditetapkan pada 19 Januari. Tarikh ini memberi gambaran jelas berapa lama masa yang ada untuk ibu bapa membuat persediaan, termasuk menyusun semula waktu tidur anak.
+
+### Berapa jam tidur yang anak perlukan
+
+American Academy of Sleep Medicine (AASM), sebuah badan pakar perubatan tidur yang garis panduannya turut disokong oleh American Academy of Pediatrics, mengesyorkan kanak-kanak berumur 6 hingga 12 tahun tidur 9 hingga 12 jam setiap 24 jam. Bagi kanak-kanak berumur 3 hingga 5 tahun, cadangannya ialah 10 hingga 13 jam termasuk tidur siang. Remaja berumur 13 hingga 18 tahun pula disyorkan tidur 8 hingga 10 jam.
+
+Angka ini penting kerana ramai ibu bapa hanya memikirkan jumlah jam tidur tanpa melihat waktu tidur. Anak yang tidur pukul 1 pagi dan bangun pukul 11 pagi mungkin mendapat jumlah jam yang mencukupi, tetapi jam badannya telah beranjak jauh daripada waktu sekolah. Apabila sekolah bermula, dia perlu bangun seawal pukul 6 pagi, dan di sinilah masalah bermula.
+
+### Kesilapan yang sering dilakukan
+
+Kesilapan paling biasa ialah menunggu malam sebelum hari pertama sekolah untuk menyuruh anak tidur awal. Anak yang sudah tiga minggu terbiasa tidur lewat tidak akan mudah terlelap pukul 9 malam secara tiba-tiba. Akhirnya anak berbaring lama tanpa dapat tidur, bangun dalam keadaan letih, dan minggu pertama persekolahan menjadi minggu yang penuh dengan rungutan.
+
+Kesilapan kedua ialah membenarkan anak tidur sangat lewat pada hujung minggu dan cuba "membayar" tidur dengan bangun lewat. Corak ini mengelirukan jam badan dan menjadikan pagi Isnin lebih sukar.
+
+### Langkah praktikal mengubah semula rutin tidur
+
+1. **Mulakan sekarang, secara berperingkat.** Setiap dua atau tiga hari, awalkan waktu tidur dan waktu bangun anak lebih kurang 15 minit. Dalam tempoh tiga minggu, perubahan kecil ini cukup untuk membawa anak hampir kepada waktu sekolah tanpa paksaan.
+
+2. **Tetapkan waktu bangun yang konsisten.** Waktu bangun sebenarnya lebih penting daripada waktu tidur. Kejutkan anak pada masa yang sama setiap hari, termasuk hujung minggu, supaya jam badannya stabil.
+
+3. **Keluarkan gajet dari bilik sebelum tidur.** Jadikan peraturan keluarga bahawa telefon dan tablet disimpan di luar bilik kira-kira sejam sebelum tidur. Kandungan video pendek yang laju membuatkan anak terus segar dan sukar berehat.
+
+4. **Wujudkan rutin menenangkan.** Gantikan masa skrin dengan aktiviti yang tenang seperti membaca buku, berbual tentang hari mereka atau mendengar cerita. Anak kecil biasanya lebih cepat tenang apabila ibu atau ayah berbaring bersama seketika.
+
+5. **Dapatkan cahaya pagi.** Buka langsir sebaik sahaja anak bangun dan bawa mereka keluar sebentar, contohnya berjalan di taman. Cahaya pagi membantu badan menyesuaikan diri dengan rutin baharu.
+
+6. **Hadkan tidur siang bagi anak usia sekolah.** Tidur siang yang terlalu lama atau terlalu lewat petang boleh membuatkan anak tidak mengantuk pada waktu malam.
+
+7. **Jadikan ia projek keluarga.** Anak lebih mudah mengikut rutin apabila seluruh keluarga turut serta. Jika ibu bapa sendiri berjaga lewat sambil menonton, anak akan sukar memahami kenapa mereka perlu tidur awal.
+
+### Perhatian khusus untuk anak yang masuk Tahun 1
+
+Tahun 2027 juga menyaksikan kanak-kanak berumur enam tahun dibenarkan memasuki Tahun 1 secara pilihan. Bagi anak kecil yang akan melalui pengalaman pertama ke sekolah rendah, tidur yang cukup sangat membantu mereka menyesuaikan diri dengan persekitaran baharu, kawan baharu dan jadual yang lebih panjang. Mulakan rutin lebih awal untuk kumpulan ini, kerana perubahan emosi pada minggu pertama sudah cukup mencabar tanpa ditambah dengan keletihan.
+
+### Soalan lazim
+
+**Berapa jam tidur yang diperlukan oleh kanak-kanak sekolah rendah?** Menurut American Academy of Sleep Medicine, kanak-kanak berumur 6 hingga 12 tahun memerlukan 9 hingga 12 jam tidur setiap 24 jam.
+
+**Bilakah saya patut mula mengubah waktu tidur anak sebelum sekolah dibuka?** Sebaik-baiknya dua hingga tiga minggu sebelum sekolah bermula, dengan mengawalkan waktu tidur dan bangun sedikit demi sedikit setiap beberapa hari.
+
+**Bolehkah anak tidur lewat pada hujung minggu?** Sebaiknya elakkan perbezaan yang besar. Waktu bangun yang konsisten setiap hari membantu jam badan anak kekal stabil dan memudahkan pagi hari persekolahan.
+
+### Penutup
+
+Cuti sekolah memang masa untuk anak berehat, dan tidak salah jika rutin sedikit longgar. Namun tiga minggu terakhir sebelum sekolah dibuka adalah masa terbaik untuk membawa rutin tidur kembali secara perlahan. Perubahan kecil yang dibuat dari sekarang akan menjadikan minggu pertama persekolahan lebih tenang untuk anak dan juga ibu bapa. Kongsikan artikel ini dengan keluarga dan rakan yang mempunyai anak bersekolah, terutamanya mereka yang anaknya akan memasuki Tahun 1.
+
+Sumber: [Portal Berita RTM: Tarikh buka sekolah 2027 disusun semula](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tarikh-buka-sekolah-2027-disusun-semula/), [American Academy of Sleep Medicine: Child Sleep Duration Health Advisory](https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/), [NST: Education Bill passed, paving way for six-year-olds to enter Year One](https://www.nst.com.my/news/regional/2026/12/1594420/education-bill-passed-paving-way-six-year-olds-enter-year-one)
+
+## Artikel 43: Kebakaran Rumah Teres di Kapar: Pelan Keselamatan Kebakaran Rumah untuk Keluarga Ada Anak Kecil
+
+**Meta description:** Kebakaran rumah teres di Kapar, Klang mencederakan lima orang termasuk tiga kanak-kanak. Panduan pelan keselamatan kebakaran rumah untuk keluarga.
+
+**Keyword sekunder:** kebakaran rumah Kapar, keselamatan kebakaran rumah, pelan keluar rumah ketika kebakaran, alat pengesan asap, kanak-kanak dan kebakaran
+
+Keselamatan kebakaran rumah sering dianggap perkara yang hanya berlaku kepada orang lain, sehingga kita membaca berita seperti kebakaran sebuah rumah teres di Kapar, Klang awal pagi 12 Disember 2026. Dalam kejadian itu, sembilan orang berada di dalam rumah, tujuh daripadanya kanak-kanak. Lima orang mengalami kecederaan melecur, termasuk tiga kanak-kanak. Syukur tiada kematian dilaporkan. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, satu butiran dalam laporan ini benar-benar membuatkan saya berfikir panjang tentang rumah saya sendiri.
+
+### Apa yang berlaku di Kapar
+
+Menurut laporan Bernama yang disiarkan oleh Media Selangor, Jabatan Bomba dan Penyelamat Malaysia (JBPM) Selangor menerima panggilan kecemasan pada jam 5.03 pagi berhubung kebakaran sebuah rumah teres dua tingkat di Kampung Perepat, Kapar. Anggota dari Balai Bomba dan Penyelamat Klang Utara bersama Balai Bomba Kapar tiba di lokasi dalam masa tujuh minit, dan kebakaran berjaya dikawal pada jam 5.33 pagi.
+
+Kemusnahan dianggarkan sekitar 15 peratus di tingkat bawah. Lima mangsa terdiri daripada dua orang dewasa yang mengalami lecur tahap dua dan tiga kanak-kanak yang mengalami lecur, manakala empat lagi kanak-kanak tidak cedera. Semua mangsa diserahkan kepada Kementerian Kesihatan untuk rawatan lanjut.
+
+Butiran yang paling menyentuh perhatian saya ialah penjelasan bomba bahawa api merebak dari bawah tangga, menyebabkan penghuni di tingkat atas tersekat dan mengambil masa untuk keluar melalui pintu utama. Punca kebakaran tidak dinyatakan dalam laporan, jadi kita tidak wajar membuat sebarang andaian tentang kes ini.
+
+### Kenapa tangga menjadi titik kritikal
+
+Dalam kebanyakan rumah teres dua tingkat di negara kita, bilik tidur terletak di tingkat atas dan tangga menjadi satu-satunya laluan turun. Jika api atau asap berada di kawasan tangga, keluarga di tingkat atas tidak mempunyai banyak pilihan. Kanak-kanak pula lebih terdedah kerana mereka mungkin panik, tidak tahu arah, atau tidak sedar bahaya asap.
+
+Pada masa yang sama, ruang di bawah tangga dalam banyak rumah dijadikan stor. Kotak, kerusi lipat, wayar sambungan, alatan elektrik dan barang yang jarang digunakan sering disimpan di situ. Saya tidak mengatakan ini punca kebakaran di Kapar, kerana punca belum dimaklumkan. Namun kejadian ini menjadi peringatan bahawa kawasan laluan keluar utama rumah perlu sentiasa bebas daripada barang yang mudah terbakar.
+
+### Langkah praktikal keselamatan kebakaran di rumah
+
+1. **Kosongkan kawasan tangga dan laluan keluar.** Pastikan ruang bawah tangga, koridor dan kawasan pintu utama tidak dipenuhi barang yang mudah terbakar. Elakkan mengecas peranti atau meletakkan wayar sambungan yang sarat di kawasan ini.
+
+2. **Pasang alat pengesan asap.** Pasang di siling berhampiran tangga dan di luar bilik tidur. Ketika tidur, kita mungkin tidak sedar ada asap, tetapi alat ini boleh memberi amaran awal. Uji baterinya secara berkala.
+
+3. **Rancang dua laluan keluar.** Fikirkan bersama keluarga, jika tangga tidak boleh digunakan, apakah laluan lain yang selamat. Pastikan kunci pintu dan gril mudah dicapai oleh orang dewasa, dan semua ahli keluarga tahu di mana kunci disimpan.
+
+4. **Ajar anak supaya tidak menyorok.** Kanak-kanak yang takut sering bersembunyi di bawah katil atau di dalam almari. Ajar mereka bahawa jika terdengar jeritan api atau terbau asap, mereka perlu merangkak di bawah asap dan terus mencari ibu bapa atau keluar.
+
+5. **Buat latihan keluarga.** Jadikan latihan keluar rumah sebagai permainan. Tetapkan satu tempat berkumpul di luar rumah, contohnya di hadapan rumah jiran, supaya mudah memastikan semua ahli keluarga sudah keluar.
+
+6. **Jangan tinggalkan peranti dicas semalaman.** Elakkan mengecas telefon, tablet atau alat permainan semalaman, terutamanya di atas tilam atau berhampiran tempat anak tidur.
+
+7. **Simpan nombor kecemasan.** Pastikan anak yang lebih besar tahu cara menghubungi 999 dan menyebut alamat rumah dengan jelas.
+
+### Bercakap dengan anak tanpa menakutkan mereka
+
+Ramai ibu bapa risau perbualan tentang kebakaran akan membuatkan anak takut. Pengalaman saya bersama kanak-kanak menunjukkan bahawa mereka lebih tenang apabila tahu apa yang perlu dilakukan. Mulakan dengan soalan mudah seperti, "Kalau ada api, adik nak keluar ikut mana?" Jawapan mereka sering mendedahkan jurang yang kita tidak sedari. Gunakan bahasa yang mudah, ulang secara berkala, dan puji anak apabila mereka dapat menunjukkan langkah yang betul.
+
+### Soalan lazim
+
+**Apa yang berlaku dalam kebakaran rumah di Kapar?** Menurut JBPM Selangor, kebakaran berlaku di sebuah rumah teres dua tingkat di Kampung Perepat, Kapar pada awal pagi 12 Disember 2026. Lima orang melecur, termasuk tiga kanak-kanak, dan tiada kematian dilaporkan.
+
+**Di manakah alat pengesan asap patut dipasang?** Sebaiknya di siling berhampiran tangga dan di luar bilik tidur, supaya amaran dapat didengar ketika keluarga sedang tidur. Uji alat tersebut secara berkala.
+
+**Apa yang perlu diajar kepada anak jika berlaku kebakaran?** Ajar anak supaya tidak menyorok, merangkak di bawah asap, keluar secepat mungkin dan pergi ke tempat berkumpul yang telah dipersetujui bersama keluarga.
+
+### Penutup
+
+Kejadian di Kapar mengingatkan kita bahawa kebakaran boleh berlaku pada waktu kita paling tidak bersedia, contohnya awal pagi ketika kebanyakan keluarga masih tidur. Kita doakan semua mangsa cepat sembuh. Sebagai ibu bapa, perkara yang boleh kita lakukan hari ini ialah memeriksa laluan keluar rumah, memasang alat pengesan asap dan berbincang dengan anak-anak. Kongsikan artikel ini dengan keluarga dan rakan supaya lebih banyak rumah bersedia.
+
+Sumber: [Media Selangor (Bernama)](https://mediaselangor.com/ms/2026/12/412407), [Portal Berita RTM](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/kebakaran-lima-mangsa-melecur-empat-kanak-kanak-selamat/), [Kosmo](https://www.kosmo.com.my/2026/12/12/lima-termasuk-kanak-kanak-melecur-rumah-terbakar/)

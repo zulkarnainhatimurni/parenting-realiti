@@ -272,6 +272,27 @@
       "topic": "Kecemasan",
       "short": "Anak sesak nafas, hak rawatan",
       "publish_at": "2026-12-12T20:36:00+08:00"
+    },
+    {
+      "slug": "wabak-rubela-ipt-selangor-59-kes-pelajar-pulang-ibu-mengandung",
+      "date": "2026-12-13",
+      "topic": "Makanan & kesihatan",
+      "short": "Rubela 59 kes, pelajar pulang",
+      "publish_at": "2026-12-13T09:06:00+08:00"
+    },
+    {
+      "slug": "waktu-tidur-anak-cuti-sekolah-rutin-sebelum-sekolah-buka",
+      "date": "2026-12-13",
+      "topic": "Pendidikan",
+      "short": "Reset waktu tidur anak",
+      "publish_at": "2026-12-13T12:34:00+08:00"
+    },
+    {
+      "slug": "kebakaran-rumah-kapar-pelan-keselamatan-kebakaran-keluarga",
+      "date": "2026-12-13",
+      "topic": "Keselamatan",
+      "short": "Pelan keselamatan kebakaran rumah",
+      "publish_at": "2026-12-13T20:40:00+08:00"
     }
   ]
 }
