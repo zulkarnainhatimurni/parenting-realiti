@@ -2650,3 +2650,117 @@ Ramai ibu bapa risau perbualan tentang kebakaran akan membuatkan anak takut. Pen
 Kejadian di Kapar mengingatkan kita bahawa kebakaran boleh berlaku pada waktu kita paling tidak bersedia, contohnya awal pagi ketika kebanyakan keluarga masih tidur. Kita doakan semua mangsa cepat sembuh. Sebagai ibu bapa, perkara yang boleh kita lakukan hari ini ialah memeriksa laluan keluar rumah, memasang alat pengesan asap dan berbincang dengan anak-anak. Kongsikan artikel ini dengan keluarga dan rakan supaya lebih banyak rumah bersedia.
 
 Sumber: [Media Selangor (Bernama)](https://mediaselangor.com/ms/2026/12/412407), [Portal Berita RTM](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/kebakaran-lima-mangsa-melecur-empat-kanak-kanak-selamat/), [Kosmo](https://www.kosmo.com.my/2026/12/12/lima-termasuk-kanak-kanak-melecur-rumah-terbakar/)
+
+## Artikel 44: Lima Sekeluarga Nyaris Lemas di Pantai Bukit Keluang: Panduan Keselamatan Mandi Laut Bersama Anak Ketika Musim Monsun
+
+**Meta description:** Lima sekeluarga termasuk tiga kanak-kanak nyaris lemas di Pantai Bukit Keluang, Besut. Panduan keselamatan mandi laut bersama anak ketika musim monsun.
+
+**Keyword sekunder:** Pantai Bukit Keluang, nyaris lemas Besut, monsun timur laut, keselamatan pantai kanak-kanak, cara selamatkan anak lemas
+
+Keselamatan mandi laut bersama anak menjadi perkara yang sangat penting setiap kali cuti sekolah tiba, terutamanya apabila ramai keluarga memilih pantai timur sebagai destinasi percutian. Pada tengah hari Ahad, 13 Disember 2026, lima sekeluarga dari Johor, termasuk tiga kanak-kanak lelaki, nyaris lemas ketika mandi di Pantai Bukit Keluang, Besut, Terengganu. Syukur semua mangsa berjaya diselamatkan. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, satu butiran dalam laporan ini membuatkan saya berfikir panjang, dan butiran itu bukan tentang kanak-kanak sahaja.
+
+### Apa yang berlaku di Pantai Bukit Keluang
+
+Menurut laporan Bernama, kejadian berlaku kira-kira jam 1.20 tengah hari ketika keluarga dari Senggarang, Johor itu sedang bercuti. Mangsa terdiri daripada dua lelaki dewasa berusia 30 dan 33 tahun serta tiga kanak-kanak lelaki berusia antara tujuh hingga 11 tahun. Mereka dipukul ombak ketika mandi-manda.
+
+Laporan Kosmo dan Buletin TV3 memetik Pegawai Pertahanan Awam Daerah Besut yang menjelaskan bahawa ketiga-tiga kanak-kanak diselamatkan terlebih dahulu oleh bapa saudara mereka, manakala dua lelaki dewasa dibantu oleh pasukan penyelamat pantai Bukit Keluang. Semua mangsa dibawa ke darat kira-kira 800 meter dari menara penyelamat. Operasi menyelamat melibatkan anggota Angkatan Pertahanan Awam Malaysia (APM), bomba dan polis.
+
+Ketua Polis Daerah Besut dilaporkan berkata seorang lelaki berusia 30 tahun berada dalam keadaan kritikal sebelum keadaannya dilaporkan stabil, manakala empat yang lain stabil. Pihak polis menasihatkan orang ramai supaya tidak mandi di laut yang bergelora dan berarus kuat sepanjang Monsun Timur Laut, mematuhi papan tanda amaran, serta memastikan kanak-kanak sentiasa diawasi.
+
+### Risiko yang jarang kita sedari: orang dewasa yang menyelamat
+
+Apabila kita membaca berita lemas, perhatian kita biasanya tertumpu kepada kanak-kanak. Namun dalam kejadian ini, kanak-kanak berjaya dibawa keluar dahulu, sementara dua orang dewasa pula yang memerlukan bantuan penyelamat pantai, dan seorang daripadanya sempat berada dalam keadaan kritikal.
+
+Ini realiti yang perlu kita fahami sebagai ibu bapa. Apabila anak dalam bahaya, naluri kita adalah untuk terus terjun. Tetapi ombak dan arus tidak membezakan sama ada kita ibu, bapa, atau perenang yang kuat. Orang dewasa yang keletihan selepas menyelamat juga boleh menjadi mangsa seterusnya.
+
+### Kenapa musim monsun sangat berbahaya
+
+Monsun Timur Laut membawa laut bergelora, ombak besar dan arus yang kuat di pantai timur Semenanjung. Pegawai APM Besut sendiri menasihatkan orang ramai supaya tidak melakukan sebarang aktiviti air di pantai, termasuk mandi dan berenang, sepanjang tempoh ini. Pantai yang kelihatan cantik dan tenang dari jauh boleh berubah dengan cepat, dan arus boleh menarik seseorang menjauhi pantai tanpa disedari.
+
+### Langkah praktikal keselamatan pantai bersama anak
+
+1. **Semak keadaan laut sebelum pergi.** Ketika musim monsun, ikut nasihat pihak berkuasa. Jika ada amaran laut bergelora, rancang aktiviti lain seperti bermain pasir atau berjalan di tepi pantai.
+
+2. **Cari menara penyelamat pantai dahulu.** Sebaik tiba, kenal pasti lokasi menara penyelamat dan pilih kawasan berhampiran untuk bermain. Dalam kejadian di Bukit Keluang, mangsa diselamatkan kira-kira 800 meter dari menara tersebut.
+
+3. **Patuhi bendera dan papan tanda amaran.** Bendera merah atau papan larangan bermaksud tidak boleh mandi. Jangan berunding dengan anak tentang perkara ini.
+
+4. **Lantik seorang penjaga air.** Tetapkan seorang dewasa yang bertanggungjawab memerhati anak-anak secara bergilir. Ketika giliran, telefon disimpan dan perhatian hanya kepada kanak-kanak di dalam air. Lemas sering berlaku secara senyap dan pantas.
+
+5. **Jangan terjun dengan tangan kosong.** Jika anak hanyut, jerit meminta bantuan, panggil penyelamat pantai dan hubungi 999. Campakkan objek yang boleh terapung seperti pelampung, botol kosong atau kotak penyejuk kepada mangsa.
+
+6. **Pakaikan jaket keselamatan.** Untuk kanak-kanak kecil atau yang belum pandai berenang, jaket keselamatan yang sesuai saiz memberi lapisan perlindungan tambahan.
+
+7. **Ajar anak cara bertindak.** Ajar anak supaya terapung terlentang dan melambai meminta tolong jika terasa ditarik arus, bukannya melawan arus sehingga keletihan.
+
+### Bercakap dengan anak tentang keselamatan air
+
+Kanak-kanak lebih mudah mematuhi peraturan apabila mereka faham sebabnya. Sebelum sampai ke pantai, terangkan secara ringkas bahawa laut ada masa tenang dan ada masa marah. Tetapkan peraturan yang jelas, contohnya hanya bermain air sehingga paras lutut dan mesti ada orang dewasa di sebelah. Pengalaman saya bersama kanak-kanak menunjukkan bahawa peraturan yang dipersetujui bersama lebih mudah diingati berbanding larangan yang diberikan secara tiba-tiba.
+
+### Soalan lazim
+
+**Apa yang berlaku di Pantai Bukit Keluang?** Lima sekeluarga dari Johor, termasuk tiga kanak-kanak lelaki berusia tujuh hingga 11 tahun, nyaris lemas ketika mandi di Pantai Bukit Keluang, Besut pada 13 Disember 2026. Semua berjaya diselamatkan dan seorang lelaki dewasa dilaporkan kritikal sebelum stabil.
+
+**Bolehkah mandi laut di pantai timur ketika musim monsun?** Pihak berkuasa menasihatkan orang ramai supaya tidak melakukan aktiviti air di pantai sepanjang Monsun Timur Laut kerana laut bergelora, ombak besar dan arus kuat.
+
+**Apa yang perlu dilakukan jika melihat anak hanyut?** Jerit meminta bantuan, panggil penyelamat pantai, hubungi 999 dan campakkan objek terapung kepada anak. Elakkan terjun tanpa alat apung kerana penyelamat juga berisiko lemas.
+
+### Penutup
+
+Kejadian di Pantai Bukit Keluang berakhir dengan syukur kerana semua mangsa berjaya diselamatkan. Namun ia menjadi peringatan bahawa pantai ketika musim monsun bukan tempat untuk mengambil risiko, sama ada untuk anak-anak mahupun orang dewasa yang menjaga mereka. Kita doakan mangsa yang masih dirawat cepat sembuh. Kongsikan panduan ini dengan keluarga yang merancang bercuti di tepi pantai sepanjang cuti sekolah ini.
+
+Sumber: [Bernama](https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2647640), [Sinar Harian](https://www.sinarharian.com.my/article/808568/berita/semasa/percutian-bertukar-tragedi-lima-sekeluarga-nyaris-lemas-seorang-kritikal), [Kosmo](https://www.kosmo.com.my/2026/12/13/lima-beranak-nyaris-lemas-di-pantai-bukit-keluang/), [Buletin TV3](https://www.buletintv3.my/tragedi/lima-sekeluarga-nyaris-lemas-di-pantai-bukit-keluang/)
+
+## Artikel 45: Keselamatan Internet Kanak-Kanak: Malaysia, Singapura dan Indonesia Berbincang, Apa yang Ibu Bapa Boleh Buat di Rumah
+
+**Meta description:** Malaysia, Singapura dan Indonesia bincang keselamatan internet kanak-kanak. Panduan ibu bapa tentang algoritma media sosial dan kawalan ibu bapa di rumah.
+
+**Keyword sekunder:** keselamatan internet kanak-kanak, algoritma media sosial, kawalan ibu bapa, perlindungan kanak-kanak dalam talian 2027, anak dan telefon pintar
+
+Keselamatan internet kanak-kanak kini menjadi agenda serantau. Pada 14 Disember 2026, Menteri Komunikasi, Datuk Seri Fahmi Fadzil, dijadualkan ke Singapura untuk bertemu rakan sejawatan dari Singapura dan Indonesia bagi berkongsi langkah setiap negara dalam menjadikan internet lebih selamat, khususnya untuk kanak-kanak dan keluarga. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya melihat perbincangan ini sebagai isyarat penting. Namun ada satu perkara dalam telefon anak-anak kita yang jarang disedari ibu bapa, dan ia tidak boleh diselesaikan oleh undang-undang semata-mata.
+
+### Apa yang dibincangkan
+
+Menurut laporan Portal Berita RTM dan Bernama yang disiarkan Free Malaysia Today, lawatan kerja sehari ke Singapura itu bertujuan bertukar pandangan tentang kemajuan dan langkah yang diambil setiap negara. Fahmi turut dijadualkan mengadakan perbincangan dengan wakil platform media sosial, iaitu Meta, TikTok dan Google, bagi memastikan kesediaan mereka melaksanakan pindaan serta kod berkaitan perlindungan kanak-kanak dan keselamatan dalam talian.
+
+Laporan RTM menyebut ketetapan baharu itu berkuat kuasa pada 1 Januari 2027. Menurut Fahmi, ada platform yang telah menunjukkan kesungguhan, manakala ada yang masih perlu digalakkan untuk membuat beberapa penyesuaian. Perbincangan itu juga menyentuh dasar negara lain, termasuk undang-undang di Australia berkaitan algoritma platform media sosial yang membolehkan pengguna memilih untuk tidak menggunakannya, serta langkah di United Kingdom untuk mengehadkan penggunaan media sosial bagi golongan bawah 16 tahun.
+
+### Perkara yang jarang disedari: algoritma
+
+Kandungan yang muncul di skrin anak kita bukan semuanya dipilih oleh mereka. Kebanyakan aplikasi video dan media sosial menggunakan algoritma, iaitu sistem yang mencadangkan kandungan berdasarkan apa yang ditonton, berapa lama ditonton dan apa yang disukai. Jika seorang kanak-kanak menonton satu video prank atau cabaran yang pelik sedikit lebih lama, aplikasi boleh mula mencadangkan lebih banyak kandungan yang serupa.
+
+Kanak-kanak biasanya tidak sedar bahawa mereka sedang disuap kandungan. Bagi mereka, apa yang muncul di skrin adalah perkara biasa, dan kerana itu mereka jarang bercerita kepada ibu bapa. Fakta bahawa negara lain mula menggubal undang-undang tentang algoritma menunjukkan isu ini semakin diambil serius di peringkat antarabangsa.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Gunakan peranti di ruang terbuka.** Tetapkan peraturan bahawa telefon dan tablet anak hanya digunakan di ruang tamu, bukan di dalam bilik atau di bawah selimut. Apabila skrin kelihatan, banyak masalah dapat dikesan lebih awal.
+
+2. **Aktifkan kawalan ibu bapa.** TikTok menyediakan Family Pairing, YouTube mempunyai pengalaman diselia untuk kanak-kanak, dan Google menyediakan Family Link. Tetapan ini membolehkan ibu bapa mengehadkan masa skrin dan jenis kandungan.
+
+3. **Semak umur minimum aplikasi.** Kebanyakan platform media sosial menetapkan had umur minimum. Pastikan anak tidak menggunakan akaun yang tidak sesuai dengan usia mereka.
+
+4. **Tetapkan masa tanpa skrin.** Contohnya ketika makan dan sejam sebelum tidur. Peraturan yang konsisten lebih mudah dipatuhi berbanding larangan secara tiba-tiba.
+
+5. **Tonton bersama sekali-sekala.** Duduk di sebelah anak dan minta mereka tunjukkan video kegemaran minggu ini. Cara ini membuka ruang perbualan tanpa membuatkan anak berasa diperiksa.
+
+6. **Ajar anak bertanya.** Beritahu anak bahawa jika mereka melihat sesuatu yang menakutkan, pelik atau membuatkan mereka rasa tidak selesa, mereka boleh datang kepada ibu bapa tanpa dimarahi.
+
+7. **Jadi contoh.** Anak-anak meniru tabiat kita. Jika kita sendiri sentiasa memegang telefon, peraturan untuk anak akan sukar dipatuhi.
+
+### Undang-undang membantu, tetapi ibu bapa tetap barisan hadapan
+
+Peraturan baharu boleh memaksa platform memperbaiki perlindungan kanak-kanak, dan ini langkah yang wajar dialu-alukan. Namun tiada undang-undang yang boleh duduk di sebelah anak kita setiap malam. Hubungan yang baik antara ibu bapa dan anak kekal sebagai perlindungan paling kukuh. Anak yang rasa selamat untuk bercerita akan datang kepada kita dahulu apabila melihat sesuatu yang tidak kena.
+
+### Soalan lazim
+
+**Apa yang dibincangkan Malaysia, Singapura dan Indonesia?** Menteri Komunikasi dijadualkan bertemu rakan sejawatan dari Singapura dan Indonesia pada 14 Disember 2026 untuk berkongsi langkah menjadikan internet lebih selamat, khususnya untuk kanak-kanak dan keluarga, serta berbincang dengan Meta, TikTok dan Google.
+
+**Bilakah ketetapan baharu perlindungan kanak-kanak dalam talian berkuat kuasa?** Menurut laporan Portal Berita RTM, ketetapan baharu itu berkuat kuasa pada 1 Januari 2027.
+
+**Apakah cara paling mudah untuk melindungi anak di internet?** Gunakan peranti di ruang terbuka, aktifkan kawalan ibu bapa pada aplikasi dan peranti, serta luangkan masa berbual dengan anak tentang apa yang mereka tonton.
+
+### Penutup
+
+Perbincangan serantau tentang keselamatan internet menunjukkan bahawa kebimbangan ibu bapa tentang dunia digital anak-anak kini didengar di peringkat kerajaan. Sementara menunggu peraturan baharu berkuat kuasa, kita boleh mula dengan langkah kecil di rumah sendiri. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang anak-anaknya sudah mempunyai telefon sendiri.
+
+Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-singapura-dan-indonesia-bincang-keselamatan-internet-esok/), [Free Malaysia Today (Bernama)](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/13/malaysia-bincang-keselamatan-internet-dengan-singapura-indonesia-esok)
