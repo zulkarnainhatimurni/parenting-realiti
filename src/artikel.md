@@ -2868,3 +2868,67 @@ Trend ini bukan perkara baharu. Pada September 2026, Malay Mail melaporkan kes d
 Angka denggi tahun ini mengingatkan kita bahawa pencegahan bermula di rumah sendiri. Rondaan mingguan, pakaian yang sesuai dan kepekaan terhadap tanda bahaya boleh membuat perbezaan besar. Jangan lupa ahli keluarga yang paling berisiko, terutamanya yang pernah dijangkiti dan warga emas. Kongsikan artikel ini dalam kumpulan keluarga, terutamanya kepada datuk dan nenek yang menjaga cucu ketika cuti sekolah.
 
 Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kes-denggi-meningkat-80-peratus-tahun-ini-84-kematian-direkod/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/14/dewan-negara-dengue-measures-water-projects-peak-hour-network-quality-in-focus-today/247111), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/09/09/dengue-cases-soar-66pc-deaths-hit-62-in-malaysia-almost-double-2025-toll/234576)
+
+## Artikel 48: Isu IQ Pelajar Tahfiz: Apa Kata Fakta dan Panduan Ibu Bapa yang Mahu Hantar Anak ke Aliran Tahfiz
+
+**Meta description:** Isu IQ pelajar tahfiz tular selepas satu podcast. Semak fakta pencapaian huffaz dan panduan ibu bapa memilih sekolah tahfiz untuk anak.
+
+**Keyword sekunder:** IQ pelajar tahfiz, pencapaian akademik huffaz, Tahfiz Model Ulul Albab, memilih sekolah tahfiz, pelajar tahfiz juruterbang
+
+Isu IQ pelajar tahfiz menjadi perbualan hangat minggu ini selepas satu podcast mempersoalkan kelayakan pelajar tahfiz untuk menjadi juruterbang dan membandingkan tahap kecerdasan mereka dengan pelajar aliran lain. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya berpendapat soalan itu salah dari awal. Artikel ini menyemak apa yang dikatakan oleh fakta, apa yang tidak, dan perkara yang lebih penting untuk ibu bapa fikirkan.
+
+### Apa yang berlaku
+
+Menurut laporan The Rakyat Post bertarikh 14 Disember 2026, dua hos podcast mempersoalkan keutamaan yang diberikan MARA kepada pelajar tahfiz berlatar belakang STEM dalam program pembiayaan kadet juruterbang. Mereka mendakwa jika 100 pelajar tahfiz dan 100 pelajar aliran lain dipilih secara rawak, kumpulan tahfiz akan mencatat skor IQ yang jauh lebih rendah.
+
+Dakwaan itu menerima reaksi daripada pelbagai pihak. Laporan yang sama menyebut dakwaan tersebut dibuat tanpa sebarang kajian, ujian atau pengumpulan data. Pengerusi MARA menegaskan bahawa MARA tidak menurunkan piawaian penerbangan profesional untuk pemohon tahfiz. Menteri Pendidikan, Fadhlina Sidek, pula menyatakan bahawa hafazan al-Quran melengkapkan kecemerlangan akademik, seperti dilaporkan Free Malaysia Today.
+
+### Apa kata fakta
+
+**Pencapaian SPM.** Sinar Harian melaporkan seramai 221 calon SPM 2025 yang merupakan huffaz di MRSM memperoleh semua A, memetik Pengerusi MARA, Datuk Dr Asyraf Wajdi Dusuki.
+
+**Kerjaya profesional.** Menurut The Rakyat Post, lebih 1,300 pelajar huffaz tajaan MARA dan lebih 500 graduan huffaz UniKL telah memasuki bidang profesional.
+
+**Darul Quran.** Kosmo melaporkan Darul Quran JAKIM telah melahirkan 12,633 huffaz sejak ditubuhkan pada 1966. Pelajar laluan profesionalnya menceburi bidang perubatan, farmasi, kejuruteraan dan perakaunan.
+
+**Kurikulum seimbang.** Menurut Menteri Pendidikan, program Tahfiz Model Ulul Albab mengikut kurikulum kebangsaan di samping hafazan. Beliau berkongsi bahawa anaknya menghabiskan hafazan 30 juzuk dalam tempoh tiga tahun, memperoleh keputusan SPM yang baik dan kini melanjutkan pengajian dalam bidang undang-undang.
+
+### Perlu jujur: apa yang fakta tidak buktikan
+
+Fakta di atas menunjukkan pelajar tahfiz mampu cemerlang dalam akademik dan kerjaya profesional. Namun, ia tidak membuktikan pelajar tahfiz lebih bijak daripada pelajar aliran lain. Sesetengah sekolah tahfiz berprestasi tinggi menapis pelajar dengan ketat semasa kemasukan, jadi keputusan cemerlang juga dipengaruhi oleh siapa yang diterima masuk.
+
+Kajian sains tentang hafazan pula masih terhad. Satu kajian pengimejan otak oleh penyelidik UIAM yang diterbitkan pada 2022 melibatkan 23 huffaz dan 24 bukan huffaz. Kajian itu menemui perbezaan struktur pada beberapa bahagian otak, tetapi tiada perbezaan secara keseluruhan, saiz sampelnya kecil, dan ia tidak mengukur IQ.
+
+Kesimpulannya mudah. Melabel satu kumpulan pelajar sebagai ber-IQ rendah tanpa data adalah stereotaip. Mengangkat satu aliran sebagai lebih bijak tanpa data juga sama silapnya.
+
+### Kesan kepada kanak-kanak
+
+Perkara yang paling membimbangkan saya ialah kanak-kanak yang mendengar. Seorang pelajar berusia 13 tahun yang sedang berusaha menghafal juzuk demi juzuk boleh terkesan apabila orang dewasa di media awam mengatakan kumpulan mereka kurang cerdik. Label seperti ini boleh melekat lama dan menjejaskan keyakinan diri. Perkara yang sama berlaku kepada mana-mana kanak-kanak yang alirannya dipandang rendah.
+
+### Panduan untuk ibu bapa yang mempertimbangkan aliran tahfiz
+
+1. **Pastikan minat datang daripada anak.** Hafazan memerlukan disiplin bertahun-tahun. Tanya diri sendiri sama ada ini pilihan anak atau keinginan kita sahaja.
+
+2. **Semak kekuatan akademik sekolah.** Pastikan sekolah menawarkan kurikulum kebangsaan dan menduduki peperiksaan seperti SPM, supaya pintu pengajian tinggi kekal terbuka.
+
+3. **Pastikan sekolah berdaftar.** Semak status pendaftaran sekolah dengan pihak berkuasa yang berkaitan serta kelayakan tenaga pengajarnya.
+
+4. **Lawat dan bertanya.** Tinjau persekitaran asrama, jadual harian dan cara sekolah menyeimbangkan hafazan dengan akademik serta rehat.
+
+5. **Pantau kesejahteraan anak.** Perhatikan tanda tekanan. Anak yang gembira dan sihat lebih mudah berjaya dalam apa jua aliran.
+
+6. **Jangan ajar anak memandang rendah aliran lain.** Tahfiz, sekolah kebangsaan, sekolah vernakular atau pendidikan di rumah, setiap kanak-kanak mempunyai jalan masing-masing.
+
+### Soalan lazim
+
+**Adakah pelajar tahfiz boleh menjadi juruterbang?** Ya. Menurut laporan The Rakyat Post, MARA menegaskan pemohon tahfiz perlu memenuhi piawaian penerbangan profesional yang sama seperti calon lain.
+
+**Adakah pelajar tahfiz lebih bijak daripada pelajar lain?** Tiada kajian kukuh yang membuktikannya. Fakta yang ada menunjukkan pelajar tahfiz mampu cemerlang dalam akademik dan kerjaya, bukan bahawa mereka lebih bijak secara purata.
+
+**Apakah Tahfiz Model Ulul Albab?** Ia program yang menggabungkan hafazan al-Quran dengan kurikulum kebangsaan, seperti dijelaskan oleh Menteri Pendidikan.
+
+### Penutup
+
+Perdebatan tentang IQ pelajar tahfiz mengingatkan kita bahawa kecerdasan tidak boleh diukur mengikut aliran. Fakta menunjukkan pelajar tahfiz mampu berjaya dalam pelbagai bidang, dan itu sudah cukup untuk menolak stereotaip. Tugas kita sebagai ibu bapa ialah memilih jalan yang sesuai dengan anak dan menyokong mereka sepenuhnya. Kongsikan artikel ini dengan keluarga, terutamanya yang mempunyai anak di sekolah tahfiz.
+
+Sumber: [The Rakyat Post](https://www.therakyatpost.com/news/malaysia/2026/12/14/podcasters-question-tahfiz-pilot-trainees-compare-iq-with-uec-students/), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/nation/2026/12/13/tahfiz-students-can-excel-in-all-fields-says-fadhlina), [Sinar Harian](https://www.sinarharian.com.my/article/776506/berita/nasional/berkat-hafiz-al-quran-221-pelajar-mrsm-skor-semua-a-dalam-spm), [Kosmo](https://www.kosmo.com.my/2026/12/09/darul-quran-penanda-aras-pendidikan-tahfiz-negara/), [Fractal and Fractional (MDPI)](https://www.mdpi.com/2504-3110/6/7/396)
