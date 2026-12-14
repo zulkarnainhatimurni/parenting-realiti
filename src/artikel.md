@@ -2764,3 +2764,107 @@ Peraturan baharu boleh memaksa platform memperbaiki perlindungan kanak-kanak, da
 Perbincangan serantau tentang keselamatan internet menunjukkan bahawa kebimbangan ibu bapa tentang dunia digital anak-anak kini didengar di peringkat kerajaan. Sementara menunggu peraturan baharu berkuat kuasa, kita boleh mula dengan langkah kecil di rumah sendiri. Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang anak-anaknya sudah mempunyai telefon sendiri.
 
 Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-singapura-dan-indonesia-bincang-keselamatan-internet-esok/), [Free Malaysia Today (Bernama)](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/13/malaysia-bincang-keselamatan-internet-dengan-singapura-indonesia-esok)
+
+## Artikel 46: WhatsApp Tergendala Hampir Dua Jam: Pelan Komunikasi Kecemasan Keluarga yang Setiap Anak Perlu Tahu
+
+**Meta description:** WhatsApp, Instagram dan Facebook tergendala hampir dua jam. Panduan ibu bapa menyediakan pelan komunikasi kecemasan keluarga untuk anak-anak.
+
+**Keyword sekunder:** WhatsApp tergendala, gangguan Meta Malaysia, anak hafal nombor telefon ibu bapa, nombor kecemasan kanak-kanak, keselamatan anak cuti sekolah
+
+Pelan komunikasi kecemasan keluarga jarang dibincangkan di rumah, kerana kita menganggap telefon dan WhatsApp sentiasa ada. Pada tengah hari 14 Disember 2026, anggapan itu teruji apabila WhatsApp, Instagram dan Facebook mengalami gangguan selama hampir dua jam. Bayangkan anak sedang bermain di rumah kawan dan sudah berjanji akan menghantar mesej WhatsApp apabila mahu dijemput, tetapi mesej itu tidak sampai. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, soalan pertama yang terlintas di fikiran saya ialah: jika anak kita berada dalam kecemasan ketika itu, adakah dia tahu cara lain untuk menghubungi kita?
+
+### Apa yang berlaku
+
+Menurut laporan Kosmo yang memetik Bernama, perkhidmatan WhatsApp dilaporkan kembali pulih selepas tergendala hampir dua jam pada tengah hari tersebut. Pengguna melaporkan masalah menghantar mesej, memuat naik kandungan dan mengakses akaun. Kosmo juga melaporkan beberapa platform Meta lain turut terjejas, termasuk Facebook, Instagram dan Messenger.
+
+Malay Mail melaporkan gangguan itu bermula sekitar jam 12.30 tengah hari waktu Malaysia dan berlaku di peringkat global. Pengguna WhatsApp tidak dapat menghantar gambar, video dan pelekat, manakala pengguna Facebook dan Instagram menghadapi ralat ketika memuat naik hantaran. Meta memaklumkan kepada media antarabangsa bahawa mereka sedar sesetengah pengguna menghadapi masalah dan memohon maaf, namun punca gangguan belum didedahkan.
+
+Gangguan dua jam mungkin kelihatan kecil. Namun bagi keluarga yang bergantung sepenuhnya kepada satu aplikasi untuk urusan sekolah, van, pengasuh dan komunikasi dengan anak, ia peringatan yang wajar diambil serius.
+
+### Kenapa ini penting untuk kanak-kanak
+
+Kanak-kanak hari ini membesar dengan telefon pintar. Mereka biasa membuat panggilan video melalui WhatsApp, dan nombor ibu bapa disimpan dalam senarai kenalan dengan nama "Mama" atau "Ayah". Ramai yang tidak pernah menghafal nombor itu. Apabila telefon kehabisan bateri, hilang atau aplikasi tidak berfungsi, maklumat yang paling penting itu turut hilang.
+
+Cuti sekolah menambah risiko kerana anak-anak lebih kerap keluar bermain, menghadiri program cuti atau tinggal di rumah saudara. Inilah masa terbaik untuk menyediakan pelan komunikasi kecemasan keluarga.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Ajar anak menghafal sekurang-kurangnya dua nombor telefon.** Mulakan dengan nombor ibu dan bapa. Jadikan ia seperti lagu atau permainan, ulang ketika dalam kereta, dan uji sekali-sekala. Ramai kanak-kanak prasekolah mampu menghafal nombor jika dilatih secara konsisten.
+
+2. **Ajar cara membuat panggilan biasa dan menghantar SMS.** Gangguan aplikasi pesanan tidak semestinya menjejaskan rangkaian telefon. Tunjukkan kepada anak cara mendail nombor secara terus, bukan hanya melalui aplikasi, dan biarkan mereka mencubanya sendiri.
+
+3. **Sediakan kad nombor kecemasan.** Tulis nombor ibu bapa dan seorang ahli keluarga lain pada kad kecil. Selitkan di dalam beg, bekas air atau poket. Kertas tidak kehabisan bateri dan tidak terjejas oleh gangguan pelayan.
+
+4. **Tetapkan titik pertemuan.** Bersetuju dengan anak tentang tempat menunggu jika mereka tidak dapat menghubungi ibu bapa, contohnya pondok pengawal, kaunter kedai atau rumah jiran yang dikenali.
+
+5. **Kenal pasti orang dewasa yang boleh dipercayai.** Beritahu anak siapa yang boleh mereka minta bantuan untuk meminjam telefon, seperti guru, pengawal keselamatan atau ibu bapa rakan mereka.
+
+6. **Simpan nombor penting dalam kenalan biasa.** Pastikan nombor guru, pemandu van dan pengasuh disimpan dalam senarai kenalan telefon, bukan hanya wujud dalam kumpulan WhatsApp. Apabila aplikasi tergendala, kita masih boleh membuat panggilan terus.
+
+7. **Latih sekali-sekala.** Buat simulasi ringkas: "Kalau telefon ayah tidak dapat dihubungi, apa yang adik akan buat?" Latihan kecil seperti ini membina keyakinan anak.
+
+### Soalan lazim
+
+**Berapa lama WhatsApp tergendala pada 14 Disember 2026?** Menurut laporan Kosmo yang memetik Bernama, WhatsApp kembali pulih selepas tergendala hampir dua jam pada tengah hari tersebut.
+
+**Pada umur berapa anak boleh mula menghafal nombor telefon ibu bapa?** Ramai kanak-kanak prasekolah sudah mampu menghafal nombor telefon jika dilatih secara berulang dan konsisten, terutamanya melalui lagu atau permainan.
+
+**Adakah panggilan biasa dan SMS masih berfungsi ketika WhatsApp tergendala?** Gangguan pada aplikasi pesanan tidak semestinya menjejaskan rangkaian telefon mudah alih, jadi panggilan biasa dan SMS merupakan pilihan sandaran yang baik.
+
+### Penutup
+
+Gangguan WhatsApp selama hampir dua jam ini mengingatkan kita bahawa teknologi yang kita harapkan setiap hari boleh terhenti tanpa amaran. Pelan komunikasi kecemasan keluarga tidak memerlukan kos, hanya sedikit masa untuk berbual dan berlatih bersama anak. Mulakan malam ini dengan satu soalan mudah: "Adik ingat nombor telefon mama?" Kongsikan artikel ini dengan keluarga dan rakan, terutamanya yang anak-anaknya sudah mula keluar bermain atau memegang telefon sendiri.
+
+Sumber: [Kosmo (Bernama)](https://www.kosmo.com.my/2026/12/14/whatsapp-kembali-pulih-selepas-hampir-2-jam-tergendala/), [Malay Mail](https://www.malaymail.com/news/tech-gadgets/2026/12/14/whatsapp-instagram-and-facebook-recovering-after-outage-that-also-hit-malaysia-meta-yet-to-explain/247170)
+
+## Artikel 47: Kes Denggi Naik 80 Peratus, 84 Kematian: Siapa Paling Berisiko dalam Keluarga dan Cara Lindungi Anak Ketika Cuti Sekolah
+
+**Meta description:** Kes denggi di Malaysia naik 80 peratus dengan 84 kematian pada 2026. Kenali siapa paling berisiko dalam keluarga dan tanda bahaya denggi pada anak.
+
+**Keyword sekunder:** kes denggi 2026, tanda bahaya denggi kanak-kanak, jangkitan denggi kali kedua, nyamuk aedes cuti sekolah, cegah denggi di rumah
+
+Kes denggi di Malaysia meningkat dengan ketara tahun ini, dan cuti sekolah menjadikan isu ini lebih dekat dengan setiap keluarga. Anak-anak lebih kerap bermain di taman dan halaman rumah hingga lewat petang, iaitu waktu nyamuk Aedes aktif menggigit. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, angka terbaru ini membuatkan saya terfikir tentang satu perkara yang jarang dibincangkan: dalam setiap keluarga, ada ahli tertentu yang lebih berisiko mendapat denggi teruk.
+
+### Apa yang dilaporkan
+
+Menurut Portal Berita RTM, Timbalan Menteri Kesihatan, Datuk Hanifah Hajar Taib, memaklumkan bahawa sebanyak 92,562 kes denggi direkodkan di seluruh negara dari Januari hingga Disember 2026, meningkat 80 peratus berbanding tempoh sama tahun lalu. Jumlah kematian pula mencecah 84 kes, berbanding 49 kematian pada tempoh sama tahun sebelumnya. Soalan berkaitan langkah membendung kes denggi dan mengurangkan kematian dibangkitkan dalam sesi Dewan Negara pada 14 Disember 2026, seperti dilaporkan Malay Mail.
+
+RTM turut melaporkan terdapat 853 wabak aktif, termasuk 72 lokaliti hotspot. Kementerian Kesihatan (KKM) telah memeriksa jutaan premis dan mengambil langkah tambahan seperti penggunaan ovitrap, semburan dinding luar bangunan dan pelepasan nyamuk Aedes berwolbachia. Kit ujian pantas denggi juga digunakan di fasiliti kesihatan primer.
+
+Trend ini bukan perkara baharu. Pada September 2026, Malay Mail melaporkan kes denggi sudah meningkat 66 peratus dan kematian hampir dua kali ganda berbanding tahun sebelumnya.
+
+### Siapa paling berisiko dalam keluarga
+
+**Ahli keluarga yang pernah dijangkiti denggi.** Ramai menyangka seseorang yang pernah mendapat denggi sudah kebal. Hakikatnya, terdapat empat jenis virus denggi. Menurut Pertubuhan Kesihatan Sedunia (WHO), jangkitan kali kedua oleh jenis virus yang berbeza meningkatkan risiko denggi teruk. Jika anak atau ahli keluarga pernah dijangkiti, demam seterusnya tidak wajar dipandang ringan.
+
+**Warga emas dengan penyakit kronik.** Datuk dan nenek yang menghidap kencing manis, darah tinggi atau penyakit jantung lebih mudah mengalami komplikasi. Ketika cuti sekolah, ramai ibu bapa menghantar anak tinggal di rumah datuk dan nenek, jadi kawasan rumah mereka juga perlu diperiksa.
+
+**Bayi dan kanak-kanak kecil.** Mereka belum dapat menerangkan apa yang dirasai, jadi ibu bapa perlu lebih peka terhadap perubahan tingkah laku dan tanda-tanda bahaya.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Buat rondaan 10 minit setiap minggu.** Nyamuk Aedes membiak dalam air bersih yang bertakung. Periksa bekas plastik, pasu bunga, tayar terpakai, dulang bawah peti sejuk, talang bumbung dan mainan kanak-kanak yang ditinggalkan di luar. Libatkan anak-anak dan jadikan ia aktiviti keluarga.
+
+2. **Lindungi anak pada waktu puncak gigitan.** Aedes biasanya menggigit pada waktu siang, terutamanya pagi dan lewat petang. Pakaikan baju lengan panjang dan seluar panjang ketika bermain di luar, serta gunakan losyen penghalau nyamuk yang sesuai dengan umur anak.
+
+3. **Periksa rumah datuk dan nenek.** Jika anak tinggal di rumah saudara ketika cuti, bantu periksa kawasan tersebut untuk tempat pembiakan.
+
+4. **Kenali tanda bahaya.** Selepas tiga hingga lima hari demam, suhu badan mungkin turun tetapi anak kelihatan semakin lemah. Tanda bahaya termasuk muntah berterusan, sakit perut, gusi atau hidung berdarah, kurang kencing serta tangan dan kaki sejuk. Fasa ketika demam mula turun inilah yang paling perlu diawasi.
+
+5. **Elakkan ubat tahan sakit tertentu.** Jika mengesyaki denggi, jangan berikan ibuprofen atau aspirin tanpa nasihat doktor. Paracetamol lazimnya digunakan untuk demam, dan pastikan anak minum air secukupnya.
+
+6. **Dapatkan rawatan segera.** Bawa anak berjumpa doktor untuk ujian darah. Jangan tunggu sehingga keadaan menjadi teruk.
+
+### Soalan lazim
+
+**Berapa banyak kes denggi di Malaysia pada 2026?** Menurut Portal Berita RTM, sebanyak 92,562 kes direkodkan dari Januari hingga Disember 2026, meningkat 80 peratus berbanding tempoh sama tahun lalu, dengan 84 kematian.
+
+**Adakah orang yang pernah mendapat denggi sudah kebal?** Tidak sepenuhnya. Terdapat empat jenis virus denggi, dan jangkitan kali kedua oleh jenis yang berbeza boleh meningkatkan risiko denggi teruk.
+
+**Adakah vaksin denggi tersedia untuk kanak-kanak?** Menurut laporan RTM, vaksin Qdenga mempunyai pendaftaran bersyarat dan kini hanya ditawarkan di fasiliti swasta. KKM masih menilai sama ada ia akan dimasukkan ke dalam Program Imunisasi Kebangsaan. Bincang dengan doktor anak untuk nasihat lanjut.
+
+### Penutup
+
+Angka denggi tahun ini mengingatkan kita bahawa pencegahan bermula di rumah sendiri. Rondaan mingguan, pakaian yang sesuai dan kepekaan terhadap tanda bahaya boleh membuat perbezaan besar. Jangan lupa ahli keluarga yang paling berisiko, terutamanya yang pernah dijangkiti dan warga emas. Kongsikan artikel ini dalam kumpulan keluarga, terutamanya kepada datuk dan nenek yang menjaga cucu ketika cuti sekolah.
+
+Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kes-denggi-meningkat-80-peratus-tahun-ini-84-kematian-direkod/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/14/dewan-negara-dengue-measures-water-projects-peak-hour-network-quality-in-focus-today/247111), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/09/09/dengue-cases-soar-66pc-deaths-hit-62-in-malaysia-almost-double-2025-toll/234576)
