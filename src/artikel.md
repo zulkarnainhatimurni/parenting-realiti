@@ -2932,3 +2932,115 @@ Perkara yang paling membimbangkan saya ialah kanak-kanak yang mendengar. Seorang
 Perdebatan tentang IQ pelajar tahfiz mengingatkan kita bahawa kecerdasan tidak boleh diukur mengikut aliran. Fakta menunjukkan pelajar tahfiz mampu berjaya dalam pelbagai bidang, dan itu sudah cukup untuk menolak stereotaip. Tugas kita sebagai ibu bapa ialah memilih jalan yang sesuai dengan anak dan menyokong mereka sepenuhnya. Kongsikan artikel ini dengan keluarga, terutamanya yang mempunyai anak di sekolah tahfiz.
 
 Sumber: [The Rakyat Post](https://www.therakyatpost.com/news/malaysia/2026/12/14/podcasters-question-tahfiz-pilot-trainees-compare-iq-with-uec-students/), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/nation/2026/12/13/tahfiz-students-can-excel-in-all-fields-says-fadhlina), [Sinar Harian](https://www.sinarharian.com.my/article/776506/berita/nasional/berkat-hafiz-al-quran-221-pelajar-mrsm-skor-semua-a-dalam-spm), [Kosmo](https://www.kosmo.com.my/2026/12/09/darul-quran-penanda-aras-pendidikan-tahfiz-negara/), [Fractal and Fractional (MDPI)](https://www.mdpi.com/2504-3110/6/7/396)
+
+## Artikel 49: Influenza Meningkat di Thailand, Kanak-kanak 5 hingga 9 Tahun Paling Terkesan: Panduan Ibu Bapa Sebelum Bercuti
+
+**Meta description:** Influenza meningkat di Thailand dengan kanak-kanak 5 hingga 9 tahun paling terkesan. Ketahui nasihat KKM dan cara lindungi keluarga sebelum bercuti.
+
+**Keyword sekunder:** influenza kanak-kanak, vaksin influenza sebelum melancong, cuti sekolah ke Thailand, warga emas berisiko influenza, nasihat KKM influenza
+
+Influenza meningkat di Thailand tahun ini, dan data rasmi negara itu menunjukkan kanak-kanak berumur lima hingga sembilan tahun mencatatkan kadar jangkitan paling tinggi. Pada masa yang sama, ramai keluarga di Malaysia merancang untuk membawa anak-anak bercuti ke Thailand sepanjang cuti sekolah. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya tidak mahu menakutkan sesiapa. Kementerian Kesihatan Malaysia (KKM) sendiri menyatakan situasi di negara kita masih terkawal. Namun, bersedia lebih awal ialah cara terbaik untuk memastikan percutian keluarga kekal ceria dan selamat, terutamanya untuk ahli keluarga yang paling mudah terkesan.
+
+### Apa yang berlaku di Thailand
+
+Menurut laporan The Star yang memetik Jabatan Kawalan Penyakit Thailand, negara itu merekodkan 750,625 kes influenza dan 174 kematian dari 1 Januari hingga 3 Disember 2026. Kadar jangkitan tertinggi direkodkan dalam kalangan kanak-kanak berumur lima hingga sembilan tahun, iaitu 3,843 kes bagi setiap 100,000 orang. Ini diikuti kanak-kanak bawah lima tahun dengan 3,682 kes bagi setiap 100,000 orang, dan kanak-kanak berumur 10 hingga 14 tahun dengan 2,310 kes.
+
+Laporan yang sama menyebut sebanyak 97 wabak direkodkan di Thailand, antaranya di sekolah dan fasiliti kesihatan. Jenis virus yang paling banyak dikesan ialah influenza A(H1N1). Pihak berkuasa Thailand menasihatkan orang ramai memakai pelitup muka di tempat sesak, mencuci tangan dan berehat di rumah jika demam, batuk atau sakit tekak.
+
+### Apa kata KKM tentang situasi di Malaysia
+
+Menurut Bernama, Ketua Pengarah Kesihatan menyatakan pada 7 Disember bahawa situasi penularan influenza di Malaysia masih terkawal dan stabil. Pemantauan sehingga Minggu Epidemiologi ke-47 tidak menunjukkan peningkatan kadar konsultasi penyakit serupa influenza di peringkat komuniti. KKM juga menyatakan tiada keperluan untuk mengeluarkan amaran kesihatan khusus buat masa ini.
+
+Walau bagaimanapun, KKM memberikan nasihat yang jelas kepada orang ramai, termasuk mereka yang merancang perjalanan ke Thailand. Menurut The Star, KKM menyarankan pengembara mengambil vaksin influenza sekurang-kurangnya dua minggu sebelum berlepas, dan memakai pelitup muka ketika bergejala atau berada di tempat sesak dan tertutup. Utusan Malaysia pula melaporkan KKM sangat menggalakkan golongan berisiko mendapatkan vaksinasi.
+
+### Siapa yang paling berisiko dalam keluarga
+
+Kanak-kanak mungkin paling mudah dijangkiti, tetapi mereka bukan satu-satunya kumpulan yang perlu dijaga. KKM menyenaraikan warga emas, ibu mengandung, individu yang mempunyai penyakit kronik dan mereka yang mempunyai imuniti lemah sebagai golongan yang disarankan mendapatkan vaksin influenza.
+
+Inilah sebabnya saya selalu mengingatkan ibu bapa tentang datuk dan nenek. Anak-anak kita yang aktif mungkin pulih dengan cepat. Tetapi apabila mereka pulang dari bercuti dan terus memeluk datuk dan nenek, virus yang dibawa boleh memberi kesan yang jauh lebih teruk kepada warga emas. Perkara yang sama berlaku jika ada ahli keluarga yang sedang mengandung atau menghidap penyakit kronik.
+
+### Langkah praktikal untuk keluarga yang merancang bercuti
+
+1. **Rujuk klinik tentang vaksin influenza lebih awal.** KKM menyarankan vaksin diambil sekurang-kurangnya dua minggu sebelum berlepas. Tanyakan doktor sama ada vaksin sesuai untuk anak-anak dan ahli keluarga yang berisiko.
+
+2. **Bawa pelitup muka dan pembersih tangan.** Letakkan pembersih tangan di dalam beg anak dan ajar mereka menggunakannya sebelum makan dan selepas menyentuh permukaan awam.
+
+3. **Pakai pelitup muka di tempat sesak.** Lapangan terbang, pengangkutan awam dan pusat beli-belah ialah tempat yang ramai orang berkumpul dalam ruang tertutup.
+
+4. **Ajar adab batuk dan bersin.** Anak-anak perlu batuk atau bersin ke dalam siku atau tisu, kemudian membuang tisu dan mencuci tangan.
+
+5. **Elakkan berkongsi botol air dan makanan.** Kanak-kanak memang suka berkongsi, jadi bekalkan botol air sendiri untuk setiap anak.
+
+6. **Pantau gejala selepas pulang.** Jika anak demam, batuk atau sakit tekak, biarkan mereka berehat di rumah dan dapatkan rawatan awal. Tangguhkan dahulu kunjungan ke rumah datuk dan nenek atau ahli keluarga yang berisiko.
+
+7. **Jangan panik, tetapi bersedia.** KKM menyatakan situasi di Malaysia stabil. Persediaan bukan bermaksud membatalkan percutian, tetapi merancang supaya semua orang pulang dalam keadaan sihat.
+
+### Soalan lazim
+
+**Adakah selamat membawa anak bercuti ke Thailand sekarang?** KKM tidak mengeluarkan larangan perjalanan atau amaran kesihatan khusus. Namun, KKM menasihatkan pengembara mengambil langkah pencegahan seperti vaksinasi, memakai pelitup muka di tempat sesak dan menjaga kebersihan tangan.
+
+**Bilakah masa terbaik untuk mengambil vaksin influenza sebelum melancong?** Menurut nasihat KKM yang dilaporkan The Star, vaksin perlu diambil sekurang-kurangnya dua minggu sebelum berlepas supaya badan sempat membina perlindungan.
+
+**Siapakah yang paling digalakkan mengambil vaksin influenza?** KKM menyenaraikan warga emas, individu yang mempunyai penyakit kronik, ibu mengandung dan mereka yang mempunyai imuniti lemah. Untuk kanak-kanak, rujuk doktor bagi mendapatkan nasihat yang sesuai.
+
+### Penutup
+
+Peningkatan influenza di Thailand bukan sebab untuk panik, tetapi ia peringatan yang baik untuk kita bersedia. Kanak-kanak mungkin paling mudah dijangkiti, namun yang paling berisiko sering kali ialah datuk, nenek, ibu mengandung dan ahli keluarga yang mempunyai penyakit kronik. Dengan sedikit perancangan, percutian keluarga boleh kekal menyeronokkan dan selamat. Kongsikan artikel ini dengan keluarga, terutamanya mereka yang merancang untuk bercuti sepanjang cuti sekolah ini.
+
+Sumber: [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/05/thailand-reports-750625-flu-cases-and-174-deaths-with-children-aged-5-9-most-affected), [Bernama](https://www.bernama.com/bm/am/news.php?id=2644833), [The Star](https://www.thestar.com.my/news/nation/2026/12/08/ministry-no-spike-in-flu-cases-detected), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/kes-influenza-di-malaysia-stabil-meskipun-meningkat-di-thailand-kkm/)
+
+## Artikel 50: Malaysia Negara Tua Menjelang 2048: Apa Maksud NAB 2045 untuk Ibu Bapa dan Anak-anak Kita
+
+**Meta description:** Malaysia dijangka menjadi negara tua pada 2048. Fahami NAB 2045 dan langkah ibu bapa generasi sandwich bersedia untuk diri sendiri dan anak-anak.
+
+**Keyword sekunder:** NAB 2045, Malaysia negara tua 2048, generasi sandwich, simpanan persaraan ibu bapa, jaga ibu bapa warga emas
+
+Malaysia negara tua bukan lagi ramalan jauh. Menurut unjuran yang dipetik dalam pelancaran Rangka Tindakan Penuaan Negara atau National Ageing Blueprint (NAB) 2045, Malaysia dijangka menjadi negara tua pada tahun 2048. Bayangkan seorang kanak-kanak yang masuk Tahun Satu pada tahun hadapan. Pada tahun 2048, umurnya baru sekitar 28 tahun, mungkin baru berkahwin dan mempunyai anak sendiri. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya melihat isu ini bukan sekadar dasar kerajaan. Ia soal siapa yang akan menjaga kita nanti, dan sejauh mana anak-anak kita bersedia.
+
+### Apa itu NAB 2045
+
+Menurut Malay Mail, Menteri Ekonomi melancarkan NAB 2045 pada 15 Disember 2026. Pelan ini dibina atas Kertas Putih Persiapan Menuju Negara Tua yang diluluskan Dewan Rakyat pada 2 Disember. Malaysia dijangka menjadi negara tua pada tahun 2048 apabila 14.2 peratus penduduk berumur 65 tahun ke atas, dan peratusan itu dijangka meningkat kepada 18.3 peratus pada tahun 2060.
+
+NAB 2045 mengandungi lima teras, 34 strategi dan 125 inisiatif. Menurut Buletin TV3, sebanyak 242 projek bernilai RM9.93 bilion telah dikenal pasti di bawah Rancangan Malaysia Ketiga Belas. Hampir 90 peratus peruntukan itu tertumpu kepada empat subsektor, iaitu pembangunan komuniti, kesihatan, pendidikan dan latihan, serta kebajikan sosial. Bagi tahun 2027, Malay Mail melaporkan antara inisiatif yang dirancang ialah program promosi susunan kerja fleksibel dan pusat jagaan sehenti bersepadu di Pulau Pinang dan Sarawak.
+
+Menteri Ekonomi turut menyeru golongan muda dengan pesanan bahawa merekalah yang menentukan bagaimana negara menghadapi peralihan ini.
+
+### Kenapa ibu bapa perlu ambil peduli sekarang
+
+Bagi kebanyakan keluarga, perubahan demografi ini sudah terasa di dalam rumah. Ramai ibu bapa berumur 30-an dan 40-an kini menjadi generasi sandwich. Pada waktu pagi mereka menghantar anak ke sekolah, dan pada waktu petang membawa ibu bapa sendiri ke klinik. Masa, tenaga dan kewangan perlu dibahagikan kepada dua generasi sekaligus.
+
+Jika kita tidak merancang dari sekarang, kitaran ini akan berulang. Anak-anak kita pula akan menjadi generasi sandwich apabila mereka perlu menjaga kita sambil membesarkan anak sendiri.
+
+Saya sering melihat perkara ini dalam kalangan ibu bapa yang saya temui. Ada yang terpaksa mengambil cuti kecemasan berulang kali kerana ibu atau bapa mereka jatuh sakit, sambil memikirkan siapa yang akan mengambil anak dari sekolah. Ada pula yang menangguhkan simpanan sendiri kerana keperluan kedua-dua generasi datang serentak. Situasi seperti ini tidak dapat dielakkan sepenuhnya, tetapi ia jauh lebih mudah diuruskan apabila keluarga berbincang dan merancang lebih awal.
+
+Perubahan demografi juga bermakna anak-anak kita akan membesar dalam masyarakat yang mempunyai lebih ramai warga emas. Kemahiran berkomunikasi dengan orang tua, sikap sabar dan nilai empati akan menjadi lebih penting, sama ada dalam keluarga mahupun di tempat kerja mereka kelak.
+
+### Langkah praktikal untuk keluarga
+
+1. **Tunjukkan teladan menjaga datuk dan nenek.** Kanak-kanak belajar daripada apa yang mereka lihat, bukan sekadar apa yang kita katakan. Bawa mereka menziarahi datuk dan nenek, dan beri mereka tugas kecil seperti menghidangkan air atau menemani berbual.
+
+2. **Ajar nilai menghormati warga emas.** Bincangkan dengan anak tentang kesabaran, empati dan cara membantu orang tua di sekeliling mereka.
+
+3. **Rancang simpanan persaraan sendiri.** Jangan habiskan semua simpanan untuk anak sehingga tiada apa untuk hari tua. Simpanan persaraan yang kukuh ialah hadiah kepada anak-anak kerana ia mengurangkan beban mereka kelak.
+
+4. **Ajar literasi kewangan sejak kecil.** Biasakan anak menyimpan wang saku dan membezakan keperluan dengan kehendak. Kemahiran ini akan membantu mereka menghadapi kos sara hidup apabila dewasa.
+
+5. **Jaga kesihatan seisi keluarga.** Jadikan aktiviti fizikal sebagai rutin keluarga, seperti berjalan kaki atau bermain di taman bersama. Ia memberi manfaat kepada anak-anak hari ini dan kepada kita 20 tahun akan datang.
+
+6. **Bincang secara terbuka dalam keluarga.** Berbincanglah dengan pasangan dan adik-beradik tentang cara menjaga ibu bapa yang semakin berusia, termasuk pembahagian tanggungjawab dan kos.
+
+7. **Ambil tahu inisiatif kerajaan.** Ikuti perkembangan program penjagaan komuniti dan susunan kerja fleksibel di bawah NAB 2045 yang mungkin membantu keluarga anda.
+
+### Soalan lazim
+
+**Bilakah Malaysia dijangka menjadi negara tua?** Menurut unjuran yang dipetik dalam pelancaran NAB 2045, Malaysia dijangka menjadi negara tua pada tahun 2048 apabila 14.2 peratus penduduk berumur 65 tahun ke atas.
+
+**Apakah NAB 2045?** NAB 2045 ialah Rangka Tindakan Penuaan Negara yang dilancarkan pada 15 Disember 2026. Ia mengandungi lima teras, 34 strategi dan 125 inisiatif untuk menyediakan negara menghadapi penuaan penduduk.
+
+**Apakah maksud generasi sandwich?** Generasi sandwich merujuk kepada golongan dewasa yang perlu menjaga anak-anak dan ibu bapa yang berusia pada masa yang sama, sama ada dari segi masa, tenaga atau kewangan.
+
+### Penutup
+
+Malaysia negara tua menjelang 2048 mungkin terasa jauh, tetapi anak-anak yang kita besarkan hari ini akan berada di tengah-tengah perubahan itu. NAB 2045 ialah langkah kerajaan, namun persediaan di peringkat keluarga bermula di rumah kita sendiri: teladan menjaga orang tua, simpanan persaraan dan gaya hidup sihat. Kongsikan artikel ini dengan keluarga dan mulakan perbincangan tentang masa depan bersama.
+
+Sumber: [Malay Mail](https://malaymail.com/news/malaysia/2026/12/15/govt-launches-2045-ageing-blueprint-announces-pilot-to-tap-senior-talent-in-oil-and-gas/247299), [Buletin TV3](https://www.buletintv3.my/nasional/242-projek-rm9-93-bilion-persiap-malaysia-menuju-negara-tua/)
