@@ -3044,3 +3044,69 @@ Perubahan demografi juga bermakna anak-anak kita akan membesar dalam masyarakat 
 Malaysia negara tua menjelang 2048 mungkin terasa jauh, tetapi anak-anak yang kita besarkan hari ini akan berada di tengah-tengah perubahan itu. NAB 2045 ialah langkah kerajaan, namun persediaan di peringkat keluarga bermula di rumah kita sendiri: teladan menjaga orang tua, simpanan persaraan dan gaya hidup sihat. Kongsikan artikel ini dengan keluarga dan mulakan perbincangan tentang masa depan bersama.
 
 Sumber: [Malay Mail](https://malaymail.com/news/malaysia/2026/12/15/govt-launches-2045-ageing-blueprint-announces-pilot-to-tap-senior-talent-in-oil-and-gas/247299), [Buletin TV3](https://www.buletintv3.my/nasional/242-projek-rm9-93-bilion-persiap-malaysia-menuju-negara-tua/)
+
+## Artikel 51: Kes Dera Kanak-kanak di Hulu Terengganu: Tanda Penderaan yang Perlu Dikenali dan Cara Membuat Laporan
+
+**Meta description:** Kes dera kanak-kanak di Hulu Terengganu menyedihkan ramai. Kenali tanda penderaan kanak-kanak dan cara membuat laporan melalui Talian Kasih 15999.
+
+**Keyword sekunder:** tanda penderaan kanak-kanak, cara lapor kes dera, Talian Kasih 15999, keselamatan kanak-kanak di rumah, peranan jiran dan guru tadika
+
+Kes dera kanak-kanak di Hulu Terengganu minggu lalu meninggalkan rasa pilu kepada ramai ibu bapa. Seorang kanak-kanak lelaki berusia empat tahun meninggal dunia dan polis menyiasat kes ini sebagai kes penderaan. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya tidak mahu mengulas siapa yang bersalah, kerana siasatan masih berjalan dan itu tugas pihak berkuasa. Namun, saya percaya ada pelajaran penting untuk kita semua, iaitu bagaimana mengenali tanda penderaan lebih awal dan berani bertindak.
+
+### Apa yang dilaporkan
+
+Menurut Bernama, kanak-kanak tersebut dibawa ke Hospital Hulu Terengganu pada awal pagi dan disahkan meninggal dunia oleh doktor. Pihak hospital kemudian membuat laporan polis. Polis menyatakan bedah siasat mendapati kematian berpunca daripada kecederaan dalaman, dan seorang lelaki yang merupakan bapa tiri kanak-kanak itu ditahan untuk siasatan mengikut Seksyen 302 Kanun Keseksaan.
+
+Sinar Harian dan Portal Berita RTM kemudian melaporkan bahawa bapa tiri dan ibu kandung kanak-kanak tersebut direman bagi membantu siasatan. Semua pihak masih dianggap tidak bersalah sehingga dibuktikan sebaliknya oleh mahkamah.
+
+### Kenapa tanda awal sering terlepas pandang
+
+Penderaan kanak-kanak jarang berlaku sekali sahaja. Dalam banyak kes, ada tanda yang muncul berulang kali sebelum keadaan menjadi serius. Masalahnya, tanda ini sering dilihat oleh orang luar seperti jiran, guru tadika, pengasuh dan saudara-mara, tetapi ramai memilih untuk berdiam diri. Alasannya biasa kita dengar: tidak mahu masuk campur urusan rumah tangga orang lain, takut tersalah tuduh, atau menganggap ia bukan urusan kita.
+
+Kanak-kanak kecil pula belum mampu menjelaskan apa yang berlaku kepada mereka. Mereka bergantung sepenuhnya kepada orang dewasa di sekeliling untuk menyedari dan bertindak.
+
+Dalam pengalaman saya bersama kanak-kanak, guru dan pengasuh sering menjadi orang dewasa kedua yang paling lama bersama mereka selepas keluarga. Mereka melihat perubahan kecil setiap hari, seperti anak yang tiba-tiba enggan bermain, kerap mengadu sakit atau menangis apabila waktu pulang tiba. Pemerhatian seperti ini sangat bernilai. Setiap pusat jagaan dan tadika wajar mempunyai prosedur yang jelas tentang apa yang perlu dilakukan apabila guru mengesyaki sesuatu, supaya tiada sesiapa yang teragak-agak untuk bertindak.
+
+Perlu diingat juga, penderaan boleh berlaku dalam mana-mana jenis keluarga, tanpa mengira latar belakang. Fokus kita bukan untuk melabel atau menghakimi struktur keluarga tertentu, tetapi untuk memastikan setiap kanak-kanak mempunyai orang dewasa yang peka dan berani bersuara untuk mereka.
+
+### Tanda penderaan kanak-kanak yang perlu diberi perhatian
+
+1. **Kecederaan berulang tanpa penjelasan munasabah.** Lebam, luka atau kesan melecur yang kerap muncul, terutamanya di tempat yang jarang tercedera ketika bermain.
+
+2. **Penjelasan yang tidak sepadan.** Cerita tentang punca kecederaan berubah-ubah atau tidak masuk akal dengan jenis kecederaan.
+
+3. **Perubahan tingkah laku mendadak.** Kanak-kanak yang ceria tiba-tiba menjadi pendiam, mudah terkejut, takut kepada orang dewasa tertentu atau enggan pulang ke rumah.
+
+4. **Tanda pengabaian.** Kanak-kanak kelihatan lapar, tidak terurus atau tidak mendapat rawatan apabila sakit.
+
+5. **Ketakutan apabila orang dewasa mengangkat tangan.** Reaksi melindungi diri secara spontan boleh menjadi petunjuk penting.
+
+Satu tanda sahaja tidak semestinya bermakna penderaan berlaku. Namun, apabila beberapa tanda muncul bersama atau berulang, ia wajar diambil serius.
+
+### Apa yang boleh kita lakukan
+
+1. **Laporkan jika syak.** Anda tidak perlu mempunyai bukti lengkap. Hubungi Talian Kasih 15999 untuk melaporkan kebimbangan, dan biarkan pihak berkuasa menjalankan siasatan.
+
+2. **Hubungi polis jika kanak-kanak dalam bahaya segera.** Jangan tunggu. Keselamatan kanak-kanak adalah keutamaan.
+
+3. **Catat apa yang anda lihat.** Tarikh, masa dan pemerhatian ringkas boleh membantu pihak berkuasa.
+
+4. **Jangan bersemuka secara agresif.** Bertindak sendiri boleh membahayakan kanak-kanak dan diri anda. Serahkan kepada pihak yang berkelayakan.
+
+5. **Bina ruang selamat untuk anak sendiri bercerita.** Di rumah, pastikan anak tahu mereka boleh menceritakan apa sahaja tanpa dimarahi. Kanak-kanak yang rasa selamat lebih cenderung berkongsi jika ada sesuatu yang tidak kena.
+
+6. **Kenali penjaga anak anda.** Ambil tahu latar belakang pengasuh, taska dan sesiapa yang menjaga anak, serta lawati tempat jagaan secara berkala.
+
+### Soalan lazim
+
+**Bagaimana cara melaporkan kes dera kanak-kanak?** Anda boleh menghubungi Talian Kasih 15999 atau membuat laporan di balai polis berhampiran. Jika kanak-kanak berada dalam bahaya segera, hubungi polis serta-merta.
+
+**Bagaimana jika saya tersalah syak?** Laporan dibuat atas dasar kebimbangan, bukan tuduhan. Pihak berkuasa akan menjalankan siasatan. Lebih baik melaporkan dan didapati tiada masalah daripada berdiam diri apabila kanak-kanak benar-benar memerlukan bantuan.
+
+**Apakah tanda penderaan yang paling biasa?** Antaranya kecederaan berulang tanpa penjelasan munasabah, perubahan tingkah laku mendadak dan ketakutan terhadap orang dewasa tertentu. Beberapa tanda yang muncul bersama perlu diberi perhatian lebih.
+
+### Penutup
+
+Kes di Hulu Terengganu mengingatkan kita bahawa keselamatan kanak-kanak adalah tanggungjawab bersama, bukan hanya tanggungjawab ibu bapa mereka. Jiran, guru, pengasuh dan saudara-mara sering menjadi orang pertama yang melihat tanda. Semoga roh adik ini tenang. Marilah kita lebih peka dan lebih berani bersuara. Kongsikan artikel ini dengan keluarga dan komuniti kejiranan anda, kerana satu laporan mungkin menyelamatkan satu nyawa.
+
+Sumber: [Bernama](https://bernama.com/bm/jenayah_mahkamah/news.php?id=2647428), [Bernama](https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2647558), [Sinar Harian](https://www.sinarharian.com.my/article/808524/berita/semasa/budak-maut-usus-pecah-bapa-tiri-direman-tujuh-hari-ibu-kandung-empat-hari), [Portal Berita RTM](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/dera-bapa-tiri-ibu-kandung-direman/)
