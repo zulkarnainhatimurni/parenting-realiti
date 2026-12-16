@@ -3110,3 +3110,117 @@ Satu tanda sahaja tidak semestinya bermakna penderaan berlaku. Namun, apabila be
 Kes di Hulu Terengganu mengingatkan kita bahawa keselamatan kanak-kanak adalah tanggungjawab bersama, bukan hanya tanggungjawab ibu bapa mereka. Jiran, guru, pengasuh dan saudara-mara sering menjadi orang pertama yang melihat tanda. Semoga roh adik ini tenang. Marilah kita lebih peka dan lebih berani bersuara. Kongsikan artikel ini dengan keluarga dan komuniti kejiranan anda, kerana satu laporan mungkin menyelamatkan satu nyawa.
 
 Sumber: [Bernama](https://bernama.com/bm/jenayah_mahkamah/news.php?id=2647428), [Bernama](https://www.bernama.com/bm/jenayah_mahkamah/news.php?id=2647558), [Sinar Harian](https://www.sinarharian.com.my/article/808524/berita/semasa/budak-maut-usus-pecah-bapa-tiri-direman-tujuh-hari-ibu-kandung-empat-hari), [Portal Berita RTM](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/dera-bapa-tiri-ibu-kandung-direman/)
+
+## Artikel 52: Larangan Jualan Cecair Vape dalam Botol Mulai 1 Januari 2027: Apa yang Ibu Bapa Remaja Perlu Tahu
+
+**Meta description:** KKM larang jualan cecair vape dalam botol mulai 1 Januari 2027. Kenali risiko vape kepada remaja, tanda awal dan cara berbincang dengan anak.
+
+**Keyword sekunder:** larangan cecair vape botol, vape remaja Malaysia, bahaya vape kepada anak, tanda anak guna vape, Akta 852
+
+Larangan jualan cecair vape dalam botol akan berkuat kuasa mulai 1 Januari 2027, menurut kenyataan Kementerian Kesihatan Malaysia (KKM) pada 16 Disember 2026. Bagi kebanyakan orang, berita ini mungkin kedengaran seperti isu peniaga vape semata-mata. Namun sebagai seorang bapa yang setiap hari bekerja dalam bidang pendidikan kanak-kanak, saya melihatnya dari sudut lain. Tinjauan Kesihatan dan Morbiditi Kebangsaan (NHMS) 2022 mendapati hampir 15 peratus remaja berumur 13 hingga 17 tahun menggunakan rokok elektronik atau vape. Ini bermakna dalam satu kelas yang mempunyai 30 orang pelajar, beberapa orang mungkin sudah biasa dengan vape. Persoalannya, adakah kita sebagai ibu bapa benar-benar mengenali apa yang sedang berlaku?
+
+### Apa yang diumumkan oleh KKM
+
+Menurut laporan Free Malaysia Today dan Buletin TV3, KKM akan melarang penjualan cecair rokok elektronik atau vape dalam pembungkusan botol mulai 1 Januari 2027. Langkah ini bertujuan mengurangkan risiko peranti vape diubah suai atau cecairnya dicampur dengan dadah dan bahan terlarang lain.
+
+KKM turut menjelaskan bahawa nikotin dalam bentuk cecair dan gel untuk vape dikecualikan semula daripada Jadual Pertama Akta Racun 1952 berikutan keputusan Mahkamah Tinggi, supaya kawalannya dibuat di bawah Akta Kawalan Produk Merokok demi Kesihatan Awam 2024 (Akta 852). Kementerian menegaskan bahawa pengecualian ini tidak bermakna kawalan terhadap vape dilonggarkan. Akta 852 masih melarang penjualan produk merokok kepada mereka yang belum dewasa serta melarang iklan, promosi dan penajaan.
+
+Yang paling penting bagi ibu bapa, KKM menyebut secara jelas bahawa langkah ini bertujuan melindungi kesihatan awam, khususnya kanak-kanak dan remaja. KKM juga mengingatkan bahawa nikotin kekal sebagai bahan yang menyebabkan ketagihan dan boleh menjejaskan kesihatan. Dalam erti kata lain, larangan ini bukan tanda bahawa vape yang dijual dalam bentuk lain adalah selamat.
+
+### Mengapa ibu bapa perlu ambil berat
+
+Vape hari ini tidak lagi kelihatan seperti rokok. Sesetengah peranti berbentuk seperti pen, ada yang kecil dan mudah disorok di dalam poket atau bekas pensel. Baunya pula selalunya manis, seperti gula-gula atau buah-buahan. Tidak hairanlah ada ibu bapa yang menyangka bau tersebut hanyalah minyak wangi atau pewangi bilik.
+
+Risiko yang lebih membimbangkan ialah cecair yang telah dicampur dengan bahan lain. Cecair sebegini tidak dapat dibezakan dengan mata kasar. Seorang remaja mungkin menyangka dia hanya mencuba perisa biasa yang diberikan oleh rakan, sedangkan dia tidak tahu apa sebenarnya yang terkandung di dalamnya. Inilah salah satu sebab utama kerajaan mahu menutup jualan cecair isi semula dalam botol.
+
+Selain itu, nikotin memberi kesan kepada otak remaja yang masih berkembang. Ketagihan yang bermula pada usia muda biasanya lebih sukar dihentikan apabila dewasa.
+
+### Tanda awal yang boleh diperhatikan
+
+Tiada satu tanda pun yang membuktikan seseorang anak menggunakan vape. Namun beberapa perubahan yang muncul serentak wajar diberi perhatian:
+
+1. **Anak tiba-tiba kerap mengunci bilik** atau sangat menjaga privasi barangannya lebih daripada biasa.
+2. **Bau manis yang luar biasa** pada pakaian, beg atau bilik walaupun tiada pewangi digunakan.
+3. **Wang saku cepat habis** tanpa penjelasan yang jelas.
+4. **Batuk kering yang berpanjangan** atau sering dahaga.
+5. **Perubahan emosi** seperti mudah marah, resah atau sukar fokus.
+6. **Barangan kecil yang tidak dikenali** seperti peranti berbentuk pen, cas USB tambahan atau kartrij kecil.
+
+Tanda-tanda ini juga boleh disebabkan oleh perkara lain. Oleh itu, gunakannya sebagai isyarat untuk berbual, bukan bukti untuk menghukum.
+
+### Cara berbincang dengan anak tentang vape
+
+1. **Pilih masa yang tenang.** Elakkan memulakan perbualan ketika marah atau selepas menemui sesuatu yang mencurigakan. Perbualan semasa memandu atau makan bersama biasanya lebih santai.
+2. **Mulakan dengan soalan tentang rakan.** Contohnya, "Ada kawan-kawan di sekolah yang guna vape?" Remaja lebih selesa bercerita tentang orang lain terlebih dahulu sebelum bercerita tentang diri sendiri.
+3. **Dengar lebih banyak daripada bercakap.** Jika anak berkongsi, jangan terus memotong dengan leteran. Tunjukkan bahawa anda menghargai kejujurannya.
+4. **Terangkan risiko dengan fakta.** Kongsikan bahawa cecair vape boleh dicampur dengan bahan terlarang tanpa disedari, dan bahawa nikotin menyebabkan ketagihan.
+5. **Jadi contoh.** Jika ibu bapa sendiri merokok atau menggunakan vape di hadapan anak, nasihat akan sukar diterima. Ini peluang yang baik untuk berhenti bersama-sama.
+6. **Dapatkan bantuan jika perlu.** Klinik kesihatan berhampiran menawarkan perkhidmatan berhenti merokok, dan guru kaunseling sekolah boleh membantu.
+
+### Soalan lazim
+
+**Bilakah larangan jualan cecair vape dalam botol berkuat kuasa?** Menurut KKM, larangan ini berkuat kuasa mulai 1 Januari 2027 dan melibatkan cecair isi semula yang dijual dalam pembungkusan botol.
+
+**Adakah ini bermakna vape lain selamat digunakan?** Tidak. KKM menegaskan bahawa nikotin kekal menyebabkan ketagihan dan boleh menjejaskan kesihatan, manakala Akta 852 masih melarang jualan produk merokok kepada mereka yang belum dewasa.
+
+**Apa yang perlu saya lakukan jika mendapati anak menggunakan vape?** Bertenang dan mulakan perbualan tanpa menghukum. Fahami sebab dia mula mencuba, terangkan risikonya, dan dapatkan sokongan daripada klinik kesihatan atau guru kaunseling jika perlu.
+
+### Penutup
+
+Larangan jualan cecair vape dalam botol ialah langkah yang baik, tetapi undang-undang sahaja tidak cukup untuk melindungi anak-anak kita. Peranan ibu bapa tetap paling penting: mengenali tanda awal, membuka ruang untuk berbual, dan menjadi contoh yang baik. Vape hari ini direka supaya kelihatan menarik dan mudah disorok, jadi kita perlu lebih peka berbanding sebelum ini. Kongsikan artikel ini dengan ahli keluarga, terutamanya yang mempunyai anak remaja.
+
+Sumber: [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/16/kkm-larang-jual-cecair-vape-dalam-botol-mulai-1-jan), [Buletin TV3](https://www.buletintv3.my/nasional/kkm-larang-jual-cecair-vape-botol-mulai-1-januari-2027/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1449533/jualan-cecair-vape-dalam-botol-dilarang-mulai-1-januari-depan), [Berita Harian](https://www.bharian.com.my/berita/nasional/2026/12/1762897/kkm-larang-jual-cecair-vape-dalam-botol-mulai-1-januari-2027), [NST](https://api.nst.com.my/news/nation/2023/05/913724/nhms-adolescent-e-cig-vape-use-skyrockets-cig-smoking-plummets), [CodeBlue](https://codeblue.galencentre.org/2023/05/nhms-survey-among-malaysian-teens-smoking-rate-falls-but-vaping-prevalence-rises-to-15pc/)
+
+## Artikel 53: BAP RM200 Mula Diagih 10 dan 11 Januari 2027: Panduan Ibu Bapa Menjelang Sesi Persekolahan Baharu
+
+**Meta description:** BAP RM200 mula diagih 10 Januari (Kumpulan A) dan 11 Januari 2027 (Kumpulan B) di sekolah. Ketahui tarikh, cara terima dan soalan untuk guru.
+
+**Keyword sekunder:** BAP RM200 2027, Bantuan Awal Persekolahan 2027, tarikh BAP 2027, jumpa guru hari pertama sekolah, persediaan sekolah 2027
+
+BAP RM200 2027 akan mula diagihkan pada 10 Januari bagi sekolah di negeri Kumpulan A dan 11 Januari bagi negeri Kumpulan B, menurut pengumuman jurucakap kerajaan pada 16 Disember 2026. Bagi keluarga yang mempunyai tiga orang anak bersekolah, ini bermakna RM600 untuk membantu persediaan awal tahun. Namun ada satu perkara dalam pengumuman ini yang saya rasa lebih bernilai daripada wang itu sendiri: ibu bapa diminta hadir ke sekolah untuk bertemu guru ketika bantuan diagihkan. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat ini sebagai peluang terbaik untuk membina hubungan dengan guru sejak minggu pertama.
+
+### Fakta penting tentang BAP 2027
+
+Menurut laporan Kosmo dan Utusan Malaysia, jurucakap kerajaan Datuk Seri Fahmi Fadzil memaklumkan bahawa Bantuan Awal Persekolahan (BAP) sebanyak RM200 bagi setiap murid akan mula diagihkan pada minggu pertama sekolah bagi penggal 2027. Pengagihan bermula pada 10 Januari untuk sekolah di negeri Kumpulan A dan 11 Januari untuk negeri Kumpulan B, dan akan berlangsung sehingga 28 Februari 2027. Menteri Pendidikan Datuk Seri Fadhlina Sidek memaklumkan perkara ini kepada Jemaah Menteri sebagai sebahagian daripada persediaan sesi persekolahan 2027.
+
+Kadar BAP dinaikkan daripada RM150 kepada RM200 seperti yang diumumkan dalam Belanjawan 2027. Menurut Bernama dan Portal Berita RTM, kira-kira 5.3 juta murid dijangka menerima manfaat ini dengan peruntukan sekitar RM1 bilion. Bantuan ini diagihkan terus di sekolah supaya ibu bapa dapat hadir dan bertemu guru.
+
+### Mengapa pertemuan dengan guru begitu penting
+
+Ramai ibu bapa hanya bertemu guru ketika hari mengambil kad laporan, dan itu pun jika sempat. Biasanya kita hanya mengenali nama guru kelas apabila anak menghadapi masalah. Padahal minggu pertama persekolahan ialah masa paling sesuai untuk memulakan hubungan. Guru sedang mengenali murid baharu dan mencari cara terbaik untuk mengendalikan setiap seorang. Maklumat daripada ibu bapa sangat membantu mereka.
+
+Daripada pengalaman saya, guru yang mengenali ibu bapa biasanya lebih cepat memaklumkan jika ada sesuatu yang berlaku kepada anak, sama ada dari segi pelajaran, kesihatan atau pergaulan.
+
+### Soalan yang wajar ditanya kepada guru
+
+1. **"Apa yang cikgu mahu saya lakukan di rumah supaya anak mudah mengikuti kelas?"** Soalan ini menunjukkan anda mahu bekerjasama, bukan sekadar memeriksa atau mengadu.
+2. **"Apakah cara paling mudah untuk menghubungi cikgu?"** Ketahui saluran rasmi dan waktu yang sesuai.
+3. **Maklumkan tentang kesihatan anak.** Jika anak mempunyai alahan, asma atau keperluan khas, pastikan guru mengetahuinya sejak awal.
+4. **Maklumkan siapa yang dibenarkan mengambil anak.** Ini sangat penting terutamanya bagi murid Tahun Satu.
+5. **Tanya tentang rutin harian kelas.** Waktu rehat, jadual dan keperluan buku membantu anak bersedia dari rumah.
+
+### Tips mengurus wang BAP RM200
+
+1. **Asingkan wang BAP daripada belanja dapur.** Simpan dalam sampul atau akaun berasingan supaya tidak bercampur dengan perbelanjaan harian.
+2. **Senaraikan keperluan sebelum membeli.** Kasut, pakaian seragam, beg dan alat tulis biasanya menjadi keutamaan.
+3. **Semak barang yang masih boleh digunakan.** Beg atau kasut tahun lepas yang masih elok boleh menjimatkan wang.
+4. **Gunakan baki untuk yuran atau wang saku.** Jika barangan sudah lengkap, baki BAP boleh membantu perbelanjaan awal tahun yang lain.
+5. **Libatkan anak.** Ajar anak yang lebih besar membuat senarai dan membandingkan harga. Ini peluang mendidik tentang pengurusan wang.
+
+### Persediaan anak sebelum minggu pertama
+
+Selain urusan wang dan barangan, persediaan emosi anak juga penting, terutamanya bagi murid Tahun Satu. Mulakan rutin tidur dan bangun awal sekurang-kurangnya seminggu sebelum sekolah dibuka supaya badan anak sudah biasa. Ceritakan kepada anak apa yang akan berlaku pada hari pertama, siapa yang akan menghantar dan mengambilnya, serta di mana dia perlu menunggu selepas sekolah. Latih anak membuka bekas makanan dan botol air sendiri, dan pastikan dia tahu nama penuh serta nombor telefon ibu atau bapa. Perkara kecil seperti ini membuatkan anak lebih yakin dan kurang cemas apabila berada di persekitaran baharu.
+
+### Soalan lazim
+
+**Bilakah BAP RM200 2027 mula diagihkan?** BAP mula diagihkan pada 10 Januari 2027 bagi sekolah di negeri Kumpulan A dan 11 Januari 2027 bagi negeri Kumpulan B, dan pengagihan berlangsung sehingga 28 Februari 2027.
+
+**Di manakah BAP diterima?** BAP diagihkan di sekolah. Ibu bapa diminta hadir ke sekolah untuk bertemu guru ketika bantuan diagihkan.
+
+**Berapakah jumlah BAP bagi setiap murid?** RM200 bagi setiap murid, naik daripada RM150 sebelum ini. Keluarga yang mempunyai empat orang anak bersekolah akan menerima RM800.
+
+### Penutup
+
+BAP RM200 tentu sekali meringankan beban ibu bapa menjelang sesi persekolahan 2027. Namun nilai sebenar pengumuman ini ialah peluang untuk ibu bapa dan guru bertemu sejak minggu pertama. Gunakan masa itu sebaik mungkin: perkenalkan diri, kongsikan maklumat penting tentang anak, dan tanyakan bagaimana kita boleh membantu dari rumah. Wang RM200 ialah bonus, tetapi hubungan yang baik dengan guru jauh lebih berharga untuk perkembangan anak. Kongsikan artikel ini dengan ahli keluarga supaya tiada siapa terlepas tarikh pengagihan.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/16/bap-rm200-disalur-10-januari/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1449626/bap-rm200-untuk-murid-pelajar-mula-disalurkan-10-dan-11-januari-2027), [Bernama](https://bernama.com/en/news.php?id=2617685), [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-naik-kepada-rm200-manfaat-5-3-juta-murid/)
