@@ -3224,3 +3224,185 @@ Selain urusan wang dan barangan, persediaan emosi anak juga penting, terutamanya
 BAP RM200 tentu sekali meringankan beban ibu bapa menjelang sesi persekolahan 2027. Namun nilai sebenar pengumuman ini ialah peluang untuk ibu bapa dan guru bertemu sejak minggu pertama. Gunakan masa itu sebaik mungkin: perkenalkan diri, kongsikan maklumat penting tentang anak, dan tanyakan bagaimana kita boleh membantu dari rumah. Wang RM200 ialah bonus, tetapi hubungan yang baik dengan guru jauh lebih berharga untuk perkembangan anak. Kongsikan artikel ini dengan ahli keluarga supaya tiada siapa terlepas tarikh pengagihan.
 
 Sumber: [Kosmo](https://www.kosmo.com.my/2026/12/16/bap-rm200-disalur-10-januari/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/bap-rm200-setiap-murid-mula-disalur-10-januari/), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1449626/bap-rm200-untuk-murid-pelajar-mula-disalurkan-10-dan-11-januari-2027), [Bernama](https://bernama.com/en/news.php?id=2617685), [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/bap-naik-kepada-rm200-manfaat-5-3-juta-murid/)
+
+## Artikel 54: Kelayakan BAP RM200 2027: Sekolah Agama, MRSM dan Swasta Layak, dan Sekolah Tidak Boleh Potong untuk Yuran PIBG
+
+**Meta description:** Siapa layak BAP RM200 2027? Murid sekolah agama rakyat, MRSM dan swasta berdaftar termasuk. Ketahui juga hak ibu bapa jika wang BAP dipotong.
+
+**Keyword sekunder:** kelayakan BAP 2027, BAP sekolah agama rakyat, BAP MRSM, BAP potong yuran PIBG, Bantuan Awal Persekolahan RM200
+
+Kelayakan BAP RM200 2027 menjadi soalan yang paling kerap ditanya selepas saya berkongsi tentang tarikh agihan Bantuan Awal Persekolahan semalam. Ramai ibu bapa bertanya dua perkara yang sama: adakah anak yang belajar di sekolah agama rakyat, MRSM atau sekolah swasta turut layak, dan bolehkah sekolah menolak wang bantuan itu untuk yuran PIBG? Artikel ini menyambung [panduan BAP RM200 2027 sebelum ini](https://zulkarnainhatimurni.github.io/parenting-realiti/artikel/bap-rm200-2027-tarikh-agihan-panduan-ibu-bapa-jumpa-guru.html) dan memberi fokus kepada kelayakan serta hak ibu bapa supaya wang itu sampai penuh kepada keluarga.
+
+### Siapa yang layak menerima BAP RM200 2027
+
+Menurut kenyataan Kementerian Pendidikan Malaysia (KPM) yang dilaporkan oleh Bernama dan The Star pada 16 Disember 2026, BAP sebanyak RM200 seorang akan diberikan kepada kira-kira 5.23 juta murid dengan peruntukan keseluruhan RM1.045 bilion. Bantuan ini ialah bantuan tunai one-off untuk semua murid warganegara Malaysia, tanpa mengira pendapatan ibu bapa atau penjaga.
+
+Kelayakan meliputi murid dari Tahun 1 hingga Tingkatan 5 atau setaraf. Senarai jenis sekolah yang disebut dalam kenyataan itu lebih luas daripada yang disangka ramai:
+
+1. Sekolah kerajaan dan sekolah bantuan kerajaan.
+2. Sekolah swasta yang berdaftar.
+3. Sekolah Agama Rakyat dan sekolah agama negeri.
+4. Kolej PERMATA.
+5. Sekolah Bimbingan Jalinan Kasih, Sekolah Integriti dan Sekolah Henry Gurney.
+6. Maktab Rendah Sains MARA (MRSM) dan Maktab Tentera Diraja.
+
+Ini bermakna ibu bapa yang menghantar anak ke sekolah agama rakyat atau MRSM tidak perlu menganggap anak mereka tercicir daripada bantuan ini. Jika ragu-ragu, semak terus dengan pihak sekolah.
+
+### Tarikh dan cara agihan
+
+Pengagihan bermula pada 10 Januari 2027 bagi sekolah di negeri Kumpulan A dan 11 Januari 2027 bagi negeri Kumpulan B, dan berterusan sehingga 28 Februari 2027. KPM memaklumkan BAP akan diserahkan secara tunai melalui sesi libat urus antara sekolah dengan ibu bapa atau penjaga. Perdana Menteri Datuk Seri Anwar Ibrahim, seperti dilaporkan The Star pada 25 November 2026, menyatakan bahawa ibu bapa perlu hadir ke sekolah untuk menerima bantuan ini supaya mereka mengenali sekolah dan guru anak.
+
+Oleh itu, ibu bapa tidak perlu tergesa-gesa pada hari pertama. Ikuti tarikh dan slot yang ditetapkan oleh sekolah anak masing-masing.
+
+### Bolehkah sekolah memotong BAP untuk yuran PIBG
+
+Jawapannya tidak. Pada Januari 2026, ketika BAP masih RM150, Menteri Pendidikan Datuk Seri Fadhlina Sidek menegur bahawa terdapat sekolah yang menggunakan wang BAP untuk menolak yuran PIBG. Menurut laporan The Star dan Free Malaysia Today, beliau menegaskan bahawa wang tersebut diperuntukkan khusus untuk persediaan sekolah dan mesti diserahkan sepenuhnya. Yuran PIBG dan bayaran lain perlu dibayar secara berasingan dan tidak boleh dipotong daripada BAP. Beliau juga meminta ibu bapa memaklumkan kepada KPM sekiranya tidak menerima jumlah penuh.
+
+Prinsip yang sama wajar dipegang untuk BAP 2027. Jika kerajaan memberi RM200, ibu bapa sepatutnya menerima RM200.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Kira wang di hadapan guru.** Lakukan dengan sopan semasa sesi penyerahan. Ini bukan tanda tidak percaya, tetapi amalan biasa apabila menerima wang tunai.
+2. **Bayar yuran PIBG secara berasingan.** Jika sekolah meminta yuran, minta resit berasingan dan jangan benarkan ia ditolak daripada BAP.
+3. **Tanya dengan baik jika jumlah kurang.** Mulakan dengan pihak sekolah. Jika tidak selesai, maklumkan kepada KPM melalui saluran rasmi.
+4. **Tanya awal jika tidak dapat hadir.** Setakat ini KPM hanya menyebut bantuan diserahkan kepada ibu bapa atau penjaga. Belum ada penjelasan rasmi tentang wakil lain, jadi ibu bapa yang bekerja syif atau tinggal jauh wajar bertanya kepada sekolah lebih awal.
+5. **Bawa dokumen pengenalan diri.** Walaupun senarai dokumen rasmi belum diumumkan, membawa kad pengenalan diri adalah langkah selamat.
+6. **Rancang penggunaan wang.** Utamakan kasut, baju, beg dan alat tulis sebelum perkara lain.
+
+### Mengapa kehadiran ibu bapa lebih bernilai daripada wang
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat perbezaan yang jelas antara murid yang ibu bapanya dikenali guru dengan murid yang tidak. Apabila guru mengenali wajah ibu bapa, komunikasi menjadi lebih mudah sepanjang tahun. Anak juga berasa ada orang dewasa yang benar-benar mengambil berat tentang dirinya di sekolah. Sesi penyerahan BAP ialah peluang yang jarang datang untuk membina hubungan ini sejak minggu-minggu pertama.
+
+### Soalan lazim
+
+**Adakah murid sekolah agama rakyat layak menerima BAP 2027?** Ya. Kenyataan KPM menyenaraikan Sekolah Agama Rakyat dan sekolah agama negeri sebagai antara sekolah yang layak, selagi murid ialah warganegara Malaysia dari Tahun 1 hingga Tingkatan 5 atau setaraf.
+
+**Adakah BAP bergantung kepada pendapatan isi rumah?** Tidak. BAP diberikan kepada semua murid warganegara yang layak tanpa mengira pendapatan ibu bapa atau penjaga.
+
+**Apa yang perlu dilakukan jika BAP dipotong untuk yuran PIBG?** Bincang dahulu dengan pihak sekolah dan minta wang dipulangkan. Menteri Pendidikan pernah menegaskan BAP mesti diserahkan penuh dan meminta ibu bapa memaklumkan KPM jika tidak menerima jumlah penuh.
+
+### Penutup
+
+BAP RM200 2027 terbuka kepada lebih ramai murid daripada yang disangka, termasuk di sekolah agama rakyat, MRSM dan sekolah swasta berdaftar. Yang penting, wang itu hak anak untuk persediaan sekolah dan perlu sampai penuh. Hadirlah ke sekolah, kenali guru, dan gunakan wang itu sebaik mungkin. Kongsikan artikel ini dengan ahli keluarga, terutama mereka yang anaknya belajar di sekolah agama atau MRSM.
+
+Sumber: [Bernama](https://www.bernama.com/en/general/news.php?id=2648989), [The Star (16 Disember 2026)](https://www.thestar.com.my/news/nation/2026/12/16/523-million-pupils-to-receive-rm200-early-schooling-aid-from-jan-10-says-education-ministry), [The Star (25 November 2026)](https://www.thestar.com.my/news/nation/2026/11/25/come-to-school-for-rm200-bap-pm-anwar-urges-parents), [The Star (14 Januari 2026)](https://www.thestar.com.my/news/nation/2026/01/14/fadhlina-rm150-bap-must-be-paid-in-full), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/nation/2026/01/13/schools-must-hand-over-rm150-aid-in-full-says-fadhlina)
+
+## Artikel 55: Kesihatan Mental Kanak-kanak: 1 dalam 6 Budak di Malaysia Terjejas, Ini Peranan Keluarga di Rumah
+
+**Meta description:** 16.5% kanak-kanak dan remaja Malaysia ada masalah kesihatan mental. Kenali tekanan dalam rumah yang memberi kesan dan cara ibu bapa membantu.
+
+**Keyword sekunder:** kesihatan mental remaja Malaysia, NHMS 2023 kesihatan mental, tekanan ekonomi keluarga, konflik rumah tangga dan anak, tanda masalah emosi kanak-kanak
+
+Kesihatan mental kanak-kanak kini menjadi isu yang tidak boleh lagi dipandang ringan oleh ibu bapa. Menurut Tinjauan Kebangsaan Kesihatan dan Morbiditi (NHMS) 2023 oleh Kementerian Kesihatan, kira-kira satu dalam enam kanak-kanak dan remaja di Malaysia mengalami masalah kesihatan mental. Angka ini dibangkitkan semula dalam satu meja bulat tentang kesihatan mental keluarga pada 17 Disember 2026. Bagi saya, angka ini bukan sekadar statistik. Ia bermakna dalam sebuah kelas yang ada 30 murid, mungkin lima orang sedang bergelut secara senyap.
+
+### Apa yang dibincangkan dalam meja bulat itu
+
+Menurut laporan Bernama, Sinar Harian dan Malay Mail, Pengerusi Lembaga Pemegang Amanah Yayasan Aman, Datuk Seri Dr Wan Azizah Wan Ismail, berucap pada majlis penutup Meja Bulat Kesihatan Mental Keluarga di Universiti Sains Islam Malaysia (USIM), Nilai. Program itu dianjurkan oleh Yayasan Aman bersama ABIM, Rahmah Support Team dan USIM.
+
+Beliau memetik data NHMS 2023 yang menunjukkan:
+
+1. Kira-kira 16.5 peratus, atau satu dalam enam kanak-kanak dan remaja, mempunyai masalah kesihatan mental.
+2. Kira-kira satu juta rakyat Malaysia berumur 16 tahun ke atas mengalami kemurungan, iaitu dua kali ganda berbanding tahun 2019.
+
+Dr Wan Azizah menyebut tiga perkara yang mengancam kestabilan keluarga hari ini: tekanan ekonomi, konflik dalam rumah tangga dan pengaruh media sosial. Beliau menegaskan bahawa isu kesihatan mental bukan sekadar masalah individu, tetapi berkait rapat dengan kesejahteraan keluarga, dan keluarga ialah barisan pertahanan pertama.
+
+### Dua tekanan dalam rumah yang sering terlepas pandang
+
+Kebanyakan ibu bapa sudah sedar tentang kesan media sosial. Namun dua lagi faktor yang disebut, iaitu tekanan ekonomi dan konflik rumah tangga, sering berlaku tanpa kita sedari kesannya kepada anak.
+
+Kanak-kanak sangat peka terhadap suasana di rumah. Mereka mungkin tidak faham butiran masalah kewangan, tetapi mereka dapat merasakan nada suara yang tegang, wajah ibu bapa yang risau ketika membuka bil, atau pertengkaran yang tidak selesai. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya selalu melihat bagaimana perubahan tingkah laku murid di sekolah sebenarnya berpunca daripada apa yang berlaku di rumah.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Bincang isu kewangan dan perselisihan apabila anak tiada.** Pilih masa selepas anak tidur atau ketika mereka tiada di sekeliling.
+2. **Minta maaf jika terlepas marah.** Anak perlu melihat bahawa konflik boleh diselesaikan dengan baik, bukan dibiarkan tergantung.
+3. **Tanya soalan tentang perasaan, bukan hanya pelajaran.** Contohnya, "Apa yang membuatkan kamu sedih hari ini?" atau "Ada perkara yang kamu risaukan?"
+4. **Bersabar dengan jawapan pertama.** Anak mungkin menjawab "tiada apa-apa" pada mulanya. Apabila soalan itu menjadi rutin, mereka akan mula bercerita.
+5. **Perhatikan perubahan kecil.** Hilang selera makan, sukar tidur, kerap berkurung atau hilang minat terhadap perkara yang biasa digemari wajar diberi perhatian, bukan terus dilabel sebagai mengada-ngada.
+6. **Hadkan dan pantau penggunaan media sosial.** Tetapkan masa tanpa telefon untuk seisi keluarga, contohnya ketika makan malam.
+7. **Dapatkan bantuan profesional apabila perlu.** Klinik kesihatan dan kaunselor sekolah ialah tempat permulaan yang baik. Meminta bantuan bukan tanda lemah.
+
+### Bina rutin kecil yang konsisten
+
+Kanak-kanak berasa selamat apabila hidup mereka ada rutin yang boleh dijangka. Waktu tidur yang tetap, makan bersama sekurang-kurangnya sekali sehari dan masa berbual sebelum tidur ialah perkara kecil yang memberi kesan besar. Rutin ini menjadi ruang selamat untuk anak meluahkan perasaan tanpa rasa terpaksa.
+
+Saya juga menggalakkan ibu bapa mewujudkan satu ritual mingguan yang ringkas, seperti berjalan petang bersama atau memasak satu hidangan bersama anak. Dalam suasana santai begini, anak lebih mudah bercerita tentang kawan, guru atau perkara yang merunsingkan mereka. Kita tidak perlu memaksa perbualan. Cukup sekadar hadir dan mendengar tanpa terus menghakimi atau memberi syarahan.
+
+Apabila anak berkongsi sesuatu yang berat, elakkan reaksi seperti "itu perkara kecil" atau "dulu ayah lebih susah". Ayat begini membuatkan anak rasa perasaannya tidak penting. Sebaliknya, ucapkan "terima kasih sebab beritahu" dan tanya apa yang boleh dibantu.
+
+### Ibu bapa juga perlu menjaga diri
+
+Ibu bapa yang tertekan akan sukar memberi sokongan emosi kepada anak. Jika anda sendiri berasa letih, cemas atau murung untuk tempoh yang panjang, dapatkan bantuan. Menjaga kesihatan mental diri sendiri ialah sebahagian daripada menjaga anak.
+
+### Soalan lazim
+
+**Berapa ramai kanak-kanak di Malaysia yang mengalami masalah kesihatan mental?** Menurut data NHMS 2023 yang dipetik pada 17 Disember 2026, kira-kira 16.5 peratus atau satu dalam enam kanak-kanak dan remaja mempunyai masalah kesihatan mental.
+
+**Apakah faktor keluarga yang boleh menjejaskan kesihatan mental anak?** Antara yang disebut ialah tekanan ekonomi, konflik dalam rumah tangga dan pengaruh media sosial.
+
+**Di mana ibu bapa boleh mendapatkan bantuan?** Ibu bapa boleh berjumpa doktor di klinik kesihatan berdekatan atau berbincang dengan kaunselor sekolah sebagai langkah awal.
+
+### Penutup
+
+Angka satu dalam enam ialah peringatan bahawa kesihatan mental anak bermula di rumah. Kita tidak perlu menjadi ibu bapa yang sempurna, tetapi kita boleh menjadi ibu bapa yang peka, yang mendengar dan yang tahu bila perlu meminta bantuan. Kongsikan artikel ini dengan ahli keluarga dan rakan, kerana mungkin ada yang sedang bergelut secara senyap.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2649320), [Sinar Harian](https://www.sinarharian.com.my/article/809101/berita/nasional/keluarga-perlu-diperkasa-tangani-isu-kesihatan-mental---wan-azizah), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/17/economic-pressures-family-conflicts-and-social-media-threaten-childrens-mental-well-being-warns-wan-azizah/247586)
+
+## Artikel 56: Program Pembentukan Karakter dalam Kurikulum 2027: 60 Minit di Sekolah dan Peranan Ibu Bapa di Rumah
+
+**Meta description:** Kurikulum Persekolahan 2027 peruntuk sekurang-kurangnya 60 minit untuk pembentukan karakter. Ketahui 4 sifat utama dan peranan ibu bapa di rumah.
+
+**Keyword sekunder:** Kurikulum Persekolahan 2027, pembentukan karakter murid, 60 minit karakter, laporan PISA sokongan ibu bapa, didik akhlak anak di rumah
+
+Program pembentukan karakter dalam Kurikulum Persekolahan 2027 akan mendapat sekurang-kurangnya 60 minit dalam jadual waktu sekolah, menurut Menteri Pendidikan Datuk Seri Fadhlina Sidek. Bagi ibu bapa yang anaknya bakal masuk Tahun 1 atau Tingkatan 1, ini perkembangan yang menarik. Namun dalam jawapan yang sama, menteri turut menyebut satu perkara yang lebih penting untuk kita renungkan: sokongan ibu bapa terhadap pendidikan anak-anak dilaporkan merosot dengan ketara.
+
+### Apa yang diumumkan
+
+Menurut laporan Bernama, The Sun dan Malay Mail, Fadhlina menjawab soalan di Dewan Negara pada 17 Disember 2026. Antara perkara utama:
+
+1. Program Pembentukan Karakter di bawah Kurikulum Persekolahan 2027 diperuntukkan sekurang-kurangnya 60 minit dalam jadual waktu sekolah.
+2. Program ini akan diperluas secara berperingkat kepada murid Tahun 1 dan pelajar Tingkatan 1.
+3. Elemen teras karakter akan diserapkan dalam semua mata pelajaran.
+4. Empat sifat utama yang ingin dibentuk ialah penyayang, berdaya tahan, berupaya memimpin dan warganegara aktif.
+5. Keberkesanan program diukur melalui cara murid bertindak apabila berdepan tekanan dan ujian sebenar.
+
+### Laporan PISA dan sokongan ibu bapa
+
+Menteri memetik laporan PISA yang menunjukkan sokongan ibu bapa terhadap pendidikan anak-anak telah merosot dengan ketara. Beliau menegaskan bahawa pembentukan karakter memerlukan penglibatan ibu bapa, dan ekosistem sokongan perlu bermula dari rumah. Sebab itu modul pembentukan karakter turut diedarkan kepada umum.
+
+Berkaitan isu buli yang dikaitkan dengan konflik di media sosial, beliau menyatakan kerajaan mengawal penggunaan dalam talian melalui undang-undang, garis panduan dan protokol penggunaan. Namun usaha ini perlu disokong di rumah, kerana kawalan dan bimbingan pertama mesti bermula dalam keluarga.
+
+### Mengapa peranan rumah lebih besar daripada 60 minit
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya karakter tidak terbentuk melalui ceramah semata-mata. Kanak-kanak belajar dengan meniru. Jika mereka melihat kita marah kepada pemandu lain di jalan raya, mereka akan meniru. Jika mereka melihat kita meminta maaf apabila bersalah, mereka juga akan meniru. Enam puluh minit di sekolah akan lebih berkesan jika apa yang dilihat di rumah selari dengan apa yang diajar di kelas.
+
+### Cara membina empat sifat utama di rumah
+
+1. **Berdaya tahan.** Berikan anak satu tugas tetap setiap hari seperti melipat baju atau menyiram pokok. Biarkan mereka menyelesaikannya walaupun tidak sempurna.
+2. **Penyayang.** Ajak anak membantu orang lain, contohnya menghantar makanan kepada jiran yang sakit atau menziarahi saudara yang uzur.
+3. **Berupaya memimpin.** Berikan peluang membuat keputusan kecil, seperti memilih menu makan malam sekali seminggu atau merancang aktiviti hujung minggu.
+4. **Warganegara aktif.** Libatkan anak dalam gotong-royong taman, program masjid atau surau, dan ajar mereka menjaga kebersihan kawasan awam.
+5. **Jadilah contoh.** Tunjukkan cara menguruskan marah, bercakap dengan hormat dan menepati janji.
+6. **Hubungi guru.** Ambil tahu apa yang diajar dalam slot karakter di sekolah dan sambung perbualan itu di rumah.
+
+### Contoh rutin mingguan keluarga
+
+Untuk memudahkan, ibu bapa boleh menetapkan satu tema karakter bagi setiap minggu. Contohnya, minggu pertama bertemakan penyayang. Setiap malam semasa makan, tanya anak satu perkara baik yang dia lakukan untuk orang lain hari itu. Minggu kedua bertemakan berdaya tahan. Ceritakan pengalaman kita sendiri ketika gagal dan bagaimana kita bangkit semula, kemudian tanya anak tentang cabaran yang dia hadapi di sekolah.
+
+Pujian juga perlu diberi dengan betul. Puji usaha dan sikap, bukan hanya keputusan. Ayat seperti "ayah nampak kamu tidak berputus asa walaupun soalan itu susah" lebih membina berbanding "pandainya kamu". Anak akan belajar bahawa nilai dirinya terletak pada usaha dan akhlak, bukan semata-mata markah.
+
+Akhir sekali, berikan ruang untuk anak melakukan kesilapan. Karakter terbina apabila anak belajar menanggung akibat pilihan sendiri dalam keadaan yang selamat. Jika dia terlupa membawa buku, biarkan dia berdepan teguran guru sekali, kemudian bincang bersama cara untuk tidak mengulanginya. Pengalaman kecil begini lebih lama melekat berbanding nasihat panjang.
+
+### Soalan lazim
+
+**Berapa lama masa untuk program pembentukan karakter dalam Kurikulum 2027?** Menurut Menteri Pendidikan, sekurang-kurangnya 60 minit diperuntukkan dalam jadual waktu sekolah. Kekerapan terperinci belum dinyatakan dalam laporan berita.
+
+**Siapa yang akan terlibat dahulu?** Program ini akan diperluas secara berperingkat kepada murid Tahun 1 dan pelajar Tingkatan 1, dengan elemen karakter diserapkan dalam semua mata pelajaran.
+
+**Apakah empat sifat utama yang ingin dibentuk?** Penyayang, berdaya tahan, berupaya memimpin dan warganegara aktif.
+
+### Penutup
+
+Program pembentukan karakter dalam Kurikulum Persekolahan 2027 ialah langkah yang baik, tetapi sekolah tidak boleh bergerak sendirian. Soalan yang patut kita tanya bukan sama ada sekolah mengajar karakter, tetapi sama ada rumah kita sudah menjadi tempat karakter itu tumbuh. Kongsikan artikel ini dengan ahli keluarga, terutama mereka yang anaknya bakal masuk Tahun 1 atau Tingkatan 1 tahun depan.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2649194), [The Sun](https://thesun.my/education/character-building-students-60-minutes-2027-curriculum/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/17/lessons-in-life-malaysia-puts-character-building-on-the-school-timetable-from-2027/247529)
