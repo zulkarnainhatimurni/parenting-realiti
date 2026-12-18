@@ -3406,3 +3406,122 @@ Akhir sekali, berikan ruang untuk anak melakukan kesilapan. Karakter terbina apa
 Program pembentukan karakter dalam Kurikulum Persekolahan 2027 ialah langkah yang baik, tetapi sekolah tidak boleh bergerak sendirian. Soalan yang patut kita tanya bukan sama ada sekolah mengajar karakter, tetapi sama ada rumah kita sudah menjadi tempat karakter itu tumbuh. Kongsikan artikel ini dengan ahli keluarga, terutama mereka yang anaknya bakal masuk Tahun 1 atau Tingkatan 1 tahun depan.
 
 Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2649194), [The Sun](https://thesun.my/education/character-building-students-60-minutes-2027-curriculum/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/17/lessons-in-life-malaysia-puts-character-building-on-the-school-timetable-from-2027/247529)
+
+## Artikel 57: Adik Beradik Bergaduh Masa Cuti Sekolah: Jangan Tanya Siapa Mula Dulu, Ini Cara Leraikan yang Lebih Berkesan
+
+**Meta description:** Adik beradik bergaduh setiap hari masa cuti sekolah? Ini cara ibu bapa leraikan pergaduhan tanpa menjerit dan tanpa membanding anak.
+
+**Keyword sekunder:** persaingan adik beradik, sibling rivalry, anak bergaduh, cara leraikan anak bergaduh, tips keibubapaan cuti sekolah
+
+Adik beradik bergaduh masa cuti sekolah ialah pemandangan biasa di kebanyakan rumah. Pagi baru bermula, remote televisyen sudah menjadi rebutan. Tengah hari, giliran bermain telefon pula menjadi isu. Menjelang petang, ada yang menangis dan ada yang merajuk. Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya selalu teringat satu soalan yang lebih penting daripada "siapa mula dulu": apa sebenarnya yang anak kita belajar daripada cara kita meleraikan pergaduhan mereka?
+
+Cuti sekolah yang panjang bermakna anak-anak berada di rumah hampir sepanjang hari, berkongsi ruang, barang mainan dan perhatian ibu bapa. Pergeseran memang dijangka. Berita baiknya, pergaduhan ini boleh menjadi peluang untuk mengajar kemahiran yang mereka perlukan seumur hidup.
+
+### Persaingan adik beradik itu normal
+
+Pakar kesihatan kanak-kanak menyifatkan persaingan adik beradik sebagai sesuatu yang biasa dalam perkembangan anak. Panduan daripada KK Women's and Children's Hospital di Singapura menyebut bahawa intensiti persaingan ini biasanya meningkat dari sekitar umur dua tahun hingga lima atau enam tahun, iaitu tempoh kanak-kanak mula membandingkan cara mereka dilayan berbanding adik atau abang mereka. Panduan yang sama menegaskan bahawa ibu bapa tidak perlu menghapuskan persaingan ini sepenuhnya.
+
+Better Health Channel, laman maklumat kesihatan Kerajaan Negeri Victoria, Australia, pula menjelaskan bahawa persaingan ini sebahagian daripada cara anak-anak mencari tempat mereka dalam keluarga. Ia lebih kerap berlaku antara adik beradik yang sama jantina dan rapat umurnya, dan biasanya berkurang apabila kemahiran bahasa serta sosial anak semakin matang.
+
+### Kenapa anak-anak bergaduh
+
+Beberapa punca yang sering disebut oleh pakar termasuk:
+
+1. **Keperluan yang berubah dan rasa keadilan.** Anak yang lebih kecil mungkin merasakan abangnya mendapat lebih banyak keistimewaan, manakala yang sulung merasakan adiknya selalu dimanjakan.
+2. **Perangai semula jadi yang berbeza.** Ada anak yang cepat marah dan ada yang lebih sabar.
+3. **Perhatian yang tidak seimbang.** Contohnya apabila seorang anak sakit atau memerlukan perhatian khas.
+4. **Contoh daripada orang dewasa.** Jika ibu bapa sering meninggikan suara atau bertengkar dengan kasar, anak-anak cenderung meniru cara yang sama.
+
+Better Health Channel juga mencatatkan bahawa kadar persaingan adik beradik lebih rendah dalam keluarga yang anak-anaknya merasakan mereka dilayan secara sama rata oleh ibu bapa.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Elakkan bertanya siapa yang mula dulu.** Panduan KK Women's and Children's Hospital menyatakan bahawa pergaduhan memerlukan dua pihak. Soalan "siapa mula" biasanya hanya membuatkan setiap anak menuding jari. Lebih baik tetapkan bahawa kedua-dua pihak bertanggungjawab mematuhi peraturan rumah yang sama.
+2. **Beri ruang untuk pergaduhan kecil diselesaikan sendiri.** Jika ia hanya perselisihan kecil, tunggu sebentar. Anak-anak perlu berpeluang berlatih berunding. Anak yang lebih kecil mungkin masih memerlukan bantuan orang dewasa untuk menyusun langkah penyelesaian.
+3. **Hentikan serta-merta jika ada kekerasan.** Pisahkan mereka, biarkan masing-masing bertenang, kemudian berbincang. Tegaskan bahawa memukul tidak dibenarkan langsung di dalam rumah.
+4. **Jangan menjerit atau berleter panjang.** Menjerit memberi contoh yang sama yang kita mahu anak elakkan.
+5. **Ajar anak menamakan perasaan.** Ayat seperti "adik marah sebab abang ambil tanpa bertanya" jauh lebih membina berbanding menjerit atau memanggil nama.
+6. **Jangan membanding dan jangan melabel.** Ayat "tengok kakak, sudah pandai membaca" mungkin berniat baik, tetapi anak mendengar bahawa dia sedang dibandingkan. Puji kekuatan unik setiap anak.
+7. **Tukar pertandingan kepada kerjasama.** Daripada "siapa paling cepat kemas mainan", cuba "jom kita berdua lawan jam, boleh siap dalam lima minit?". Mereka kini berada dalam satu pasukan.
+8. **Perhati corak masa.** Jika pergaduhan kerap berlaku sebelum tidur, sebelum makan atau ketika penat, laraskan rutin harian.
+9. **Beri setiap anak masa dan ruang sendiri.** Sepuluh minit bersama ibu atau bapa tanpa adik beradik lain sudah cukup bermakna, terutama untuk anak sulung.
+
+### Adil tidak semestinya sama
+
+Satu prinsip yang sangat membantu ialah membezakan antara adil dan sama. Panduan KK Women's and Children's Hospital menyebut bahawa bersikap adil itu penting, tetapi ia tidak sama dengan memberi layanan yang serupa dalam semua perkara. Abang yang lebih besar mungkin dibenarkan tidur lewat sedikit, dan adik boleh memahami perkara ini jika kita terangkan dengan tenang bahawa keistimewaan datang bersama umur dan tanggungjawab.
+
+### Bila perlu dapatkan bantuan
+
+Kebanyakan pergaduhan adik beradik adalah normal. Namun, jika seorang anak kerap menjadi mangsa kekerasan atau buli oleh adik beradiknya, kedua-dua sumber pakar yang dirujuk menasihatkan ibu bapa untuk mendapatkan bantuan profesional dengan segera.
+
+### Soalan lazim
+
+**Adakah normal jika anak saya bergaduh setiap hari?** Ya, pergaduhan kecil setiap hari adalah perkara biasa, terutama bagi anak berumur dua hingga enam tahun dan ketika mereka banyak berada di rumah seperti semasa cuti sekolah.
+
+**Patutkah saya sentiasa campur tangan?** Tidak semestinya. Untuk perselisihan kecil, beri peluang anak menyelesaikannya sendiri, tetapi campur tangan segera jika ada kekerasan atau seorang anak jelas tertekan.
+
+**Bagaimana jika anak sulung rasa cemburu dengan adik?** Beri dia masa berdua dengan anda setiap hari, akui perasaannya tanpa menghukum, dan puji usahanya apabila dia berlembut dengan adik.
+
+### Penutup
+
+Cuti sekolah memberi kita peluang untuk melatih kemahiran menyelesaikan konflik sebelum sekolah dibuka semula. Setiap kali kita meleraikan pergaduhan dengan tenang, kita sebenarnya sedang mengajar anak cara mengurus marah, berunding dan menghormati orang lain. Kemahiran itu akan mereka bawa ke sekolah, ke tempat kerja, dan suatu hari nanti ke dalam keluarga mereka sendiri.
+
+Sumber: [KK Women's and Children's Hospital: The Growing Child - Sibling Rivalry](https://www.kkh.com.sg/symptoms-treatments/sibling-rivalry-growing-up), [Better Health Channel: Sibling rivalry](https://betterhealth.vic.gov.au/health/HealthyLiving/sibling-rivalry)
+
+## Artikel 58: Toner Perfect Skin Mengandungi Hidrokuinon: Panduan Ibu Bapa Pilih Skincare Selamat untuk Anak Remaja
+
+**Meta description:** KKM arah henti jual toner Perfect Skin kerana mengandungi hidrokuinon. Ini risikonya dan cara ibu bapa semak skincare anak remaja.
+
+**Keyword sekunder:** hidrokuinon dalam kosmetik, racun berjadual kosmetik, semak notifikasi NPRA, skincare remaja selamat, kosmetik dibatalkan KKM
+
+Toner Perfect Skin yang mengandungi hidrokuinon menjadi perhatian selepas Kementerian Kesihatan Malaysia (KKM) mengarahkan jualannya dihentikan serta-merta pada 18 Disember 2026. Bagi saya sebagai seorang bapa yang setiap hari berurusan dengan kanak-kanak dan remaja, berita ini mengingatkan satu realiti: anak-anak kita kini membeli produk penjagaan kulit sendiri secara dalam talian, sering kali hanya berdasarkan video pendek di media sosial.
+
+Isu sebenar bukan sekadar satu jenama. Ia tentang tabiat membeli produk tanpa menyemak keselamatannya, tabiat yang boleh berlaku kepada remaja dan juga kepada kita sebagai ibu bapa.
+
+### Apa yang diumumkan oleh KKM
+
+Menurut laporan Bernama yang disiarkan semula oleh Utusan Sarawak, produk yang terlibat ialah Perfect Skin Extra Strength Rejuvenating Toner 60ml. Produk ini dikesan mengandungi hidrokuinon, iaitu racun berjadual, dan tidak lagi boleh dijual di Malaysia kerana notifikasi kosmetiknya telah tamat tempoh. Malay Mail dan Harian Metro turut melaporkan arahan KKM supaya orang ramai berhenti membeli dan menggunakan produk tersebut.
+
+KKM menjelaskan bahawa hidrokuinon tidak dibenarkan dalam kosmetik. Bahan ini hanya boleh digunakan dalam ubat-ubatan atas nasihat dan pengawasan profesional kesihatan.
+
+### Risiko hidrokuinon tanpa pengawasan
+
+KKM menyenaraikan beberapa kesan sampingan jika hidrokuinon digunakan tanpa pengawasan, antaranya:
+
+1. Kemerahan kulit di kawasan yang disapu.
+2. Rasa tidak selesa pada kulit.
+3. Perubahan warna kulit yang tidak diingini.
+4. Kulit menjadi hipersensitif.
+
+KKM juga menyatakan bahawa hidrokuinon boleh menghalang proses pigmentasi kulit. Ini mengurangkan perlindungan kulit daripada sinaran ultraungu (UV) yang berbahaya dan seterusnya meningkatkan risiko kanser kulit. Bayangkan seorang pelajar yang menyapu produk ini setiap hari, kemudian berdiri di bawah panas terik semasa perhimpunan atau aktiviti kokurikulum.
+
+### Kenapa remaja mudah terdedah
+
+Produk seperti ini sering dipasarkan dengan janji hasil cepat, contohnya kulit cerah dalam beberapa hari atau wajah bersinar dalam seminggu. Harganya murah, ulasannya kelihatan meyakinkan, dan ia mudah dibeli dengan beberapa klik. Remaja yang sedang membina keyakinan diri sangat mudah terpengaruh dengan standard kecantikan yang mereka lihat di telefon. Jujurnya, ramai orang dewasa juga terpengaruh dengan cara yang sama.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Semak status notifikasi sebelum membeli.** KKM menggalakkan orang ramai menyemak status notifikasi kosmetik dan senarai produk yang dibatalkan di laman sesawang Bahagian Regulatori Farmasi Negara (NPRA), [www.npra.gov.my](https://www.npra.gov.my/index.php/my/consumers-2/maklumat-keselamatan/pembatalan-produk-kosmetik-bernotifikasi.html).
+2. **Anggap janji terlalu cepat sebagai tanda amaran.** Produk yang menjanjikan perubahan warna kulit yang drastik dalam masa singkat wajar disemak dengan lebih teliti.
+3. **Berbincang, jangan terus melarang.** Tanya anak di mana dia membeli, siapa yang dia ikuti di media sosial, dan baca label produk bersama-sama.
+4. **Hentikan penggunaan produk yang dibatalkan.** Jika produk ini sudah dibeli, KKM meminta orang ramai tidak menggunakannya lagi.
+5. **Dapatkan nasihat doktor jika ada kesan pada kulit.** Jika kulit menjadi merah, pedih atau berubah warna selepas menggunakan sesuatu produk, berjumpalah dengan doktor atau ahli farmasi.
+6. **Ajar anak membaca label.** Kemahiran menyemak kandungan dan status produk ialah kemahiran literasi pengguna yang akan berguna sepanjang hayat.
+
+### Tindakan terhadap penjual
+
+KKM mengarahkan penjual dan pengedar menghentikan jualan serta pengedaran produk ini dengan serta-merta. Menjual atau mengedar kosmetik tanpa notifikasi melanggar Peraturan 18A(1)(a) Peraturan-Peraturan Kawalan Dadah dan Kosmetik 1984. Bagi individu, kesalahan pertama boleh dikenakan denda sehingga RM25,000 atau penjara sehingga tiga tahun atau kedua-duanya, manakala kesalahan berikutnya boleh dikenakan denda sehingga RM50,000 atau penjara sehingga lima tahun atau kedua-duanya. Bagi syarikat, denda boleh mencecah RM50,000 bagi kesalahan pertama dan RM100,000 bagi kesalahan berikutnya.
+
+### Soalan lazim
+
+**Apakah hidrokuinon?** Hidrokuinon ialah bahan yang dikategorikan sebagai racun berjadual di Malaysia dan hanya boleh digunakan dalam ubat-ubatan di bawah nasihat serta pengawasan profesional kesihatan, bukan dalam kosmetik.
+
+**Bagaimana cara menyemak sama ada sesuatu kosmetik selamat?** Semak status notifikasi produk dan senarai kosmetik yang dibatalkan di laman sesawang NPRA sebelum membeli, terutama untuk produk yang dibeli secara dalam talian.
+
+**Apa perlu dibuat jika anak sudah menggunakan produk ini?** Hentikan penggunaan dengan segera, dan dapatkan nasihat doktor jika terdapat kemerahan, rasa pedih atau perubahan warna pada kulit.
+
+### Penutup
+
+Anak-anak kita belajar tentang kecantikan daripada skrin setiap hari. Kita tidak mampu menyekat semua iklan, tetapi kita boleh mengajar mereka bertanya dan menyemak sebelum percaya. Mulakan dengan satu kebiasaan kecil di rumah: setiap produk baharu disemak bersama sebelum disapu ke muka.
+
+Sumber: [Utusan Sarawak (Bernama)](https://utusansarawak.com.my/toner-wajah-dikesan-mengandungi-hidrokuinon-tidak-dibenar-dijual-kkm/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/18/health-ministry-orders-halt-to-perfect-skin-toner-sales-over-banned-ingredient-hydroquinone/247705), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1450380/kkm-kesan-produk-mengandungi-hidrokuinon-orang-ramai-perlu-henti-penggunaan), [NPRA: Pembatalan Produk Kosmetik Bernotifikasi](https://www.npra.gov.my/index.php/my/consumers-2/maklumat-keselamatan/pembatalan-produk-kosmetik-bernotifikasi.html)
