@@ -3525,3 +3525,162 @@ KKM mengarahkan penjual dan pengedar menghentikan jualan serta pengedaran produk
 Anak-anak kita belajar tentang kecantikan daripada skrin setiap hari. Kita tidak mampu menyekat semua iklan, tetapi kita boleh mengajar mereka bertanya dan menyemak sebelum percaya. Mulakan dengan satu kebiasaan kecil di rumah: setiap produk baharu disemak bersama sebelum disapu ke muka.
 
 Sumber: [Utusan Sarawak (Bernama)](https://utusansarawak.com.my/toner-wajah-dikesan-mengandungi-hidrokuinon-tidak-dibenar-dijual-kkm/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/18/health-ministry-orders-halt-to-perfect-skin-toner-sales-over-banned-ingredient-hydroquinone/247705), [Harian Metro](https://www.hmetro.com.my/mutakhir/2026/12/1450380/kkm-kesan-produk-mengandungi-hidrokuinon-orang-ramai-perlu-henti-penggunaan), [NPRA: Pembatalan Produk Kosmetik Bernotifikasi](https://www.npra.gov.my/index.php/my/consumers-2/maklumat-keselamatan/pembatalan-produk-kosmetik-bernotifikasi.html)
+
+## Artikel 59: Anak Remaja Tidak Percaya Skincare Viral Boleh Memudaratkan? Cara Berbincang Selepas Isu Toner Hidrokuinon
+
+**Meta description:** Anak remaja yakin skincare viral selamat kerana semua kawan memakainya? Ini cara ibu bapa berbincang tentang risiko produk seperti toner hidrokuinon.
+
+**Keyword sekunder:** skincare viral remaja, FOMO remaja, hidrokuinon dalam kosmetik, semak notifikasi NPRA, alahan kulit remaja
+
+Skincare viral dalam kalangan remaja ialah cabaran yang semakin dirasai oleh ibu bapa. Selepas saya berkongsi tentang arahan Kementerian Kesihatan Malaysia (KKM) menghentikan jualan sebuah toner yang mengandungi hidrokuinon, seorang ibu meninggalkan komen yang membuat saya berfikir panjang. Anaknya mengalami alahan kulit yang teruk sehingga matanya turut terjejas selepas menggunakan toner dan pencuci muka. Selepas berehat daripada semua produk dan mendapatkan rawatan doktor pakar, keadaannya kembali pulih. Namun anaknya masih tidak percaya produk itu puncanya, kerana barang tersebut popular dan semua rakannya memakainya.
+
+Situasi ini sangat biasa. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat bahawa cabaran sebenar bukan sekadar mengenal pasti produk yang berbahaya. Cabaran sebenar ialah meyakinkan anak remaja yang sedang membina identiti dan sangat dipengaruhi rakan sebaya.
+
+Artikel ini ialah sambungan kepada [panduan memilih skincare selamat untuk anak remaja](https://zulkarnainhatimurni.github.io/parenting-realiti/artikel/toner-perfect-skin-hidrokuinon-skincare-remaja-selamat.html) yang saya kongsikan sebelum ini.
+
+### Imbas kembali: apa yang KKM umumkan
+
+Pada 18 Disember 2026, KKM mengarahkan penjualan Perfect Skin Extra Strength Rejuvenating Toner 60ml dihentikan selepas produk itu dikesan mengandungi hidrokuinon, sejenis racun berjadual yang tidak dibenarkan dalam kosmetik. Menurut laporan Utusan Malaysia dan Buletin TV3, penggunaan hidrokuinon tanpa pengawasan profesional kesihatan boleh menyebabkan kemerahan, rasa tidak selesa, perubahan warna kulit yang tidak diingini dan kulit menjadi hipersensitif.
+
+KKM juga menjelaskan bahawa hidrokuinon boleh menghalang proses pigmentasi kulit. Ini mengurangkan perlindungan kulit daripada sinaran ultraungu dan meningkatkan risiko kanser kulit. Orang ramai diminta berhenti menggunakan produk tersebut dan mendapatkan nasihat profesional kesihatan jika mengalami ketidakselesaan atau kesan buruk.
+
+### Kenapa remaja sukar menerima amaran
+
+Remaja berada pada peringkat umur di mana penerimaan rakan sebaya sangat penting. Apabila semua rakan sekelas memakai produk yang sama, tidak memakainya terasa seperti ketinggalan. Perasaan ini dikenali sebagai FOMO, iaitu takut terlepas sesuatu yang dinikmati orang lain.
+
+Selain itu, populariti sering disamakan dengan keselamatan. Jika sesuatu produk mempunyai ribuan ulasan positif dan dipromosikan oleh pempengaruh kegemaran mereka, remaja menganggap produk itu pasti selamat. Apabila ibu bapa pula datang dengan larangan, ia mudah dilihat sebagai sikap tidak memahami trend semasa.
+
+Akibatnya, larangan yang keras sering membawa kesan sebaliknya. Anak mungkin tetap membeli menggunakan wang sendiri dan memakainya secara senyap di dalam bilik.
+
+### Langkah praktikal berbincang dengan anak remaja
+
+1. **Mulakan dengan soalan, bukan larangan.** Daripada terus berkata "jangan pakai", tanya dengan tenang, "Kulit adik rasa bagaimana sejak pakai produk ini?" Biarkan anak sendiri menceritakan jika kulitnya terasa pedih, merah atau gatal. Apabila dia sendiri yang menyebutnya, dia lebih mudah menerima.
+2. **Elakkan berbalah tentang jenama.** Fokus pada keadaan kulit dan keselamatan, bukan pada siapa yang betul. Remaja lebih terbuka apabila tidak merasa diadili.
+3. **Tunjukkan bukti bersama-sama.** Buka laman sesawang Bahagian Regulatori Farmasi Negara (NPRA) bersama anak dan semak status notifikasi produk yang dia gunakan, termasuk senarai kosmetik yang telah dibatalkan. Remaja hari ini lebih percaya kepada bukti yang mereka lihat sendiri berbanding ceramah.
+4. **Terangkan risiko jangka panjang dengan bahasa mudah.** Jelaskan bahawa kesan hidrokuinon bukan sekadar kulit merah. KKM menyatakan ia boleh mengurangkan perlindungan kulit daripada sinaran UV dan meningkatkan risiko kanser kulit. Popular di media sosial tidak sama dengan selamat.
+5. **Hentikan penggunaan dan dapatkan rawatan jika ada kesan.** Jika kulit anak sudah menunjukkan tanda tidak normal, hentikan penggunaan produk tersebut dan bawa anak berjumpa doktor atau ahli farmasi. Bawa sekali botol produk supaya kandungannya dapat dirujuk.
+6. **Jadikan semakan sebagai tabiat keluarga.** Tetapkan satu peraturan mudah di rumah: setiap produk baharu disemak dahulu sebelum disapu ke muka. Peraturan ini terpakai kepada semua ahli keluarga, termasuk ibu bapa, supaya anak tidak merasa disasarkan.
+
+### Peranan ibu bapa sebagai teladan
+
+Remaja memerhati apa yang kita lakukan lebih daripada apa yang kita katakan. Jika kita sendiri membeli produk hanya kerana tular tanpa menyemak keselamatannya, sukar untuk mengharapkan anak bertindak berbeza. Sebaliknya, apabila anak melihat ibu atau ayah menyemak status produk sebelum membeli, tabiat itu akan terbentuk secara semula jadi.
+
+Saya juga percaya bahawa hubungan yang baik lebih berkesan daripada kawalan yang ketat. Anak remaja yang merasa selamat untuk bercerita akan datang kepada kita apabila kulitnya bermasalah, bukannya menyembunyikannya kerana takut dimarahi.
+
+### Soalan lazim
+
+**Bagaimana jika anak tetap mahu memakai produk yang popular?** Bincangkan secara terbuka dan semak status notifikasi produk tersebut bersama di laman sesawang NPRA. Jika produk itu bernotifikasi dan tiada kesan buruk, ibu bapa boleh memantau penggunaannya tanpa perlu melarang sepenuhnya.
+
+**Apakah tanda kulit anak perlu diperiksa doktor?** Kemerahan, rasa pedih, gatal, perubahan warna kulit atau kulit yang menjadi terlalu sensitif selepas menggunakan sesuatu produk ialah tanda untuk menghentikan penggunaan dan mendapatkan nasihat doktor atau ahli farmasi.
+
+**Di mana boleh menyemak sama ada kosmetik dibenarkan di Malaysia?** Status notifikasi kosmetik dan senarai produk yang dibatalkan boleh disemak di laman sesawang rasmi NPRA, iaitu www.npra.gov.my.
+
+### Penutup
+
+Kisah seorang ibu dalam ruangan komen itu mengingatkan saya bahawa melindungi anak remaja bukan hanya soal mengetahui fakta. Ia juga soal cara kita menyampaikannya. Mulakan dengan soalan, tunjukkan bukti, dan jadikan semakan produk sebagai tabiat seisi keluarga. Anak mungkin tidak terus bersetuju hari ini, tetapi benih kesedaran yang kita tanam akan membantunya membuat keputusan yang lebih bijak kelak.
+
+Sumber: [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/kkm-larang-penjualan-toner-perfect-skin-mengandungi-racun-berjadual/), [Buletin TV3](https://www.buletintv3.my/nasional/kkm-kesan-hidrokuinon-dalam-produk-kosmetik/), [Utusan Sarawak (Bernama)](https://utusansarawak.com.my/toner-wajah-dikesan-mengandungi-hidrokuinon-tidak-dibenar-dijual-kkm/), [NPRA: Pembatalan Produk Kosmetik Bernotifikasi](https://www.npra.gov.my/index.php/my/consumers-2/maklumat-keselamatan/pembatalan-produk-kosmetik-bernotifikasi.html)
+
+## Artikel 60: Kanak-kanak Terjatuh Melalui Penutup Longkang ke Ruang Bawah Tanah 6 Meter: Bahaya Jeriji dan Manhole yang Ibu Bapa Perlu Tahu
+
+**Meta description:** Dua kanak-kanak dan seorang remaja terjatuh ke ruang bawah tanah 6 meter di Sendayan. Ini bahaya penutup longkang dan cara ajar anak berwaspada.
+
+**Keyword sekunder:** keselamatan kanak-kanak di luar rumah, bahaya penutup longkang, kanak-kanak jatuh lubang, manhole tidak selamat, lapor kerosakan PBT
+
+Keselamatan kanak-kanak di luar rumah sering kita kaitkan dengan jalan raya, kolam atau sungai. Namun satu kejadian di Bandar Sri Sendayan, Seremban, mengingatkan saya bahawa bahaya juga boleh tersembunyi di bawah kaki kita. Dua kanak-kanak berusia empat dan enam tahun, bersama seorang remaja berusia 17 tahun, terjatuh ke dalam ruang bawah tanah sedalam kira-kira enam meter di sebuah bangunan pada malam 18 Disember 2026.
+
+Sebagai seorang bapa yang setiap hari berurusan dengan kanak-kanak, saya tahu betapa anak kecil suka memijak, melompat dan bermain di atas apa sahaja yang menarik perhatian mereka, termasuk jeriji besi dan penutup longkang.
+
+### Apa yang berlaku
+
+Menurut laporan Buletin TV3, Kosmo dan Utusan Malaysia, Balai Bomba dan Penyelamat Seremban 2 menerima panggilan kecemasan pada jam 11.12 malam. Ketiga-tiga mangsa difahamkan terjatuh melalui jeriji besi penutup longkang ke ruang bawah tanah yang menempatkan kompresor penghawa dingin bangunan tersebut.
+
+Remaja berusia 17 tahun itu mengalami kecederaan pada tulang pinggul kiri dan dibawa naik oleh anggota bomba menggunakan pengusung sebelum diserahkan kepada pasukan perubatan untuk dihantar ke hospital. Dua kanak-kanak berusia empat dan enam tahun pula mengalami kecederaan ringan pada tangan, kaki dan badan. Mereka telah dibawa keluar oleh orang awam sebelum pasukan bomba tiba.
+
+Pihak bomba memaklumkan mereka tidak pasti bagaimana kejadian itu berlaku. Oleh itu, kita tidak wajar membuat andaian tentang punca kejadian atau menyalahkan sesiapa. Apa yang boleh kita lakukan ialah mengambil iktibar untuk keluarga sendiri.
+
+### Bahaya yang jarang kita perasan
+
+Jeriji besi, penutup longkang dan penutup manhole terdapat di mana-mana: di hadapan kedai, di tempat letak kereta, di kawasan perumahan dan di sekeliling bangunan komersial. Kita melaluinya setiap hari tanpa berfikir panjang.
+
+Masalahnya, kita tidak tahu sama ada penutup tersebut masih kukuh. Ada yang sudah berkarat, ada yang senget, dan ada yang tidak diikat dengan sempurna. Kita juga tidak tahu sedalam mana ruang di bawahnya. Bagi orang dewasa, risiko ini mungkin kecil. Bagi kanak-kanak yang ringan tetapi aktif melompat, ia boleh menjadi sangat berbahaya.
+
+Kanak-kanak juga jarang memandang ke bawah ketika berjalan. Mata mereka tertumpu kepada rakan, kedai, permainan atau apa sahaja yang menarik di hadapan.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Ajar satu peraturan mudah.** Beritahu anak supaya tidak memijak, melompat atau bermain di atas penutup longkang, jeriji besi dan penutup manhole. Galakkan mereka berjalan di tepi.
+2. **Tunjuk, bukan sekadar beritahu.** Semasa berjalan bersama, tunjukkan secara langsung penutup longkang yang dilalui dan ingatkan anak untuk mengelaknya. Kanak-kanak kecil belajar melalui pemerhatian dan pengulangan.
+3. **Kenal pasti kawasan berisiko di sekitar rumah.** Luangkan sedikit masa untuk memerhati laluan yang selalu digunakan oleh anak, seperti kawasan taman permainan, tempat letak kereta dan laluan ke kedai berhampiran.
+4. **Laporkan penutup yang rosak.** Jika anda melihat penutup yang longgar, patah, senget atau hilang, ambil gambar dan laporkan kepada pengurusan bangunan atau pihak berkuasa tempatan (PBT). Jangan tunggu sehingga berlaku kemalangan.
+5. **Pantau anak ketika bermain di kawasan bangunan.** Kawasan sekitar bangunan komersial mempunyai banyak struktur seperti ruang mesin, longkang besar dan saluran utiliti yang tidak direka untuk kanak-kanak bermain.
+6. **Ketahui nombor kecemasan.** Ajar anak yang lebih besar untuk menghubungi 999 dan menjerit meminta bantuan jika berlaku kecemasan. Dalam kejadian ini, bantuan awal orang awam sangat membantu.
+
+### Peranan komuniti dan pemilik bangunan
+
+Keselamatan kanak-kanak bukan tanggungjawab ibu bapa semata-mata. Pemilik dan pengurusan bangunan perlu memastikan penutup longkang dan jeriji di premis mereka kukuh serta diperiksa secara berkala. Komuniti setempat pula boleh membantu dengan melaporkan kerosakan yang dilihat. Kejadian di Sendayan juga menunjukkan betapa pentingnya orang awam yang cepat bertindak membantu sebelum pasukan penyelamat tiba.
+
+### Soalan lazim
+
+**Apakah yang perlu dilakukan jika anak terjatuh ke dalam lubang atau longkang?** Jangan cuba turun jika keadaan tidak selamat. Hubungi 999 dengan segera, cuba bercakap dengan anak untuk menenangkannya, dan tunggu bantuan pasukan penyelamat.
+
+**Di mana boleh melaporkan penutup longkang yang rosak?** Kerosakan di kawasan awam boleh dilaporkan kepada pihak berkuasa tempatan, manakala kerosakan di premis persendirian boleh dilaporkan kepada pengurusan bangunan berkenaan.
+
+**Pada umur berapa kanak-kanak boleh memahami peraturan keselamatan seperti ini?** Kanak-kanak seawal usia tiga hingga empat tahun sudah boleh diajar peraturan mudah, tetapi mereka memerlukan peringatan berulang dan pengawasan orang dewasa.
+
+### Penutup
+
+Kita tidak mampu memeriksa setiap penutup longkang di dunia ini. Namun kita boleh mengajar anak satu tabiat kecil yang mungkin menyelamatkan nyawa: jangan pijak, jalan di tepi. Semoga remaja dan kanak-kanak yang terlibat cepat sembuh, dan semoga kejadian ini menjadi peringatan kepada kita semua.
+
+Sumber: [Buletin TV3](https://www.buletintv3.my/nasional/remaja-dua-budak-terjatuh-dalam-ruang-bawah-tanah-sedalam-6-meter/), [Kosmo](https://www.kosmo.com.my/2026/12/19/remaja-jatuh-lubang-6-meter-cedera-tulang-pinggul/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/remaja-kanak-kanak-terjatuh-ke-ruang-bawah-tanah-enam-meter/)
+
+## Artikel 61: Larangan Media Sosial Bawah 16 Tahun Mulai 1 Januari 2027: Persediaan Ibu Bapa Sebelum Anak Terputus Akaun
+
+**Meta description:** Kanak-kanak bawah 16 tahun dilarang membuka akaun media sosial mulai 1 Januari 2027. Ini cara ibu bapa menyediakan anak dari sekarang.
+
+**Keyword sekunder:** had umur media sosial Malaysia, pengesahan umur MCMC, masa skrin kanak-kanak, kawalan ibu bapa telefon, aktiviti cuti sekolah tanpa gajet
+
+Larangan media sosial bawah 16 tahun akan bermula tidak lama lagi. Menurut laporan Malay Mail pada 19 Disember 2026, kanak-kanak berumur bawah 16 tahun akan dilarang membuka akaun media sosial mulai 1 Januari 2027. Pada hari yang sama, Menteri Komunikasi, Datuk Fahmi Fadzil, turut mengingatkan ibu bapa supaya memantau dan mengehadkan masa skrin anak-anak sepanjang cuti sekolah.
+
+Bagi saya sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, persoalan utama bukan sama ada larangan ini boleh dikuatkuasakan. Persoalan yang lebih penting ialah sama ada anak-anak kita sudah bersedia untuk perubahan ini.
+
+### Apa yang diumumkan
+
+Menurut Portal Berita RTM, mekanisme sekatan akaun media sosial untuk pengguna bawah 16 tahun masih diperincikan oleh Suruhanjaya Komunikasi dan Multimedia Malaysia (MCMC) bersama platform-platform media sosial. Fahmi menyatakan bahawa fokus MCMC dan platform ialah pengesahan umur, dan setiap platform mungkin mempunyai mekanisme yang sedikit berbeza.
+
+Beliau turut memaklumkan bahawa beberapa platform utama seperti Google, Facebook dan TikTok telah menyatakan kesediaan untuk membantu, dan beliau menjangkakan platform-platform tersebut akan memaklumkan langkah masing-masing kepada pengguna di Malaysia sebelum 1 Januari.
+
+Dalam kenyataan yang sama, Fahmi menggesa ibu bapa memantau aktiviti dalam talian anak-anak sepanjang cuti sekolah, mengehadkan masa penggunaan internet dan memastikan anak tidak berinteraksi dengan individu yang tidak dikenali. Beliau juga menggalakkan aktiviti luar seperti berbasikal dan bersukan.
+
+### Undang-undang sahaja tidak mencukupi
+
+Saya menyokong niat di sebalik dasar ini. Namun secara realistik, kanak-kanak hari ini sangat celik teknologi. Ada yang mungkin meminjam akaun abang atau kakak, menggunakan telefon ibu bapa, atau cuba memalsukan tarikh lahir. Jika kita menyerahkan sepenuhnya tanggungjawab ini kepada undang-undang dan platform, kita mungkin tertipu sendiri.
+
+Saya juga bimbang tentang kesan emosi kepada anak yang sudah terbiasa menggunakan media sosial setiap hari. Bagi sesetengah remaja, media sosial ialah tempat mereka berhubung dengan rakan. Apabila akses tiba-tiba terhad, mereka mungkin merasa terasing, mudah marah atau memberontak. Oleh sebab itu, peralihan secara berperingkat bermula dari sekarang adalah lebih baik.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Bincang dengan anak lebih awal.** Terangkan tentang dasar baharu ini dan sebab di sebaliknya. Dengar pandangan dan kebimbangan anak tanpa terus menghakimi.
+2. **Tetapkan waktu bebas gajet.** Contohnya, telefon disimpan di satu tempat khas selepas waktu Maghrib atau semasa makan bersama keluarga. Peraturan yang jelas dan konsisten lebih mudah diikuti.
+3. **Gunakan ciri kawalan ibu bapa.** Kebanyakan telefon pintar dan aplikasi mempunyai tetapan untuk mengehadkan masa skrin dan menapis kandungan. Luangkan masa untuk mempelajari dan mengaktifkannya.
+4. **Gantikan, bukan sekadar sekat.** Kanak-kanak sebenarnya tidak semestinya mahukan telefon, mereka mahukan sesuatu yang menyeronokkan. Rancang aktiviti seperti berbasikal, bermain bola, membaca atau memasak bersama, selaras dengan galakan aktiviti luar oleh kerajaan.
+5. **Pantau siapa yang berhubung dengan anak.** Ambil tahu aplikasi yang digunakan anak dan dengan siapa mereka berbual dalam talian, terutamanya individu yang tidak dikenali.
+6. **Jadi teladan.** Anak akan sukar menerima had masa skrin jika ibu bapa sendiri sentiasa memegang telefon. Kurangkan penggunaan gajet kita di hadapan anak.
+
+### Manfaatkan baki cuti sekolah
+
+Cuti sekolah ialah masa yang paling sesuai untuk memulakan perubahan ini. Anak mempunyai lebih banyak masa terluang, dan ibu bapa boleh merancang rutin harian yang seimbang antara rehat, aktiviti fizikal dan masa skrin yang terkawal. Apabila sesi persekolahan bermula, rutin ini akan lebih mudah diteruskan.
+
+### Soalan lazim
+
+**Bilakah larangan media sosial untuk kanak-kanak bawah 16 tahun bermula?** Menurut laporan Malay Mail, kanak-kanak bawah 16 tahun akan dilarang membuka akaun media sosial mulai 1 Januari 2027. Mekanisme pengesahan umur masih diperincikan oleh MCMC bersama platform.
+
+**Bagaimanakah umur pengguna akan disahkan?** Menurut Menteri Komunikasi, fokus MCMC dan platform ialah pengesahan umur, dan setiap platform mungkin menggunakan mekanisme yang sedikit berbeza. Platform dijangka memaklumkan langkah mereka kepada pengguna sebelum 1 Januari.
+
+**Apakah yang boleh ibu bapa lakukan sekarang?** Pantau aktiviti dalam talian anak, hadkan masa internet, gunakan ciri kawalan ibu bapa pada peranti, dan galakkan aktiviti luar seperti berbasikal dan bersukan.
+
+### Penutup
+
+Undang-undang ini ibarat pintu yang dipasang untuk melindungi anak-anak kita. Namun yang menjaga pintu itu tetap kita sebagai ibu bapa. Mulakan perbualan, tetapkan peraturan yang adil, dan sediakan alternatif yang menyeronokkan. Dengan persediaan yang baik, peralihan ini boleh menjadi peluang untuk keluarga kembali lebih rapat.
+
+Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/mekanisme-sekatan-akaun-media-sosial-bawah-16-tahun-masih-diperincikan/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/19/under-16-social-media-ban-kicks-in-next-year-fahmi-urges-parents-to-cut-kids-screen-time-during-holidays/247805)
