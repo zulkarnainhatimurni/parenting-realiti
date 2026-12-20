@@ -3684,3 +3684,57 @@ Cuti sekolah ialah masa yang paling sesuai untuk memulakan perubahan ini. Anak m
 Undang-undang ini ibarat pintu yang dipasang untuk melindungi anak-anak kita. Namun yang menjaga pintu itu tetap kita sebagai ibu bapa. Mulakan perbualan, tetapkan peraturan yang adil, dan sediakan alternatif yang menyeronokkan. Dengan persediaan yang baik, peralihan ini boleh menjadi peluang untuk keluarga kembali lebih rapat.
 
 Sumber: [Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/mekanisme-sekatan-akaun-media-sosial-bawah-16-tahun-masih-diperincikan/), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/19/under-16-social-media-ban-kicks-in-next-year-fahmi-urges-parents-to-cut-kids-screen-time-during-holidays/247805)
+
+## Artikel 62: Tahap Ancaman Siber Negara Dinaikkan ke Waspada Mulai 24 Disember: Langkah Ibu Bapa Melindungi Akaun Keluarga
+
+**Meta description:** Tahap ancaman siber Malaysia naik ke Waspada mulai 24 Disember 2026. Ini langkah mudah ibu bapa untuk melindungi akaun bank dan akaun anak.
+
+**Keyword sekunder:** tahap ancaman siber Waspada, NACSA, keselamatan akaun keluarga, pengesahan dua langkah, penipuan OTP
+
+Tahap ancaman siber negara telah dinaikkan daripada Sederhana kepada Waspada berkuat kuasa 24 Disember 2026. Bagi kebanyakan ibu bapa, berita seperti ini mungkin terasa jauh, seolah-olah hanya melibatkan sistem kerajaan dan syarikat besar. Namun sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat satu realiti di banyak rumah: telefon dikongsi bersama anak, kata laluan yang sama digunakan untuk akaun permainan, e-mel dan perbankan dalam talian, dan kanak-kanak mudah menekan pautan yang menjanjikan hadiah percuma.
+
+Artikel ini menerangkan apa yang diumumkan dan langkah praktikal yang boleh diambil oleh keluarga tanpa perlu panik.
+
+### Apa yang diumumkan
+
+Menurut Portal Berita RTM, keputusan menaikkan tahap ancaman dibuat dalam mesyuarat khas Majlis Keselamatan Negara (MKN) yang dipengerusikan oleh Perdana Menteri. Kenyataan MKN merujuk kepada insiden siber yang dilaporkan di Amerika Syarikat dan Eropah serta insiden terbaharu yang melibatkan Changi Airport Group di Singapura, walaupun situasi keselamatan siber negara masih terkawal.
+
+Agensi Keselamatan Siber Negara (NACSA) pula menjelaskan bahawa ancaman siber kini semakin kompleks, khususnya melibatkan penyalahgunaan kecerdasan buatan. Ketua Eksekutif NACSA menegaskan bahawa peningkatan tahap ini tidak bermakna negara sedang berdepan serangan siber berskala besar, dan orang ramai dinasihatkan supaya tidak panik.
+
+Utusan Malaysia melaporkan bahawa NACSA merekodkan sebanyak 6,394 insiden berkaitan keselamatan siber dari Januari hingga November 2026.
+
+### Apa kesannya kepada keluarga
+
+Menurut laporan RTM, sistem perbankan mungkin ditutup sementara untuk pemeriksaan keselamatan, dan bank boleh menggantung perkhidmatan digital. Walau bagaimanapun, kad debit, mesin ATM dan perkhidmatan di kaunter masih boleh digunakan.
+
+Bagi keluarga, ini bermakna kita perlu bersedia jika perbankan dalam talian atau dompet digital tergendala buat sementara waktu, terutamanya dalam musim membeli keperluan persekolahan menjelang sesi baharu.
+
+Selain itu, setiap kali isu keselamatan siber menjadi perhatian, penipu sering mengambil kesempatan dengan menyamar sebagai pihak bank atau agensi kerajaan. Mereka mungkin menghubungi kita dengan alasan "akaun anda terjejas akibat serangan siber" dan meminta kod atau maklumat peribadi.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Asingkan kata laluan.** Jangan gunakan kata laluan yang sama untuk akaun perbankan, e-mel dan akaun yang digunakan oleh anak seperti permainan atau penstriman. Jika satu akaun bocor, akaun lain tidak turut terdedah.
+2. **Aktifkan pengesahan dua langkah.** Hidupkan pengesahan pelbagai faktor untuk e-mel dan perbankan dalam talian. Ini antara langkah yang dinasihatkan oleh NACSA.
+3. **Kemas kini telefon dan aplikasi.** Pasang kemas kini sistem dan aplikasi apabila ada notifikasi. Kemas kini sering menutup kelemahan keselamatan yang boleh dieksploitasi.
+4. **Ajar anak tentang kod OTP.** Beritahu anak supaya tidak memberikan kod OTP atau kata laluan kepada sesiapa, walaupun orang itu mengaku dari bank, syarikat permainan atau rakan sendiri.
+5. **Waspada dengan pautan hadiah percuma.** Kanak-kanak mudah tertarik dengan tawaran seperti item permainan percuma. Ajar mereka bertanya kepada ibu bapa sebelum menekan sebarang pautan.
+6. **Simpan sedikit wang tunai.** Sebagai persediaan jika perkhidmatan perbankan digital tergendala sementara, simpan sedikit wang tunai untuk keperluan asas.
+7. **Rujuk saluran rasmi sahaja.** Dapatkan maklumat daripada kenyataan rasmi NACSA, MKN atau bank anda, bukan daripada mesej yang dikongsi dalam kumpulan WhatsApp.
+
+### Jangan lupakan ahli keluarga yang lebih berusia
+
+Ibu bapa kita yang sudah berumur sering menjadi sasaran penipuan telefon. Ambil masa untuk menerangkan kepada mereka bahawa bank tidak akan meminta kod atau kata laluan melalui panggilan telefon. Jika mereka menerima panggilan yang mencurigakan, minta mereka letak telefon dan hubungi anak terlebih dahulu.
+
+### Soalan lazim
+
+**Adakah Malaysia sedang diserang secara besar-besaran?** Menurut NACSA, peningkatan tahap ancaman kepada Waspada tidak bermakna negara sedang berdepan serangan siber berskala besar. Ia ialah langkah berjaga-jaga, dan orang ramai dinasihatkan supaya tidak panik.
+
+**Bolehkah saya masih mengeluarkan wang jika perbankan dalam talian tergendala?** Menurut laporan RTM, walaupun bank mungkin menggantung perkhidmatan digital buat sementara, kad debit, mesin ATM dan perkhidmatan kaunter masih boleh digunakan.
+
+**Apakah langkah paling mudah untuk melindungi akaun keluarga?** Gunakan kata laluan berbeza untuk setiap akaun penting, aktifkan pengesahan dua langkah, kemas kini peranti, dan jangan sesekali berkongsi kod OTP dengan sesiapa.
+
+### Penutup
+
+Keselamatan siber bukan lagi urusan pakar teknologi semata-mata. Ia bermula di rumah, pada telefon yang kita kongsi bersama anak-anak. Dengan beberapa langkah kecil seperti mengasingkan kata laluan dan mengajar anak menjaga kod OTP, kita sudah menutup pintu yang paling kerap digunakan oleh penjenayah siber. Tidak perlu panik, cukup sekadar bersedia.
+
+Sumber: [Portal Berita RTM (MKN)](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/ancaman-siber-negara-naik-ke-tahap-waspada-mulai-24-disember-mkn/), [Portal Berita RTM (NACSA)](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-tingkat-tahap-ancaman-keselamatan-siber-kepada-waspada/), [Utusan Malaysia](https://www.utusan.com.my/berita/2026/12/lebih-6000-serangan-siber-sejak-januari-nacsa/)
