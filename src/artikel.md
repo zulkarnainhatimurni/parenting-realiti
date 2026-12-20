@@ -3738,3 +3738,120 @@ Ibu bapa kita yang sudah berumur sering menjadi sasaran penipuan telefon. Ambil 
 Keselamatan siber bukan lagi urusan pakar teknologi semata-mata. Ia bermula di rumah, pada telefon yang kita kongsi bersama anak-anak. Dengan beberapa langkah kecil seperti mengasingkan kata laluan dan mengajar anak menjaga kod OTP, kita sudah menutup pintu yang paling kerap digunakan oleh penjenayah siber. Tidak perlu panik, cukup sekadar bersedia.
 
 Sumber: [Portal Berita RTM (MKN)](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/ancaman-siber-negara-naik-ke-tahap-waspada-mulai-24-disember-mkn/), [Portal Berita RTM (NACSA)](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/malaysia-tingkat-tahap-ancaman-keselamatan-siber-kepada-waspada/), [Utusan Malaysia](https://www.utusan.com.my/berita/2026/12/lebih-6000-serangan-siber-sejak-januari-nacsa/)
+
+## Artikel 63: Kerusi Keselamatan Kanak-Kanak (Car Seat): Wajib Sejak 2020 Tetapi Hanya 30% Ibu Bapa Menggunakannya
+
+**Meta description:** Car seat wajib sejak 2020 untuk kanak-kanak bawah 135 cm, tetapi hanya 30% ibu bapa menggunakannya. Panduan ibu bapa sebelum perjalanan jauh.
+
+**Keyword sekunder:** kerusi keselamatan kanak-kanak, car seat wajib, CRS MIROS, keselamatan anak dalam kereta, perjalanan balik kampung
+
+Kerusi keselamatan kanak-kanak, atau lebih dikenali sebagai car seat, telah diwajibkan di Malaysia sejak 1 Januari 2020. Namun pemandangan seorang anak kecil duduk di atas riba ibunya di tempat duduk hadapan, ketika kereta bergerak laju di lebuh raya, masih terlalu biasa. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sering melihatnya terutama ketika musim cuti, apabila ramai keluarga memandu jauh untuk pulang ke kampung atau bercuti.
+
+Artikel ini menghimpunkan fakta penting tentang car seat dan langkah praktikal supaya anak benar-benar selamat sepanjang perjalanan.
+
+### Apa kata undang-undang dan kajian
+
+Menurut Polis Diraja Malaysia (PDRM), mulai 1 Januari 2020 penggunaan kerusi keselamatan kanak-kanak diwajibkan bagi semua kereta yang membawa kanak-kanak di bawah ketinggian 135 sentimeter.
+
+Walaupun telah diwajibkan lebih lima tahun, kajian Institut Penyelidikan Keselamatan Jalan Raya Malaysia (MIROS) pada tahun 2022 mendapati hanya kira-kira 30 peratus ibu bapa menggunakan car seat ketika membawa anak kecil dalam kenderaan. Perkara ini dilaporkan oleh Kosmo dan Free Malaysia Today.
+
+Laporan yang sama memetik data PDRM bagi tempoh 2014 hingga 2023, iaitu purata 434 kanak-kanak terkorban di jalan raya setiap tahun, atau lebih kurang lapan orang setiap minggu. MIROS turut menyatakan bahawa penggunaan car seat yang betul dan sesuai dengan saiz anak boleh mengurangkan risiko kematian kanak-kanak berumur 0 hingga 4 tahun sebanyak 54 hingga 71 peratus. Bernama, dalam laporan khasnya, menegaskan bahawa isu ini bukan soal saman semata-mata, tetapi soal tanggungjawab dan kasih sayang.
+
+### Kenapa riba ibu bukan tempat selamat
+
+Ramai ibu bapa berasa anak lebih selamat dalam pelukan. Hakikatnya, ketika kemalangan berlaku, daya hentakan adalah jauh lebih kuat daripada kekuatan tangan orang dewasa. Pelukan tidak mampu menahan anak daripada tercampak. Jika anak duduk di tempat duduk hadapan, beg udara yang mengembang dengan kuat juga boleh mencederakan kanak-kanak kecil.
+
+Alasan seperti "perjalanan dekat sahaja" juga tidak boleh dijadikan sandaran, kerana kemalangan boleh berlaku di mana-mana, termasuk di jalan berhampiran rumah.
+
+### Ada car seat pun belum tentu selamat
+
+Memiliki car seat hanyalah langkah pertama. Beberapa kesilapan yang kerap berlaku ialah:
+
+- Tali pinggang car seat dipasang terlalu longgar.
+- Bayi dipusingkan menghadap ke hadapan terlalu awal.
+- Car seat dipasang tidak kukuh pada tempat duduk kereta.
+- Membeli car seat murah dalam talian yang tidak mempunyai pensijilan yang sah.
+
+PDRM sendiri pernah mengingatkan orang ramai supaya berhati-hati dengan car seat murah yang dijual dalam talian dan tidak mematuhi standard keselamatan.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Pilih car seat mengikut umur, berat dan ketinggian anak.** Semak label pensijilan dan manual pengguna sebelum membeli.
+2. **Pasang bayi menghadap ke belakang.** Ikut had berat dan ketinggian yang ditetapkan oleh pengeluar sebelum menukar kedudukan.
+3. **Pastikan tali cukup ketat.** Cuba cubit tali di bahagian bahu anak. Jika lebihan tali masih boleh dicubit, maknanya tali masih longgar.
+4. **Gunakan booster untuk anak yang lebih besar.** Teruskan penggunaan sehingga anak mencapai ketinggian 135 sentimeter, selaras dengan peraturan yang ditetapkan.
+5. **Letakkan kanak-kanak di tempat duduk belakang.** Elakkan anak kecil duduk di hadapan, terutama di hadapan beg udara.
+6. **Biasakan dari perjalanan dekat.** Anak yang sudah biasa duduk dalam car seat ketika ke kedai atau ke sekolah akan lebih tenang ketika perjalanan jauh.
+7. **Rancang perjalanan jauh dengan baik.** Bawa mainan kecil dan snek, berhenti berehat setiap dua jam, dan beritahu anak sejak awal bahawa dalam kereta, tempatnya ialah di dalam car seat.
+
+### Bagaimana jika anak menangis
+
+Ini cabaran sebenar ramai ibu bapa, dan saya memahaminya. Kanak-kanak memerlukan masa untuk menerima rutin baharu. Kekalkan pendirian yang konsisten, puji anak apabila dia duduk dengan baik, dan jadikan car seat sebagai sebahagian daripada rutin harian, bukan sesuatu yang hanya digunakan sekali-sekala. Lama-kelamaan, anak akan menerimanya sebagai perkara biasa.
+
+### Soalan lazim
+
+**Bilakah car seat diwajibkan di Malaysia?** Menurut PDRM, penggunaan kerusi keselamatan kanak-kanak diwajibkan mulai 1 Januari 2020 bagi semua kereta yang membawa kanak-kanak di bawah ketinggian 135 sentimeter.
+
+**Berapa ramai ibu bapa yang menggunakan car seat?** Kajian MIROS pada tahun 2022 mendapati hanya kira-kira 30 peratus ibu bapa menggunakan car seat ketika membawa anak kecil dalam kenderaan.
+
+**Sejauh mana car seat dapat melindungi anak?** Menurut MIROS, penggunaan car seat yang betul dan sesuai dengan saiz anak boleh mengurangkan risiko kematian kanak-kanak berumur 0 hingga 4 tahun sebanyak 54 hingga 71 peratus.
+
+### Penutup
+
+Perjalanan pulang ke kampung pada hujung tahun biasanya panjang, jalan sesak dan pemandu mudah penat. Dalam keadaan begini, car seat ialah pelindung paling asas untuk anak-anak kita. Ia bukan sekadar untuk mengelak saman, tetapi tanda kasih sayang yang paling praktikal. Pastikan setiap anak duduk di tempat yang betul sebelum enjin dihidupkan.
+
+Sumber: [PDRM](https://www.rmp.gov.my/content/pilih-kerusi-keselamatan-kanak-kanak-yang-selamat), [Kosmo](https://www.kosmo.com.my/2025/09/30/penggunaan-carseat-hanya-30-peratus-walau-diwajibkan-sejak-2020/), [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2025/09/30/bayi-maut-nahas-ibu-bapa-digesa-guna-kerusi-keselamatan-budak), [Bernama](https://www.bernama.com/bm/news.php?id=2492462)
+
+## Artikel 64: Influenza A dan COVID-19 Selepas Konsert: Kenyataan KKM dan Cara Melindungi Warga Emas serta Bayi di Rumah
+
+**Meta description:** KKM jelaskan kes influenza A dan COVID-19 selepas konsert 12-13 Disember. Ini langkah ibu bapa melindungi warga emas, bayi dan ibu hamil di rumah.
+
+**Keyword sekunder:** influenza A, kluster BTS, KKM, jangkitan pernafasan cuti sekolah, warga emas berisiko
+
+Selepas sebuah konsert besar di Stadium Nasional Bukit Jalil pada 12 dan 13 Disember, ramai pengguna media sosial berkongsi pengalaman demam, batuk dan sakit tekak, sehingga muncul tanda pagar #KlusterBTS. Kementerian Kesihatan Malaysia (KKM) kemudiannya tampil menjelaskan bahawa individu yang positif influenza A atau COVID-19 selepas acara tersebut tidak semestinya dijangkiti ketika konsert berlangsung.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, apa yang lebih membimbangkan saya bukanlah konsert itu sendiri, tetapi ahli keluarga di rumah yang paling mudah terkesan apabila jangkitan dibawa pulang.
+
+### Apa yang dinyatakan oleh KKM
+
+Menurut laporan Kosmo (Bernama) dan Buletin TV3, KKM menyatakan bahawa jangkitan boleh berlaku akibat pendedahan sebelum, semasa atau selepas acara. Namun KKM mengakui risiko penularan jangkitan pernafasan boleh meningkat di tempat yang sesak.
+
+Data epidemiologi KKM bagi Minggu Epidemiologi ke-49 (6 hingga 12 Disember 2026) menunjukkan kadar positif influenza menurun kepada 18.48 peratus berbanding 24.86 peratus pada minggu sebelumnya. Kadar positif SARS-CoV-2 pula ialah 1.12 peratus, sedikit meningkat daripada 1.08 peratus. Utusan Malaysia melaporkan bahawa KKM menegaskan kedua-dua kadar ini masih berada di bawah paras amaran.
+
+Walaupun angka influenza menurun, hampir satu daripada lima sampel yang diuji masih positif. Ini satu peringatan bahawa virus masih aktif dalam komuniti.
+
+### Cuti sekolah bermakna lebih banyak tempat sesak
+
+Bukan konsert sahaja yang sesak. Sepanjang cuti sekolah, keluarga kerap ke pusat beli-belah, pawagam, majlis perkahwinan, rumah terbuka dan pulang ke kampung. Kanak-kanak dan remaja yang sihat biasanya pulih dalam beberapa hari. Namun virus yang mereka bawa boleh berpindah kepada ahli keluarga lain yang daya tahannya lebih rendah.
+
+### Siapa yang paling berisiko
+
+KKM menasihatkan orang ramai yang bergejala supaya mengelakkan kontak rapat dengan warga emas, kanak-kanak kecil, ibu hamil dan individu yang mempunyai penyakit kronik. Bagi kebanyakan keluarga, ini merujuk kepada datuk dan nenek yang mungkin menghidap kencing manis, darah tinggi atau penyakit jantung, bayi yang baru lahir, serta isteri yang sedang mengandung. Bagi golongan ini, jangkitan yang dianggap ringan oleh orang muda boleh menjadi lebih serius.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Rehat di rumah apabila bergejala.** KKM menasihatkan mereka yang mengalami demam, batuk, sakit tekak atau selesema supaya berehat di rumah dan mengelakkan tempat awam yang sesak sehingga keadaan bertambah baik.
+2. **Pakai pelitup muka jika perlu keluar.** Ini dapat mengurangkan risiko jangkitan kepada orang lain.
+3. **Amalkan kebersihan tangan dan etika batuk.** Basuh tangan dengan kerap dan tutup mulut serta hidung ketika batuk atau bersin.
+4. **Jarakkan anak yang demam daripada bayi dan warga emas.** Elakkan anak yang bergejala daripada mendukung bayi atau berada terlalu rapat dengan datuk dan nenek buat sementara waktu.
+5. **Tangguhkan lawatan jika ada yang sakit.** Jika ada ahli keluarga yang demam atau batuk, menangguhkan perjalanan pulang ke kampung sehari dua adalah pilihan yang lebih selamat.
+6. **Dapatkan rawatan awal bagi golongan berisiko.** KKM menasihatkan golongan berisiko tinggi yang bergejala supaya mendapatkan rawatan awal.
+7. **Jangan tunggu jika sukar bernafas.** Sesiapa yang mengalami kesukaran bernafas perlu segera mendapatkan rawatan di klinik atau hospital.
+
+### Mengajar anak remaja bertanggungjawab
+
+Anak remaja yang menghadiri konsert atau keluar bersama rakan perlu difahamkan bahawa menjaga kesihatan bukan hanya untuk diri sendiri. Bincang dengan mereka secara terbuka: jika berasa tidak sihat, beritahu ibu bapa lebih awal, pakai pelitup muka di rumah, dan jangan rapat dengan adik kecil atau datuk dan nenek buat sementara waktu. Pendekatan ini lebih berkesan daripada melarang mereka keluar sama sekali.
+
+### Soalan lazim
+
+**Adakah konsert punca jangkitan influenza A dan COVID-19 tersebut?** Menurut KKM, individu yang positif selepas acara pada 12 dan 13 Disember tidak semestinya dijangkiti ketika acara berlangsung, kerana pendedahan boleh berlaku sebelum, semasa atau selepas acara.
+
+**Adakah situasi influenza sekarang membimbangkan?** Data KKM bagi 6 hingga 12 Disember menunjukkan kadar positif influenza menurun kepada 18.48 peratus dan COVID-19 pada 1.12 peratus. KKM menyatakan kedua-duanya masih di bawah paras amaran, namun langkah pencegahan tetap digalakkan.
+
+**Siapakah yang perlu dilindungi terutamanya?** KKM menyenaraikan warga emas, kanak-kanak kecil, ibu hamil dan individu yang mempunyai penyakit kronik sebagai golongan yang perlu dielakkan daripada kontak rapat dengan mereka yang bergejala.
+
+### Penutup
+
+Tidak salah membenarkan anak menikmati konsert atau berjalan-jalan sepanjang cuti sekolah. Yang penting, apabila pulang ke rumah, kita ingat bahawa ada ahli keluarga yang daya tahannya tidak sekuat kita. Langkah kecil seperti berehat ketika demam, memakai pelitup muka dan menjarakkan diri daripada bayi serta warga emas sudah cukup untuk melindungi mereka yang paling kita sayangi.
+
+Sumber: [Kosmo (Bernama)](https://www.kosmo.com.my/2026/12/19/kluster-bts-tidak-semestinya-dijangkiti-influenza-a-covid-19-ketika-konsert/), [Buletin TV3](https://www.buletintv3.my/nasional/positif-influenza-a-covid-19-selepas-konsert-tidak-semestinya-dijangkiti-di-lokasi-acara-kkm/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/jangkitan-covid-19-tidak-semestinya-berlaku-ketika-konsert/)
