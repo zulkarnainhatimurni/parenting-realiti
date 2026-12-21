@@ -3855,3 +3855,174 @@ Anak remaja yang menghadiri konsert atau keluar bersama rakan perlu difahamkan b
 Tidak salah membenarkan anak menikmati konsert atau berjalan-jalan sepanjang cuti sekolah. Yang penting, apabila pulang ke rumah, kita ingat bahawa ada ahli keluarga yang daya tahannya tidak sekuat kita. Langkah kecil seperti berehat ketika demam, memakai pelitup muka dan menjarakkan diri daripada bayi serta warga emas sudah cukup untuk melindungi mereka yang paling kita sayangi.
 
 Sumber: [Kosmo (Bernama)](https://www.kosmo.com.my/2026/12/19/kluster-bts-tidak-semestinya-dijangkiti-influenza-a-covid-19-ketika-konsert/), [Buletin TV3](https://www.buletintv3.my/nasional/positif-influenza-a-covid-19-selepas-konsert-tidak-semestinya-dijangkiti-di-lokasi-acara-kkm/), [Utusan Malaysia](https://www.utusan.com.my/nasional/2026/12/jangkitan-covid-19-tidak-semestinya-berlaku-ketika-konsert/)
+
+
+## Artikel 65: Rabun Jauh Kanak-Kanak Meningkat: Risiko Lapan Kali Ganda Jika Ibu Bapa Rabun dan Langkah Melindungi Mata Anak
+
+**Meta description:** Rabun jauh kanak-kanak umur 4 hingga 6 tahun naik daripada 1% kepada 7%. Ketahui faktor risiko keluarga, tanda awal dan langkah melindungi mata anak.
+
+**Keyword sekunder:** miopia kanak-kanak, cermin mata budak, masa skrin cuti sekolah, peraturan 20-20-20, saringan mata prasekolah
+
+Rabun jauh kanak-kanak bukan lagi masalah yang hanya muncul ketika anak sudah besar. Hari ini, semakin ramai kanak-kanak seawal umur empat tahun sudah perlu memakai cermin mata. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sering melihat anak kecil yang mengecilkan mata ketika membaca tulisan di papan atau memegang tablet terlalu rapat dengan muka. Ketika cuti sekolah, apabila masa skrin bertambah, isu ini wajar diberi perhatian oleh setiap ibu bapa.
+
+### Apa kata pakar tentang peningkatan rabun jauh
+
+Menurut laporan Kosmo, Pakar Perunding Kanan Oftalmologi di Hospital Canselor Tuanku Muhriz (HCTM), Dr. Safinaz Mohd. Khialdin, menyatakan bahawa kadar rabun jauh dalam kalangan kanak-kanak berumur empat hingga enam tahun meningkat kira-kira tujuh kali ganda, daripada 1 peratus pada tahun 2020 kepada 7 peratus pada tahun lalu. Bagi kanak-kanak berumur tujuh hingga 12 tahun pula, anggarannya meningkat daripada sekitar 20 peratus kepada 40 hingga 50 peratus dalam tempoh yang sama.
+
+Utusan Malaysia turut melaporkan bahawa klinik mata kanak-kanak di UKM memberikan preskripsi cermin mata kepada kira-kira 30 kanak-kanak berumur empat hingga 15 tahun setiap minggu. Pakar juga memerhatikan bahawa rabun jauh kini mula dikesan seawal umur tiga hingga empat tahun, berbanding sekitar umur enam tahun sebelum ini.
+
+Buletin TV3 pula melaporkan bahawa lebih empat daripada setiap 20 murid berisiko mengalami masalah penglihatan, dan pakar mata kanak-kanak mengaitkan penggunaan gajet yang berterusan dengan keletihan mata serta rabun jauh.
+
+### Faktor keluarga yang ramai ibu bapa terlepas pandang
+
+Selain gajet, ada satu faktor yang jarang difikirkan oleh ibu bapa, iaitu diri mereka sendiri. Menurut Dr. Safinaz dalam laporan Kosmo, anak yang mempunyai seorang ibu atau bapa yang rabun jauh berdepan risiko dua kali ganda. Jika kedua-dua ibu bapa rabun jauh, risiko anak meningkat sehingga lapan kali ganda.
+
+Ini bermakna, jika anda dan pasangan sama-sama memakai cermin mata, anak anda perlu dipantau dengan lebih teliti sejak kecil, walaupun mereka belum pernah mengadu tentang penglihatan.
+
+### Kenapa anak jarang mengadu
+
+Kanak-kanak biasanya tidak tahu bahawa penglihatan mereka bermasalah. Mereka menyangka semua orang melihat dunia dengan cara yang sama. Oleh itu, ibu bapa perlu memerhati tanda-tanda berikut:
+
+1. Mengecilkan mata ketika melihat objek yang jauh.
+2. Kerap menggosok mata atau berkelip.
+3. Memegang buku, telefon atau tablet terlalu rapat dengan muka.
+4. Duduk terlalu dekat dengan televisyen.
+5. Mengadu sakit kepala atau cepat penat ketika membaca.
+
+### Langkah praktikal melindungi mata anak
+
+1. **Masa di luar rumah sekurang-kurangnya dua jam sehari.** Pakar yang dipetik oleh Kosmo dan Utusan menyarankan kanak-kanak mendapat cahaya matahari di luar rumah sekurang-kurangnya dua jam sehari. Pastikan masa ini digunakan untuk bermain secara aktif, bukan menggunakan telefon di luar rumah.
+2. **Amalkan peraturan 20-20-20.** Setiap 20 minit menggunakan gajet atau membaca, pandang objek sejauh 20 kaki (lebih kurang enam meter) selama 20 saat. Penggunaan pemasa boleh membantu anak membina tabiat ini.
+3. **Jarakkan skrin.** Menurut laporan Buletin TV3, gajet sebaiknya dipegang lebih daripada 45 hingga 50 sentimeter dari mata.
+4. **Elakkan gajet sebagai alat menenangkan anak.** Pakar dalam laporan Utusan mengingatkan bahawa kebiasaan "mendiamkan" anak dengan gajet adalah antara punca rabun jauh meningkat, dan pendedahan boleh bermula seawal umur setahun.
+5. **Buat saringan mata awal.** Dr. Safinaz menyarankan pemeriksaan mata sebelum anak memasuki prasekolah, iaitu sekitar umur empat tahun. Kumpulan advokasi pencegahan miopia pula mencadangkan saringan wajib pada umur lima hingga enam tahun.
+6. **Ikut nasihat doktor mata.** Menurut pakar dalam laporan Utusan, cermin mata sahaja tidak menghentikan rabun daripada bertambah. Terdapat rawatan lain seperti titisan mata khas atau kanta tertentu yang boleh dibincangkan dengan doktor.
+
+### Jadikan cuti sekolah peluang membina tabiat baharu
+
+Cuti sekolah sering menjadi tempoh anak paling lama di hadapan skrin. Namun ia juga peluang terbaik untuk membina rutin baharu. Rancang aktiviti luar seperti berjalan di taman pada waktu pagi, berbasikal pada waktu petang atau membantu kerja di halaman rumah. Tetapkan masa skrin yang jelas dan jadikan seluruh keluarga, termasuk ibu bapa, sebahagian daripada peraturan itu.
+
+### Soalan lazim
+
+**Pada umur berapa anak perlu menjalani pemeriksaan mata pertama?** Pakar oftalmologi HCTM menyarankan pemeriksaan sebelum anak memasuki prasekolah, iaitu sekitar umur empat tahun, terutamanya jika ibu bapa mempunyai rabun jauh.
+
+**Adakah rabun jauh anak berkaitan dengan ibu bapa?** Ya. Menurut pakar, risiko anak meningkat dua kali ganda jika seorang ibu atau bapa rabun jauh, dan sehingga lapan kali ganda jika kedua-duanya rabun jauh.
+
+**Adakah memakai cermin mata cukup untuk menghentikan rabun daripada bertambah?** Tidak semestinya. Pakar menjelaskan bahawa cermin mata membantu anak melihat dengan jelas, tetapi rawatan lain mungkin diperlukan untuk melambatkan peningkatan rabun. Bincang dengan doktor mata.
+
+### Penutup
+
+Rabun jauh kanak-kanak meningkat dengan ketara, dan sebahagian besar faktornya berada dalam kawalan kita sebagai ibu bapa. Dua jam bermain di luar rumah, peraturan 20-20-20 dan pemeriksaan mata awal adalah langkah mudah yang boleh memberi kesan besar kepada penglihatan anak dalam jangka panjang. Jika anda dan pasangan sama-sama memakai cermin mata, jangan tunggu anak mengadu. Bawa mereka berjumpa doktor mata lebih awal.
+
+Sumber: [Kosmo](https://www.kosmo.com.my/2026/10/25/seawal-usia-4-tahun-sudah-rabun-jauh/), [Utusan Malaysia](https://www.utusan.com.my/berita/2026/06/diamkan-anak-dengan-gajet-punca-rabun-kanak-kanak-meningkat/), [Buletin TV3](https://www.buletintv3.my/nasional/empat-daripada-20-murid-tidak-dapat-melihat-dengan-jelas/)
+
+
+## Artikel 66: Bajet Persiapan Sekolah 2027: Cara Jimat Belanja Barang Sekolah Anak dan Mengajar Nilai Wang
+
+**Meta description:** Ibu bapa anggar RM600 hingga RM800 seorang anak untuk barang sekolah baharu. Ini cara jimat persiapan sekolah 2027 sambil mengajar anak nilai wang.
+
+**Keyword sekunder:** persiapan sekolah 2027, Bantuan Awal Persekolahan RM200, guna semula pakaian sekolah, bajet back to school, keperluan dan kehendak
+
+Persiapan sekolah 2027 sudah bermula di banyak rumah. Pakaian seragam yang dibeli tahun lalu tiba-tiba sudah senteng, kasut sudah sempit, dan senarai alat tulis semakin panjang. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat musim ini bukan sekadar soal perbelanjaan, tetapi juga peluang untuk mengajar anak tentang nilai wang.
+
+### Berapa yang dibelanjakan oleh ibu bapa
+
+Menurut laporan The Star pada 21 Disember 2026, beberapa ibu bapa yang ditemu bual menganggarkan perbelanjaan sekitar RM600 hingga RM800 bagi setiap anak jika semua pakaian seragam dan keperluan sekolah dibeli baharu. Ramai memilih untuk menggunakan semula pakaian seragam yang masih elok dan muat. Seorang peniaga yang ditemu bual pula menyatakan harga barangan sekolah meningkat kira-kira 10 peratus disebabkan kos bahan mentah yang lebih tinggi.
+
+Dari sudut bantuan, Bantuan Awal Persekolahan (BAP) bagi sesi 2027 dinaikkan daripada RM150 kepada RM200 bagi setiap murid. Menurut artikel perspektif di Portal Berita RTM yang ditulis oleh seorang pensyarah kanan ekonomi dan kewangan dari Universiti Utara Malaysia, keluarga yang mempunyai empat anak bersekolah akan menerima RM800 berbanding RM600 sebelum ini.
+
+### Apa yang anak belajar ketika kita membeli barang sekolah
+
+Anak memerhati cara kita berbelanja. Jika kita membeli semua barangan baharu semata-mata kerana "tahun baharu mesti baharu", itulah nilai yang mereka pelajari. Sebaliknya, jika kita menyemak barangan sedia ada terlebih dahulu, membandingkan harga dan membeli mengikut senarai, mereka belajar membezakan antara keperluan dan kehendak. Pelajaran ini jauh lebih bernilai daripada sebatang pensel warna yang berkilat.
+
+### Langkah praktikal menjimatkan perbelanjaan sekolah
+
+1. **Semak barangan lama terlebih dahulu.** Keluarkan semua pakaian, kasut, beg dan alat tulis tahun lalu. Minta anak mencuba pakaian seragam. Yang masih elok dan muat boleh digunakan semula. Menurut laporan RTM, seorang bapa memaklumkan beliau dapat menjimatkan sehingga 40 peratus dengan cara ini.
+2. **Asingkan wang BAP.** Pensyarah UUM dalam artikel RTM menyarankan agar wang BAP diasingkan daripada bajet harian supaya ia benar-benar digunakan untuk keperluan sekolah.
+3. **Beli secara berperingkat.** Utamakan barangan yang paling cepat haus seperti kasut dan beg. Alat tulis boleh ditambah selepas sekolah dibuka dan senarai daripada guru diterima.
+4. **Beli mengikut senarai.** Dengan harga barangan yang meningkat, membeli mengikut senarai membantu mengelakkan pembelian ikut perasaan.
+5. **Sahkan peraturan pakaian dengan pihak sekolah.** Artikel RTM turut menyarankan ibu bapa menyemak peraturan pakaian seragam terkini dengan sekolah sebelum membeli.
+6. **Asingkan kos sekali bayar dan kos berulang.** Yuran bas, tuisyen dan pelan data adalah kos bulanan yang perlu dirancang berasingan daripada pembelian awal tahun.
+7. **Elakkan berhutang untuk barang sekolah.** Pensyarah tersebut mengingatkan supaya tidak menggunakan kad kredit atau kemudahan beli sekarang bayar kemudian secara berlebihan, kerana perbelanjaan awal tahun biasanya berturut-turut.
+
+### Libatkan anak dengan bajet kecil
+
+Bawa anak bersama ketika membeli barangan sekolah, tetapi berikan mereka bajet yang jelas. Contohnya, bajet pensel warna ialah RM10. Jika anak mahukan set yang berharga RM25, terangkan bahawa mereka perlu mengorbankan barangan lain. Latihan kecil seperti ini mengajar anak membuat pilihan dan memahami bahawa wang adalah terhad.
+
+### Rancang perbelanjaan awal tahun secara menyeluruh
+
+Perbelanjaan sekolah jarang datang bersendirian. Awal tahun biasanya turut membawa yuran kelas agama, tuisyen, insurans dan perbelanjaan isi rumah yang lain. Oleh itu, senaraikan semua perbelanjaan yang dijangka dalam tempoh tiga bulan pertama dan susun mengikut keutamaan. Pensyarah UUM dalam artikel RTM juga mengingatkan ibu bapa untuk menyimpan resit yuran tuisyen dan kelas agama bagi tujuan rekod. Bagi tahun-tahun akan datang, menyimpan sedikit setiap bulan, contohnya RM50 sebulan, sudah mencukupi untuk mengumpul RM600 dalam tempoh setahun bagi persiapan sekolah berikutnya.
+
+### Soalan lazim
+
+**Berapakah jumlah Bantuan Awal Persekolahan bagi sesi 2027?** BAP bagi sesi persekolahan 2027 ialah RM200 bagi setiap murid, meningkat daripada RM150 sebelum ini.
+
+**Bagaimanakah cara paling mudah untuk menjimatkan kos persiapan sekolah?** Mulakan dengan menyemak dan menggunakan semula barangan yang masih elok, kemudian beli secara berperingkat mengikut senarai. Ibu bapa yang menggunakan semula pakaian dan barangan sekolah melaporkan penjimatan yang ketara.
+
+**Patutkah anak dibawa ketika membeli barang sekolah?** Ya, jika ibu bapa menetapkan bajet yang jelas. Ini memberi peluang kepada anak untuk belajar membuat pilihan dan membezakan keperluan dengan kehendak.
+
+### Penutup
+
+Persiapan sekolah tidak semestinya membebankan jika dirancang dengan teliti. Semak barangan sedia ada, asingkan wang bantuan, beli secara berperingkat dan libatkan anak dalam membuat keputusan. Dengan cara ini, kita bukan sahaja menjimatkan wang, malah mendidik anak menjadi pengguna yang bijak sejak kecil.
+
+Sumber: [The Star](https://www.thestar.com.my/news/nation/2026/12/21/prudent-parents-stretch-their-ringgit), [Portal Berita RTM (Perspektif)](https://berita.rtm.gov.my/fokus/perspektif/senarai-berita-fokus/perspektif/senarai-artikel/kembali-ke-sekolah-menguji-disiplin-kewangan-keluarga/), [Portal Berita RTM](https://berita.rtm.gov.my/senarai-berita-nasional/senarai-artikel/pendekatan-berhemah-bantu-ibu-bapa-tangani-kos-persiapan-sekolah/)
+
+
+## Artikel 67: Kanak-Kanak Bantut dan Kelaparan Tersembunyi: Kenyang Tetapi Kurang Zat, Ini Yang Ibu Bapa Perlu Tahu
+
+**Meta description:** Lebih satu daripada lima kanak-kanak bawah lima tahun di Malaysia bantut. Fahami kelaparan tersembunyi, puncanya dan langkah murah memastikan anak cukup zat.
+
+**Keyword sekunder:** kelaparan tersembunyi, tumbesaran anak, makanan berzat murah, malnutrisi kanak-kanak, buku rekod kesihatan anak
+
+Masalah kanak-kanak bantut sering tidak disedari kerana anak kelihatan sihat dan kenyang. Mereka makan nasi tiga kali sehari, pipi tembam, dan aktif bermain. Namun tinggi mereka mungkin tidak mengikut umur. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya isu ini wajar difahami oleh setiap ibu bapa, kerana kesannya boleh berpanjangan hingga dewasa.
+
+### Fakta tentang kanak-kanak bantut di Malaysia
+
+Menurut laporan Utusan Malaysia, kadar bantut dalam kalangan kanak-kanak bawah lima tahun di Malaysia meningkat daripada 19 peratus pada tahun 2000 kepada lebih 24 peratus pada tahun 2024, berdasarkan data Our World in Data. Ini bermakna lebih satu daripada setiap lima kanak-kanak kecil terkesan.
+
+Pakar kesihatan awam yang dipetik dalam laporan itu menggambarkan keadaan ini sebagai "kelaparan tersembunyi", iaitu kekurangan mikronutrien dalam kalangan kanak-kanak yang kelihatan cukup makan. Perut mereka penuh, tetapi badan tidak mendapat zat yang diperlukan untuk membesar dengan optimum.
+
+Majlis Keselamatan Negara (MKN) pada 15 Disember 2026 turut menyiarkan peringatan tentang pencegahan masalah bantut. Menurut MKN, bantut ialah keadaan apabila pertumbuhan kanak-kanak lebih perlahan daripada yang sepatutnya bagi umur mereka, dan kesannya boleh menjadi kekal jika tidak dirawat.
+
+### Punca kanak-kanak bantut
+
+Menurut MKN, antara punca masalah bantut ialah:
+
+1. Kekurangan protein, vitamin, mineral, kalsium dan vitamin D.
+2. Pengambilan gula dan lemak yang berlebihan.
+3. Penyakit kronik atau masalah hormon.
+4. Faktor genetik.
+5. Tekanan emosi dan persekitaran keluarga yang kurang menyokong.
+
+Pakar dalam laporan Utusan pula menjelaskan bahawa masalah ini turut bersifat struktur, kerana ramai keluarga memilih makanan berdasarkan harga.
+
+### Bukan salah ibu bapa, tetapi ada cara yang murah
+
+Harga barang yang meningkat dan masa yang terhad menyebabkan ramai keluarga bergantung kepada makanan yang mudah disediakan seperti nuget, sosej, mi segera dan minuman manis. Makanan ini mengenyangkan tetapi rendah zat. Berita baiknya, makanan berzat tidak semestinya mahal.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Utamakan makanan padat zat yang mampu milik.** Pakar kesihatan awam UPM dalam laporan Utusan menyarankan telur, daging, ikan, sayur-sayuran hijau dan buah-buahan. Sebiji telur sehari dan ikan tempatan seperti ikan kembung adalah pilihan yang berpatutan.
+2. **Kurangkan gula dan makanan diproses.** Gantikan minuman manis dengan air kosong atau susu, dan hadkan makanan diproses kepada sekali-sekala.
+3. **Beri perhatian kepada 1,000 hari pertama.** Pakar endokrinologi pediatrik dalam laporan Utusan menekankan tempoh dari kehamilan hingga umur dua tahun. Ibu mengandung digalakkan mengambil suplemen zat besi dan asid folik, dan bayi digalakkan menyusu susu ibu secara eksklusif selama enam bulan pertama.
+4. **Pantau tumbesaran secara berkala.** Rekodkan tinggi dan berat anak dalam buku rekod kesihatan dan bawa anak ke klinik mengikut jadual pemeriksaan serta imunisasi. Jika tinggi anak seolah-olah tidak meningkat, rujuk doktor.
+5. **Pastikan tidur yang mencukupi.** MKN menyenaraikan tidur yang cukup dan gaya hidup sihat sebagai sebahagian daripada langkah pencegahan. Ketika cuti sekolah, cuba kekalkan waktu tidur yang konsisten.
+6. **Jaga suasana emosi di rumah.** MKN turut menekankan pengurusan tekanan emosi anak dan sokongan sosial dalam keluarga.
+
+### Contoh menu harian yang mudah dan berpatutan
+
+Tidak perlu menu yang rumit untuk memastikan anak cukup zat. Untuk sarapan, nasi atau roti bersama telur rebus dan segelas susu sudah memadai. Untuk makan tengah hari, nasi bersama ikan goreng atau ikan masak kicap, sayur hijau seperti bayam atau sawi, dan sepotong buah tempatan seperti pisang atau betik. Untuk makan malam, sup ayam bersama sayur-sayuran dan nasi. Snek petang pula boleh digantikan daripada keropok berperisa kepada buah, kacang rebus atau jagung. Perubahan kecil ini, jika diamalkan setiap hari, membantu memastikan anak mendapat protein, vitamin dan mineral yang diperlukan.
+
+### Soalan lazim
+
+**Apakah maksud kanak-kanak bantut?** Bantut ialah keadaan apabila tinggi atau pertumbuhan kanak-kanak lebih perlahan berbanding kanak-kanak lain yang sebaya. Menurut MKN, kesannya boleh menjadi kekal jika tidak dirawat lebih awal.
+
+**Adakah anak yang gemuk atau berisi tidak mungkin bantut?** Tidak semestinya. Pakar menggambarkan masalah ini sebagai kelaparan tersembunyi, iaitu anak kelihatan cukup makan tetapi kekurangan mikronutrien penting.
+
+**Bilakah tempoh paling penting untuk mencegah bantut?** Pakar menyatakan tempoh dari dalam kandungan hingga umur dua tahun adalah paling kritikal, walaupun pemakanan berzat tetap penting sepanjang zaman kanak-kanak.
+
+### Penutup
+
+Anak yang kenyang belum tentu cukup zat. Soalan yang perlu kita tanya bukan sekadar sama ada anak makan banyak, tetapi apa yang ada di dalam pinggan mereka. Dengan pilihan makanan yang bijak, pemantauan tumbesaran yang berkala dan rutin tidur yang baik, kita boleh membantu anak membesar dengan sihat tanpa perlu berbelanja besar.
+
+Sumber: [Utusan Malaysia](https://www.utusan.com.my/berita/2026/02/kadar-bantut-kanak-kanak-meningkat/), [Majlis Keselamatan Negara](https://www.mkn.gov.my/web/ms/2026/12/15/cegah-masalah-bantut-kanak-kanak/)
