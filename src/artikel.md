@@ -4026,3 +4026,176 @@ Tidak perlu menu yang rumit untuk memastikan anak cukup zat. Untuk sarapan, nasi
 Anak yang kenyang belum tentu cukup zat. Soalan yang perlu kita tanya bukan sekadar sama ada anak makan banyak, tetapi apa yang ada di dalam pinggan mereka. Dengan pilihan makanan yang bijak, pemantauan tumbesaran yang berkala dan rutin tidur yang baik, kita boleh membantu anak membesar dengan sihat tanpa perlu berbelanja besar.
 
 Sumber: [Utusan Malaysia](https://www.utusan.com.my/berita/2026/02/kadar-bantut-kanak-kanak-meningkat/), [Majlis Keselamatan Negara](https://www.mkn.gov.my/web/ms/2026/12/15/cegah-masalah-bantut-kanak-kanak/)
+
+## Artikel 68: Mainan Kanak-Kanak Murah Mengandungi Bahan Toksik: Panduan Ibu Bapa Memilih Mainan Selamat
+
+**Meta description:** Ujian di Manila mendapati hampir semua 200 mainan murah mengandungi bahan kimia toksik. Ketahui risikonya dan cara memilih mainan selamat untuk anak.
+
+**Keyword sekunder:** mainan selamat untuk kanak-kanak, plumbum dalam mainan, bateri butang, mainan murah pasar malam, keselamatan bayi
+
+Isu mainan kanak-kanak mengandungi bahan toksik kembali hangat apabila sebuah kumpulan pemantau alam sekitar di Filipina mendedahkan bahawa hampir semua mainan murah yang mereka uji mengandungi bahan kimia berbahaya. Walaupun kajian itu dijalankan di Manila, mainan murah tanpa label yang serupa mudah ditemui di pasar malam, kedai runcit dan platform jualan dalam talian di negara kita. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat isu ini sebagai peringatan penting, terutamanya pada musim cuti sekolah apabila ramai ibu bapa membeli hadiah dan mainan baharu.
+
+### Apa yang ditemui dalam ujian mainan di Manila
+
+Menurut laporan Utusan Malaysia pada 22 Disember 2026, kumpulan pemantau alam sekitar BAN Toxics menguji 200 mainan yang dibeli daripada penjaja dan kedai runcit di Metro Manila. Daripada jumlah itu, 195 mainan atau 97.5 peratus mengandungi sekurang-kurangnya dua daripada tujuh unsur yang diuji, iaitu arsenik, bromin, kadmium, klorin, kromium, plumbum dan merkuri.
+
+Beberapa bacaan adalah sangat tinggi. Laporan itu menyebut kiub teka-teki dengan bacaan plumbum sebanyak 2,600 bahagian per sejuta (ppm), dan sebatang tongkat bintang yang menggunakan bateri butang dengan bacaan kadmium mencecah 100,000 ppm. Lebih 60 peratus sampel ditanda sebagai buatan China, dan harganya murah, antara 20 hingga 150 peso. Kumpulan itu menyatakan sebahagian bahan kimia dikesan pada tahap melebihi piawaian keselamatan dan berpotensi mendatangkan risiko kesihatan serius kepada kanak-kanak.
+
+Ini bukan kali pertama amaran sebegini dikeluarkan. The Star pada November 2026 melaporkan BAN Toxics sudah memberi amaran tentang mainan toksik di pasaran Filipina menjelang musim Krismas. Dalam saringan 200 sampel mainan pada tempoh yang sama tahun sebelumnya, 125 sampel atau 63 peratus didapati mengandungi plumbum.
+
+### Mengapa kanak-kanak kecil paling berisiko
+
+Kumpulan paling berisiko ialah bayi dan kanak-kanak bawah tiga tahun. Pada peringkat umur ini, mereka meneroka dunia dengan memasukkan apa sahaja ke dalam mulut. Mereka menggigit, menjilat dan menghisap mainan, terutamanya ketika tumbuh gigi. Jika cat pada mainan sudah mengelupas atau plastiknya rapuh, peluang bahan kimia itu masuk ke dalam badan menjadi lebih tinggi.
+
+Logam berat seperti plumbum tidak keluar dari badan dengan cepat. Kanak-kanak kecil pula lebih mudah terkesan kerana badan dan otak mereka masih membesar. Oleh sebab kesannya tidak kelihatan serta-merta, ramai ibu bapa tidak menyedari risiko ini sehinggalah ia dibincangkan secara terbuka.
+
+### Langkah praktikal memilih mainan selamat
+
+Berikut adalah langkah yang saya sendiri amalkan sebelum membeli mainan untuk anak-anak:
+
+1. **Semak label dan maklumat pengeluar.** Pilih mainan yang mempunyai nama pengeluar, alamat atau maklumat syarikat, serta amaran umur yang jelas. Jika kotak atau plastik pembungkus kosong tanpa sebarang maklumat, lebih baik jangan beli.
+2. **Gunakan deria bau dan sentuhan.** Mainan yang berbau kimia terlalu kuat wajar dielakkan. Cuba garu sedikit permukaan dengan kuku. Jika cat mudah tanggal, mainan itu tidak sesuai untuk kanak-kanak kecil.
+3. **Berhati-hati dengan mainan berbateri butang.** Selain isu bahan kimia, bateri butang sangat berbahaya jika ditelan. Pastikan penutup ruang bateri perlu dibuka menggunakan skru dan tidak mudah ditanggalkan oleh kanak-kanak.
+4. **Pilih mainan mengikut umur.** Mainan untuk kanak-kanak yang lebih besar mungkin mempunyai komponen kecil yang boleh menyebabkan tercekik. Untuk bayi yang tumbuh gigi, berikan penggigit (teether) yang memang dibuat khusus untuk bayi.
+5. **Periksa mainan lama di rumah.** Mainan yang catnya mengelupas, plastiknya retak atau mempunyai serpihan tajam wajar dibuang. Langkah ini sering dilupakan kerana kita lebih fokus pada mainan baharu.
+6. **Basuh tangan anak selepas bermain.** Amalan mudah ini membantu mengurangkan pendedahan, terutamanya sebelum makan.
+
+### Bukan bermakna semua mainan murah perlu dielakkan
+
+Saya tidak menyarankan ibu bapa berhenti membeli mainan murah sepenuhnya. Kos sara hidup yang tinggi menyebabkan ramai keluarga, termasuk keluarga saya sendiri, memilih mainan yang berpatutan. Apa yang penting ialah memilih dengan lebih teliti. Mainan ringkas seperti blok kayu yang tidak dicat, bola kain atau barang terpakai yang masih elok dan bersih juga boleh menjadi pilihan yang selamat dan menjimatkan.
+
+Kita juga boleh berkongsi maklumat ini dengan datuk, nenek atau saudara-mara yang gemar membelikan hadiah untuk cucu dan anak saudara. Sering kali mainan di rumah datang daripada orang lain, jadi kesedaran perlu dikongsi bersama.
+
+### Soalan lazim
+
+**Adakah mainan toksik hanya dijual di Filipina?** Kajian itu dijalankan di Manila, tetapi mainan murah tanpa label dan tanpa maklumat pengeluar boleh ditemui di banyak tempat. Prinsip memilih mainan yang selamat tetap sama di mana-mana negara.
+
+**Bagaimana saya tahu jika mainan mengandungi plumbum?** Plumbum tidak boleh dikenal pasti dengan mata kasar. Ibu bapa hanya boleh mengurangkan risiko dengan membeli daripada penjual yang memberikan maklumat pengeluar, mengelakkan mainan bercat yang mudah tanggal, dan membuang mainan yang sudah rosak.
+
+**Apakah yang perlu dilakukan jika anak tertelan bateri butang?** Bawa anak ke jabatan kecemasan hospital dengan segera. Jangan tunggu sehingga simptom muncul, kerana bateri butang boleh menyebabkan kecederaan dalaman dalam masa yang singkat.
+
+### Penutup
+
+Mainan sepatutnya menjadi sumber keseronokan dan pembelajaran, bukan risiko kesihatan. Laporan dari Manila mengingatkan kita bahawa harga murah kadang-kadang datang dengan kos yang tidak kelihatan. Dengan beberapa langkah semakan yang mudah sebelum membeli, kita boleh melindungi anak-anak, terutamanya si kecil yang masih suka memasukkan segala benda ke dalam mulut.
+
+Sumber: [Utusan Malaysia](https://www.utusan.com.my/terkini/2026/12/hampir-semua-mainan-kanak-kanak-di-filipina-beracun/), [The Star](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/18/watchdog-warns-of-toxic-toys-in-philippine-markets-ahead-of-christmas-season)
+
+## Artikel 69: Patah Tulang Kanak-Kanak Akibat Jatuh: Tanda Amaran Yang Ibu Bapa Perlu Tahu Ketika Cuti Sekolah
+
+**Meta description:** 77.2 peratus kes patah tulang kanak-kanak berpunca daripada jatuh dan 40.4 peratus berlaku di rumah. Kenali tanda amaran dan bila perlu ke kecemasan.
+
+**Keyword sekunder:** anak jatuh dari katil, tanda keretakan tulang kanak-kanak, kecederaan kepala kanak-kanak, keselamatan rumah, cuti sekolah
+
+Patah tulang kanak-kanak akibat jatuh adalah perkara yang lebih biasa daripada yang kita sangka. Seorang anak melompat di atas katil, terjatuh, menangis sebentar, kemudian kembali bermain seperti biasa. Ibu bapa pun lega. Namun doktor mengingatkan bahawa apa yang kelihatan di luar tidak semestinya menggambarkan keadaan sebenar. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya rasa maklumat ini sangat berguna, terutamanya ketika cuti sekolah apabila anak-anak lebih aktif di rumah.
+
+### Fakta kecederaan patah tulang dalam kalangan kanak-kanak
+
+Menurut laporan Bernama pada 17 Disember 2026, satu kajian tempatan yang dikongsi oleh doktor di Sunway Medical Centre mendapati jatuh menjadi punca 77.2 peratus kes patah tulang kanak-kanak. Sebanyak 40.4 peratus kecederaan berlaku di rumah sendiri, manakala kanak-kanak bersekolah berumur lima hingga 14 tahun mewakili 64.2 peratus kes. Kecederaan pada anggota atas seperti tangan dan lengan adalah yang paling biasa.
+
+Pakar ortopedik pediatrik yang dipetik dalam laporan itu menyatakan kes keretakan tulang dalam kalangan kanak-kanak meningkat semasa cuti sekolah dan juga kerap berlaku pada hujung minggu. Antara punca yang disebut termasuk tersandung, jatuh dari tempat tinggi, kemalangan kenderaan dan kecederaan sukan bagi kanak-kanak berumur sembilan tahun ke atas. Beliau turut memberi contoh aktiviti yang kelihatan tidak berbahaya, seperti melompat di atas katil.
+
+Bagi kanak-kanak bawah dua tahun, risiko kecederaan kepala lebih tinggi kerana saiz kepala mereka besar berbanding badan.
+
+### Benjol dan lebam bukan gambaran penuh
+
+Doktor perubatan kecemasan dalam laporan yang sama menjelaskan bahawa benjol dan lebam mungkin kelihatan di permukaan, tetapi mungkin terdapat keretakan atau kecederaan dalaman. Inilah sebabnya ibu bapa tidak boleh menilai keterukan kecederaan hanya berdasarkan apa yang dilihat.
+
+### Tanda amaran yang memerlukan rawatan kecemasan segera
+
+Menurut doktor yang dipetik Bernama, bawa anak ke jabatan kecemasan dengan segera jika terdapat tanda-tanda berikut:
+
+1. Pengsan, walaupun seketika.
+2. Muntah berulang kali.
+3. Semakin mengantuk atau sukar dikejutkan.
+4. Sawan.
+5. Sakit kepala yang teruk.
+6. Badan lemah atau kebas.
+7. Kesukaran menggerakkan anggota badan.
+
+Nasihat doktor itu mudah: jika anda tidak pasti, terus ke jabatan kecemasan.
+
+### Langkah yang boleh diambil selepas anak terjatuh
+
+1. **Nilai cara anak terjatuh.** Jika anak hanya tersandung biasa, secara umumnya selamat untuk mengangkat dan memindahkannya ke tempat yang lebih selamat. Namun selepas hentakan kuat, seperti jatuh dari tempat tinggi atau kemalangan kenderaan, elakkan menggerakkan anak terlalu banyak dan biarkan paramedik atau pasukan penyelamat menguruskannya.
+2. **Ingat butiran kejadian.** Apabila tiba di hospital, maklumkan kepada kakitangan perubatan sama ada anak jatuh atas kepala, tangan atau kaki, jenis permukaan sama ada keras atau tajam, serta kelajuan atau ketinggian jatuhan.
+3. **Semak pergerakan jari.** Pakar ortopedik menasihatkan ibu bapa meminta anak menggerakkan jari tangan atau jari kaki pada anggota yang cedera. Keupayaan bergerak adalah tanda fungsi saraf masih baik, tetapi ia bukan pengganti pemeriksaan doktor.
+4. **Perhatikan perubahan selepas beberapa hari.** Jika kesakitan bertambah, anak merasa kebas atau tidak mahu menggunakan anggota yang cedera, bawa anak kembali ke hospital.
+5. **Beri masa untuk pulih.** Tulang kanak-kanak cepat sembuh, tetapi tetap memerlukan satu hingga dua bulan untuk bercantum dan mengeras. Sepanjang tempoh itu, elakkan sukan lasak dan aktiviti berisiko jatuh.
+
+### Langkah pencegahan di rumah
+
+Berdasarkan pengalaman saya sendiri, beberapa perubahan kecil di rumah boleh mengurangkan risiko. Tetapkan peraturan bahawa katil bukan tempat untuk melompat. Pasang pagar keselamatan di tangga jika ada anak kecil. Jangan letakkan kerusi, meja atau kotak berhampiran tingkap dan balkoni kerana kanak-kanak suka memanjat. Pastikan lantai tidak licin dan permainan berisiko seperti basikal atau skuter disertai topi keledar.
+
+Ketika cuti sekolah, ramai anak dijaga oleh datuk, nenek atau penjaga lain. Kongsikan tanda amaran di atas dengan mereka supaya semua orang tahu tindakan yang perlu diambil.
+
+### Soalan lazim
+
+**Adakah anak yang tidak menangis selepas jatuh pasti tidak cedera?** Tidak semestinya. Doktor menjelaskan bahawa kecederaan dalaman atau keretakan mungkin tidak kelihatan dari luar, jadi perhatikan tanda amaran dan perubahan tingkah laku anak.
+
+**Berapa lama masa yang diperlukan untuk tulang kanak-kanak sembuh?** Menurut pakar ortopedik pediatrik, keretakan tulang memerlukan masa satu hingga dua bulan untuk bercantum semula dan mengeras.
+
+**Mengapa kes patah tulang meningkat ketika cuti sekolah?** Kanak-kanak lebih banyak bermain dan bergerak aktif ketika cuti sekolah dan hujung minggu, dan pakar menyatakan kes keretakan meningkat pada tempoh tersebut.
+
+### Penutup
+
+Jatuh adalah sebahagian daripada proses membesar, dan kita tidak mungkin menghalang anak daripada bermain. Namun dengan mengetahui tanda amaran dan langkah yang betul, kita boleh bertindak dengan cepat apabila perlu. Ingat pesanan doktor: jika anda tidak pasti, lebih baik ke jabatan kecemasan daripada menunggu.
+
+Sumber: [Bernama](https://www.bernama.com/bm/am/news.php?id=2649226), [Bernama (English)](https://www.bernama.com/en/general/news.php?id=2649225)
+
+## Artikel 70: Kerja Rumah Mengikut Umur Anak: Panduan Melatih Tanggungjawab Sejak Kecil
+
+**Meta description:** Kanak-kanak lima tahun sudah boleh mengemas katil dan menyusun meja makan. Panduan kerja rumah mengikut umur anak dan cara menggalakkannya tanpa membebel.
+
+**Keyword sekunder:** kerja rumah untuk kanak-kanak, tanggungjawab anak, kemahiran hidup anak, aktiviti cuti sekolah, didikan anak
+
+Kerja rumah mengikut umur anak adalah antara cara paling mudah untuk melatih tanggungjawab sejak kecil. Namun dalam banyak rumah, ibu bapa masih melakukan hampir semua kerja kerana lebih cepat dan lebih kemas. Saya sendiri pernah begitu. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya mula sedar bahawa soalan yang patut kita tanya bukan sama ada anak boleh melakukannya, tetapi sama ada kita memberi mereka peluang untuk mencuba.
+
+### Apa kata pakar tentang kerja rumah untuk kanak-kanak
+
+Persatuan Pakar Pediatrik Amerika (American Academy of Pediatrics, AAP) melalui laman HealthyChildren.org menyatakan bahawa membantu menguruskan rumah dapat meningkatkan keyakinan diri kanak-kanak. Menurut AAP, kebanyakan kanak-kanak prasekolah sudah boleh mula membantu, dan kanak-kanak berumur lima hingga tujuh tahun boleh mengemas katil, menyusun meja makan, menyimpan mainan dan mengisi bekas makanan haiwan peliharaan.
+
+Akademi Psikiatri Kanak-Kanak dan Remaja Amerika (AACAP) pula menyatakan bahawa kajian menunjukkan terdapat manfaat memasukkan kerja rumah dalam rutin kanak-kanak seawal umur tiga tahun. Antara manfaatnya ialah kemahiran mengurus masa, kemahiran mengatur, rasa tanggungjawab dan keupayaan mengimbangi kerja dengan bermain.
+
+### Senarai kerja rumah mengikut umur
+
+Berikut adalah ringkasan berdasarkan panduan AACAP dan AAP, yang saya sesuaikan dengan suasana rumah di Malaysia:
+
+1. **Umur 2 hingga 3 tahun:** Menyimpan mainan ke dalam bekas dan memakai baju dengan bantuan.
+2. **Umur 4 hingga 5 tahun:** Memberi makan haiwan peliharaan seperti kucing, mengemas katil dan mengangkat pinggan selepas makan.
+3. **Umur 6 hingga 7 tahun:** Mengelap meja, menyimpan pakaian yang sudah dilipat dan menyapu lantai.
+4. **Umur 7 hingga 9 tahun:** Membantu memasak dan menyediakan bekal sendiri dengan pengawasan.
+5. **Umur 10 hingga 11 tahun:** Menukar cadar, membersihkan dapur atau bilik air dan membantu kerja di halaman rumah.
+6. **Umur 12 tahun ke atas:** Mencuci kereta dan membantu menjaga adik-adik.
+
+Senarai ini hanyalah panduan. Setiap anak berbeza, jadi ibu bapa perlu menilai keupayaan dan keselamatan anak masing-masing, terutamanya bagi tugasan yang melibatkan dapur, bahan pencuci atau peralatan tajam.
+
+### Cara menggalakkan anak tanpa membebel
+
+1. **Puji usaha, bukan hasil.** AAP menasihatkan ibu bapa memuji usaha anak dalam setiap tugasan, bukan hasilnya. Jika katil yang dikemas masih senget, hargai usaha itu dahulu.
+2. **Elakkan membebel dan memarahi.** AAP turut menyatakan bahawa membebel atau memarahi anak bukan kaedah yang berkesan. Nada yang tenang dan arahan yang jelas lebih mudah diterima.
+3. **Bina rutin yang konsisten.** AACAP menekankan jangkaan yang jelas, rutin dan konsistensi. Contohnya, setiap kali selepas makan, semua ahli keluarga mengangkat pinggan sendiri. Lama-kelamaan ia menjadi kebiasaan tanpa perlu disuruh.
+4. **Gunakan carta atau sistem bintang.** Kedua-dua sumber mencadangkan carta kerja atau sistem ganjaran ringkas, seperti pelekat bintang, untuk membantu anak melihat kemajuan mereka.
+5. **Jadi contoh.** Anak belajar dengan memerhati. Jika mereka melihat ibu dan bapa sama-sama membuat kerja rumah, mereka lebih mudah menerima bahawa ini tanggungjawab bersama.
+6. **Adakan perbincangan keluarga.** AAP mencadangkan perjumpaan keluarga untuk membahagikan tugasan. Beri anak pilihan antara dua atau tiga tugasan supaya mereka rasa dihargai.
+
+### Mengapa cuti sekolah masa terbaik untuk bermula
+
+Cuti sekolah memberi ruang masa yang lebih longgar. Pagi tidak perlu tergesa-gesa ke sekolah, jadi anak boleh belajar dengan perlahan tanpa tekanan. Mulakan dengan satu atau dua tugasan ringkas, kemudian tambah secara berperingkat. Apabila sesi persekolahan bermula semula, rutin ini sudah menjadi sebahagian daripada kehidupan harian mereka.
+
+AACAP juga mengingatkan bahawa ibu bapa mungkin rasa lebih cepat jika melakukan kerja itu sendiri, tetapi pendekatan itu kurang bermanfaat dalam jangka panjang. Saya setuju sepenuhnya. Kemahiran hidup yang dipelajari di rumah akan dibawa oleh anak hingga dewasa.
+
+Di rumah saya, kami mulakan dengan perkara paling asas. Anak yang kecil bertanggungjawab menyimpan mainan sebelum tidur, manakala yang lebih besar membantu melipat kain dan menyusun kasut di rak. Pada minggu pertama, hasilnya jauh daripada sempurna dan kadang-kadang saya terpaksa menahan diri daripada membetulkannya semula di hadapan mereka. Namun selepas beberapa minggu, mereka mula melakukannya tanpa diingatkan, malah ada kalanya berlumba siapa yang siap dahulu.
+
+### Soalan lazim
+
+**Pada umur berapa anak boleh mula membuat kerja rumah?** Menurut AACAP, kajian menunjukkan manfaat kerja rumah boleh bermula seawal umur tiga tahun, dengan tugasan ringkas seperti menyimpan mainan.
+
+**Perlukah saya membayar anak untuk membuat kerja rumah?** AAP menyenaraikan ganjaran seperti wang saku sebagai satu pilihan, bukan kewajipan. Ramai ibu bapa memilih pujian, pelekat bintang atau masa bermain tambahan sebagai ganjaran.
+
+**Bagaimana jika anak enggan membuat kerja rumah?** Kekal konsisten dan elakkan membebel. Pilih pertempuran anda, beri pilihan tugasan dan puji setiap usaha kecil supaya anak rasa dihargai.
+
+### Penutup
+
+Melatih anak membuat kerja rumah bukan tentang meringankan beban ibu bapa semata-mata. Ia tentang membina anak yang yakin, bertanggungjawab dan berdikari. Mulakan dengan langkah kecil, terima hasil yang belum sempurna, dan beri mereka peluang. Anak kita mungkin lebih mampu daripada yang kita sangka.
+
+Sumber: [HealthyChildren.org (AAP)](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Chores-and-Responsibility.aspx), [AACAP](https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Chores_and_Children-125.aspx)
