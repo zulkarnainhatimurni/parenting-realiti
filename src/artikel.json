@@ -482,6 +482,27 @@
       "topic": "Pendidikan",
       "short": "Kerja rumah ikut umur anak",
       "publish_at": "2026-12-23T20:34:00+08:00"
+    },
+    {
+      "slug": "membaca-buku-bersama-anak-sejak-bayi-rutin-sebelum-tidur",
+      "date": "2026-12-24",
+      "topic": "Pendidikan",
+      "short": "Baca buku bersama anak",
+      "publish_at": "2026-12-24T12:36:00+08:00"
+    },
+    {
+      "slug": "cubaan-culik-kanak-kanak-ajar-anak-orang-asing-minta-tolong",
+      "date": "2026-12-24",
+      "topic": "Keselamatan",
+      "short": "Orang asing minta tolong",
+      "publish_at": "2026-12-24T16:40:00+08:00"
+    },
+    {
+      "slug": "denggi-kanak-kanak-fasa-kritikal-tanda-bahaya",
+      "date": "2026-12-24",
+      "topic": "Makanan & kesihatan",
+      "short": "Fasa kritikal denggi anak",
+      "publish_at": "2026-12-24T20:34:00+08:00"
     }
   ]
 }

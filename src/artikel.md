@@ -4199,3 +4199,171 @@ Di rumah saya, kami mulakan dengan perkara paling asas. Anak yang kecil bertangg
 Melatih anak membuat kerja rumah bukan tentang meringankan beban ibu bapa semata-mata. Ia tentang membina anak yang yakin, bertanggungjawab dan berdikari. Mulakan dengan langkah kecil, terima hasil yang belum sempurna, dan beri mereka peluang. Anak kita mungkin lebih mampu daripada yang kita sangka.
 
 Sumber: [HealthyChildren.org (AAP)](https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Chores-and-Responsibility.aspx), [AACAP](https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Chores_and_Children-125.aspx)
+
+## Artikel 71: Membaca Buku Bersama Anak Sejak Bayi: Faedah Besar Rutin 10 Minit Sebelum Tidur
+
+**Meta description:** AAP menggalakkan ibu bapa membaca buku bersama anak sejak lahir. Faedahnya jauh melebihi kemahiran membaca. Ini cara memulakan rutin di rumah.
+
+**Keyword sekunder:** membaca bersama anak, rutin sebelum tidur, literasi awal kanak-kanak, buku untuk bayi, persediaan sekolah
+
+Membaca buku bersama anak sejak bayi sering dianggap sebagai cara untuk menjadikan anak cepat pandai membaca. Saya sendiri dahulu berfikiran begitu. Anak saya yang berumur dua tahun akan membawa buku yang sama setiap malam dan meminta saya membacanya lima kali berturut-turut, sehingga saya sendiri hafal setiap ayatnya. Namun selepas membaca cadangan terkini pakar pediatrik, saya sedar bahawa faedah paling besar rutin ini bukan tentang kemahiran membaca semata-mata. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya ingin berkongsi apa yang saya pelajari dan bagaimana kami mengamalkannya di rumah.
+
+### Apa kata pakar tentang membaca bersama anak
+
+Persatuan Pakar Pediatrik Amerika (American Academy of Pediatrics, AAP) telah mengemas kini kenyataan polisi mereka tentang promosi literasi, kali pertama sejak tahun 2014. Dalam kenyataan itu, AAP menggalakkan ibu bapa membaca bersama anak bermula sejak lahir dan meneruskannya sekurang-kurangnya sehingga anak berada di peringkat tadika.
+
+Menurut AAP, membaca bersama bukan sekadar aktiviti pembelajaran. Ia disifatkan sebagai amalan keibubapaan positif yang membina hubungan yang penyayang antara ibu bapa dan anak, merangsang perkembangan otak, serta menyokong perkembangan sosial, emosi, kognitif dan bahasa. Semua ini menjadi asas kepada kesediaan anak untuk ke sekolah dan memberi manfaat sepanjang hayat.
+
+Penulis utama kenyataan tersebut, Dr. Perri Klass, menyarankan ibu bapa menjadikan buku sebagai sebahagian daripada rutin waktu tidur. Menurut beliau, amalan ini mengukuhkan ikatan keluarga dan membina otak anak yang sedang berkembang.
+
+### Buku fizikal berbanding skrin
+
+AAP turut menyokong penggunaan skrin yang terhad pada awal usia kanak-kanak dan memberi penekanan kepada buku bercetak. Dr. Dipesh Navsaria, salah seorang penulis laporan teknikal yang menyertai kenyataan itu, menyatakan bahawa buku bercetak yang berkualiti, penuh dengan gambar berwarna dan bahasa yang kaya, adalah pilihan terbaik.
+
+Sebabnya mudah. Apabila anak menggunakan tablet atau peranti, pengalaman itu biasanya pasif atau dilakukan bersendirian. Sebaliknya, apabila ibu bapa memangku anak, menunjuk gambar, membuat suara watak dan menjawab soalan anak, berlaku interaksi dua hala yang sangat diperlukan oleh otak kanak-kanak. AAP juga menyatakan bahawa jika ibu bapa menggunakan buku digital atau buku audio, mereka perlu menambah interaksi yang sama.
+
+### Langkah memulakan rutin membaca di rumah
+
+1. **Tetapkan masa yang sama setiap hari.** Bagi keluarga kami, masa terbaik ialah sepuluh minit sebelum tidur. Telefon diletakkan jauh supaya perhatian sepenuhnya kepada anak.
+2. **Biarkan anak memilih buku.** Walaupun buku yang sama sudah dibaca dua puluh kali, ulangan sebenarnya membantu anak memahami cerita dan perkataan baharu.
+3. **Tidak perlu membaca ikut ayat.** Tunjuk gambar, tanya soalan seperti "Ini apa?" atau "Kenapa kucing itu sedih?", dan biarkan anak menyambung cerita mengikut imaginasinya.
+4. **Mulakan walaupun anak masih bayi.** Bayi mungkin belum faham cerita, tetapi mendengar suara ibu bapa dan melihat gambar berwarna sudah memberi rangsangan yang baik.
+5. **Gunakan perpustakaan awam.** Buku tidak semestinya mahal. Kebanyakan perpustakaan awam mempunyai bahagian kanak-kanak yang membolehkan ibu bapa meminjam buku pelbagai bahasa.
+6. **Bergilir-gilir apabila anak sudah bersekolah.** Malam ini ayah membaca, malam esok anak pula membaca kepada ayah. Anak darjah satu yang baru belajar mengeja akan rasa bangga apabila ibu bapa mendengar dengan penuh perhatian.
+
+### Mengapa konsistensi lebih penting daripada tempoh
+
+AAP tidak menetapkan tempoh tertentu untuk sesi membaca. Pada pandangan saya, rutin yang ringkas tetapi konsisten lebih mudah dikekalkan berbanding sesi yang panjang tetapi jarang. Sepuluh minit setiap malam lebih realistik untuk keluarga yang sibuk, terutamanya bagi ibu bapa yang bekerja dan pulang lewat.
+
+Di rumah saya, sesi membaca menjadi masa paling tenang dalam sehari. Anak-anak yang tadinya aktif mula perlahan, dan kadang-kadang perbualan selepas buku ditutup lebih bermakna daripada cerita itu sendiri. Ada malam anak bertanya tentang perkara yang berlaku di sekolah, ada malam dia bercerita tentang kawan-kawannya. Ruang inilah yang sukar diperoleh pada waktu lain.
+
+Cuti sekolah adalah masa yang sesuai untuk memulakan rutin ini. Jadual yang lebih longgar memberi peluang kepada ibu bapa dan anak untuk membiasakan diri. Apabila sesi persekolahan bermula, rutin ini sudah sedia ada dan boleh membantu anak tidur pada waktu yang lebih teratur.
+
+### Soalan lazim
+
+**Pada umur berapa saya patut mula membaca kepada anak?** AAP menggalakkan ibu bapa membaca bersama anak sejak lahir dan meneruskannya sekurang-kurangnya sehingga peringkat tadika, malah lebih lama jika anak masih seronok.
+
+**Adakah buku digital sama baik dengan buku bercetak?** Menurut AAP, peranti biasanya memberi pengalaman yang pasif. Buku bercetak lebih digalakkan, dan jika menggunakan buku digital, ibu bapa perlu berinteraksi dan berbual bersama anak.
+
+**Bagaimana jika anak tidak mahu duduk diam ketika saya membaca?** Itu perkara biasa, terutamanya bagi kanak-kanak kecil. Pendekkan sesi, biarkan anak memegang dan membelek buku, dan fokus pada gambar. Lama-kelamaan tempoh tumpuan anak akan bertambah.
+
+### Penutup
+
+Membaca bersama anak bukan sekadar persediaan akademik. Ia adalah masa untuk membina hubungan, merangsang otak dan memberi anak rasa selamat bersama ibu bapa. Tidak perlu buku mahal atau masa yang panjang. Sepuluh minit setiap malam, dengan telefon diletakkan jauh, sudah cukup untuk memulakan sesuatu yang anak akan ingat sepanjang hayat.
+
+Sumber: [American Academy of Pediatrics](https://aap.org/en/news-room/news-releases/aap/2024/american-academy-of-pediatrics-promotes-shared-reading-starting-in-infancy-as-a-positive-parenting-practice-with-lifelong-benefits), [HealthyChildren.org (AAP)](https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx)
+
+## Artikel 72: Cubaan Culik Remaja di Hospital Ipoh: Ajar Anak Cara Bertindak Apabila Orang Asing Minta Tolong
+
+**Meta description:** Remaja 13 tahun hampir dilarikan di sebuah hospital di Ipoh selepas suspek berpura-pura minta tolong. Ini cara mengajar anak bertindak dengan selamat.
+
+**Keyword sekunder:** keselamatan kanak-kanak, orang asing, cubaan culik, keselamatan di tempat awam, tips ibu bapa
+
+Cubaan culik remaja di sebuah hospital di Ipoh minggu lalu mengingatkan saya bahawa ajaran keselamatan yang kita berikan kepada anak perlu dikemas kini. Selama ini kita mengajar anak supaya tidak mengikut orang asing yang menawarkan gula-gula. Namun dalam kes ini, suspek tidak menawarkan apa-apa. Dia meminta tolong. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat kes ini sebagai peluang untuk mengajar anak-anak satu kemahiran penting yang mungkin belum pernah kita sentuh.
+
+### Apa yang berlaku di hospital di Ipoh
+
+Menurut kenyataan polis yang dilaporkan oleh The Star, Malay Mail dan Berita RTM, kejadian berlaku pada 17 Disember 2026 di sebuah hospital awam di Ipoh. Seorang remaja perempuan berumur 13 tahun berada di hospital bersama ibunya untuk rawatan susulan.
+
+Polis memaklumkan bahawa suspek, seorang lelaki tempatan berumur 20 tahun, dipercayai memperdaya mangsa dengan meminta pertolongan sebelum cuba membawanya ke sebuah kereta. Mangsa yang merasakan sesuatu tidak kena cuba menarik diri dan berjaya melepaskan diri, lalu mendapatkan bantuan pengawal keselamatan hospital. Suspek kemudian ditahan oleh polis dengan bantuan pengawal keselamatan, dan kes disiasat di bawah Kanun Keseksaan atas cubaan menculik.
+
+Dalam laporan susulan media minggu ini, pengawal-pengawal keselamatan yang terlibat berkongsi detik mereka mengejar suspek tanpa memikirkan bahaya kepada diri sendiri. Tindakan pantas mereka dan keberanian remaja itu sendiri adalah sebab utama kes ini berakhir dengan selamat.
+
+### Mengapa taktik "minta tolong" berbahaya
+
+Kita mendidik anak supaya baik hati dan suka membantu orang. Itu nilai yang betul. Namun nilai inilah yang boleh dieksploitasi oleh individu yang berniat jahat. Anak yang berumur sepuluh tahun ke atas, yang mula diberi kebebasan untuk bergerak sendiri ke tandas, kedai atau kaunter, lebih terdedah kerana ibu bapa sudah mula melepaskan mereka seketika.
+
+Kes ini juga menunjukkan bahawa tempat yang ramai orang seperti hospital, klinik atau pusat beli-belah tidak semestinya menjamin keselamatan. Dalam kes ini, ibu remaja itu turut berada di hospital. Ia boleh berlaku kepada sesiapa sahaja dalam sekelip mata, dan tanggungjawab sepenuhnya terletak pada pelaku, bukan pada mangsa atau keluarganya.
+
+### Langkah mengajar anak bertindak dengan selamat
+
+1. **Ajar satu prinsip mudah.** Orang dewasa yang benar-benar memerlukan bantuan akan meminta tolong daripada orang dewasa lain, bukan daripada kanak-kanak. Ulang prinsip ini sehingga anak faham.
+2. **Beri anak ayat yang sedia untuk digunakan.** Jika ada orang dewasa yang tidak dikenali meminta anak menunjuk jalan, mengangkat barang atau mengikutnya ke kereta, ajar anak menjawab, "Saya panggil mak saya sekejap," kemudian terus pergi kepada ibu bapa atau pengawal.
+3. **Kenal pasti "orang selamat" di tempat awam.** Tunjukkan kepada anak siapa yang boleh dirujuk, seperti pengawal keselamatan, petugas kaunter, jururawat atau ibu yang membawa anak kecil. Remaja di Ipoh selamat kerana dia segera mencari pengawal.
+4. **Beri kebenaran untuk tidak bersopan.** Beritahu anak bahawa jika dia rasa tidak sedap hati, dia boleh menarik tangan, menjerit dan lari. Itu bukan biadap. Keselamatan diri lebih penting daripada menjaga perasaan orang yang tidak dikenali.
+5. **Tetapkan peraturan memaklumkan.** Sebelum ke tandas atau kedai berhampiran, anak mesti memberitahu ibu bapa terlebih dahulu.
+6. **Tetapkan tempat bertemu.** Setiap kali ke tempat awam yang besar, pilih satu titik pertemuan yang jelas sekiranya terpisah.
+7. **Latih melalui main peranan.** Kanak-kanak belajar lebih baik melalui latihan. Lakonkan situasi di rumah dan biarkan anak mempraktikkan jawapan mereka.
+
+### Bercakap dengan anak tanpa menakutkan
+
+Perbincangan tentang keselamatan tidak perlu menakutkan. Gunakan nada tenang dan fokus kepada apa yang anak boleh lakukan, bukan kepada perkara yang menakutkan. Di rumah saya, kami jadikannya permainan soal jawab ringkas semasa makan malam. Saya beri satu situasi dan anak-anak berlumba memberi jawapan yang paling selamat. Cara ini membuatkan mereka lebih yakin dan tidak cemas.
+
+### Soalan lazim
+
+**Pada umur berapa anak patut diajar tentang orang asing?** Seawal anak mula faham arahan mudah, iaitu sekitar umur prasekolah. Untuk anak yang lebih besar, tambah situasi yang lebih kompleks seperti permintaan tolong dan tawaran tumpang.
+
+**Bagaimana jika anak takut untuk menjerit atau melawan?** Latih melalui main peranan di rumah. Semakin kerap anak berlatih, semakin mudah dia bertindak secara spontan apabila berdepan situasi sebenar.
+
+**Patutkah saya melarang anak membantu orang langsung?** Tidak. Ajar anak bahawa membantu itu baik, tetapi cara yang selamat ialah memanggil orang dewasa yang dikenali untuk membantu, bukan pergi bersendirian dengan orang yang tidak dikenali.
+
+### Penutup
+
+Kita bersyukur remaja di Ipoh selamat dan menghargai keberanian pengawal keselamatan yang bertindak pantas. Kes ini menjadi pengajaran bahawa ajaran keselamatan anak perlu mengikut perubahan taktik penjahat. Ajar anak satu prinsip, beri mereka ayat yang sedia digunakan, dan latih mereka dengan tenang. Persediaan kecil ini mungkin menjadi penyelamat pada saat yang paling genting.
+
+Sumber: [The Star](https://www.thestar.com.my/news/nation/2026/12/17/ipoh-cops-nab-man-for-trying-to-kidnap-13-year-old-girl), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/18/police-lured-with-request-for-help-girl-13-escapes-alleged-abduction-at-ipoh-hospital/247624), [Berita RTM](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/lelaki-cuba-larikan-remaja-perempuan-di-hospital-ipoh-ditahan/)
+
+## Artikel 73: Denggi Kanak-Kanak: Fasa Kritikal Selepas Demam Turun dan Tanda Bahaya Yang Ibu Bapa Perlu Tahu
+
+**Meta description:** Kes denggi di Malaysia naik 80 peratus tahun ini dengan 84 kematian. Fahami fasa kritikal denggi kanak-kanak dan tanda bahaya sebelum sekolah dibuka.
+
+**Keyword sekunder:** fasa kritikal denggi, tanda bahaya denggi, demam denggi anak, cegah nyamuk aedes, kesihatan kanak-kanak
+
+Denggi kanak-kanak sering disalah faham oleh ibu bapa. Ramai yang lega apabila demam anak turun selepas tiga hari dan anak kembali aktif bermain. Hakikatnya, dalam kes denggi, saat demam mula turun boleh menjadi tempoh yang paling berbahaya. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat ramai keluarga yang tidak mengetahui perkara ini, sedangkan kes denggi tahun ini meningkat dengan ketara.
+
+### Situasi denggi di Malaysia tahun ini
+
+Menurut laporan Berita RTM bertarikh 14 Disember 2026, Timbalan Menteri Kesihatan memaklumkan di Dewan Rakyat bahawa sebanyak 92,562 kes denggi direkodkan di seluruh negara sejak awal tahun, iaitu peningkatan kira-kira 80 peratus berbanding tempoh yang sama tahun lalu. Sebanyak 84 kematian direkodkan, berbanding 49 kematian dalam tempoh yang sama tahun sebelumnya.
+
+Kementerian Kesihatan Malaysia (KKM) turut memaklumkan terdapat 853 wabak aktif, termasuk 72 lokaliti hotspot. Data iDengue KKM yang dipaparkan semula oleh laman Outbreak.my sehingga 21 Disember 2026 menunjukkan jumlah kes terus meningkat dengan 84 kematian.
+
+Dengan sesi persekolahan baharu bakal bermula bulan depan, ibu bapa perlu lebih peka kerana kanak-kanak menghabiskan banyak masa di kawasan sekolah dan taman permainan yang berpotensi menjadi tempat pembiakan nyamuk Aedes.
+
+### Memahami fasa kritikal denggi
+
+Jangkitan denggi biasanya melalui tiga fasa: fasa demam, fasa kritikal dan fasa pemulihan. Fasa kritikal lazimnya berlaku apabila demam mula turun, sekitar hari ketiga hingga ketujuh selepas demam bermula.
+
+Dalam fasa ini, boleh berlaku kebocoran plasma, iaitu cecair daripada saluran darah meresap keluar ke tisu badan. Darah menjadi lebih pekat dan tekanan darah boleh jatuh. Yang merisaukan, anak mungkin kelihatan lebih baik kerana demamnya sudah turun, sedangkan badannya sedang bertarung. Inilah sebabnya ramai ibu bapa terlepas pandang dan lambat mendapatkan rawatan.
+
+### Tanda bahaya yang perlu segera ke hospital
+
+Jika anak demam atau baru sahaja kebah daripada demam, perhatikan tanda-tanda berikut:
+
+1. Sakit perut yang teruk atau berterusan.
+2. Muntah yang tidak berhenti.
+3. Pendarahan seperti gusi atau hidung berdarah.
+4. Lemah yang luar biasa, mengantuk berlebihan atau sukar dikejutkan.
+5. Tangan dan kaki terasa sejuk.
+6. Kurang kencing atau tidak kencing dalam tempoh yang lama.
+
+Jika terdapat walaupun satu tanda, jangan tunggu hingga keesokan hari. Bawa anak ke hospital dengan segera.
+
+### Penjagaan anak yang demam di rumah
+
+1. **Elakkan ubat tahan sakit jenis ibuprofen dan aspirin** sebelum doktor mengesahkan bahawa anak tidak dijangkiti denggi, kerana ubat ini boleh meningkatkan risiko pendarahan. Berikan paracetamol mengikut dos yang ditetapkan oleh doktor atau label ubat.
+2. **Pastikan anak cukup minum.** Berikan air kosong, susu, jus buah atau sup secara berkala.
+3. **Pantau kekerapan anak kencing.** Ini antara petunjuk mudah sama ada anak cukup cecair.
+4. **Dapatkan pemeriksaan doktor** jika demam berlarutan lebih dua hari, terutamanya jika terdapat kes denggi di kawasan kediaman atau sekolah.
+
+### Langkah mencegah denggi di rumah dan sekolah
+
+1. **Luangkan sepuluh minit seminggu untuk memeriksa takungan air.** Periksa pasu bunga, bekas makanan terpakai, tayar lama, dulang peti sejuk dan talang bumbung. Buang atau terbalikkan bekas yang boleh menakung air.
+2. **Gunakan losyen penghalau nyamuk.** Nyamuk Aedes paling aktif pada waktu pagi dan lewat petang, bukan hanya pada waktu malam.
+3. **Pakaikan anak baju lengan panjang** ketika bermain di kawasan berisiko seperti taman atau kawasan semak.
+4. **Bekerjasama dengan jiran.** Satu rumah yang mempunyai takungan air boleh menjejaskan seluruh taman perumahan.
+
+Di rumah kami, saya jadikan pemeriksaan takungan air sebagai aktiviti keluarga setiap hujung minggu. Anak-anak bertugas mencari bekas yang bertakung, dan mereka seronok seperti bermain permainan mencari harta karun.
+
+### Soalan lazim
+
+**Bilakah fasa paling berbahaya dalam jangkitan denggi?** Fasa kritikal lazimnya berlaku apabila demam mula turun, sekitar hari ketiga hingga ketujuh. Anak perlu dipantau rapi dalam tempoh ini walaupun kelihatan lebih sihat.
+
+**Bolehkah saya memberi ibuprofen kepada anak yang demam?** Elakkan ibuprofen dan aspirin sehingga doktor mengesahkan anak tidak dijangkiti denggi. Paracetamol mengikut dos yang betul lebih selamat.
+
+**Adakah vaksin denggi tersedia untuk kanak-kanak?** Menurut KKM, vaksin denggi belum dimasukkan dalam Program Imunisasi Kebangsaan dan masih dalam penilaian, tetapi boleh didapati di fasiliti kesihatan swasta. Bincang dengan doktor untuk mengetahui kesesuaiannya.
+
+### Penutup
+
+Denggi bukan sekadar demam biasa. Dengan peningkatan kes yang ketara tahun ini, ibu bapa perlu memahami fasa kritikal dan mengenali tanda bahaya. Pantau anak dengan teliti terutamanya apabila demam mula turun, dan jangan teragak-agak ke hospital jika ada tanda yang membimbangkan. Pada masa yang sama, mulakan pencegahan di rumah sendiri supaya anak-anak dapat memulakan sesi persekolahan baharu dengan sihat.
+
+Sumber: [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kes-denggi-meningkat-80-peratus-tahun-ini-84-kematian-direkod/), [Outbreak.my (data iDengue KKM)](https://www.outbreak.my/)
