@@ -4367,3 +4367,178 @@ Di rumah kami, saya jadikan pemeriksaan takungan air sebagai aktiviti keluarga s
 Denggi bukan sekadar demam biasa. Dengan peningkatan kes yang ketara tahun ini, ibu bapa perlu memahami fasa kritikal dan mengenali tanda bahaya. Pantau anak dengan teliti terutamanya apabila demam mula turun, dan jangan teragak-agak ke hospital jika ada tanda yang membimbangkan. Pada masa yang sama, mulakan pencegahan di rumah sendiri supaya anak-anak dapat memulakan sesi persekolahan baharu dengan sihat.
 
 Sumber: [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/kes-denggi-meningkat-80-peratus-tahun-ini-84-kematian-direkod/), [Outbreak.my (data iDengue KKM)](https://www.outbreak.my/)
+
+## Artikel 74: Varian Perijove dan Balik Kampung Cuti Akhir Tahun: Cara Lindungi Datuk Nenek Apabila Anak Selesema
+
+**Meta description:** KKM sahkan satu kes varian Perijove berisiko rendah. Ketahui cara melindungi datuk nenek dan ibu mengandung apabila anak selesema ketika balik kampung.
+
+**Keyword sekunder:** varian Perijove, PJ.2.1 Malaysia, anak selesema balik kampung, lindungi warga emas, rubela ibu mengandung
+
+Varian Perijove menjadi perbualan ramai ibu bapa sejak Kementerian Kesihatan Malaysia (KKM) mengesahkan kes pertamanya di negara ini. Pada masa yang sama, ramai keluarga sedang bersiap untuk balik kampung sempena cuti akhir tahun. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya faham situasi biasa ini: anak sedang selesema dan batuk sedikit, tetapi rancangan untuk menziarahi datuk dan nenek sudah lama dibuat. Artikel ini bukan untuk menakutkan sesiapa, tetapi untuk membantu kita membuat keputusan yang lebih bijak demi ahli keluarga yang paling mudah terjejas.
+
+### Apa yang KKM sahkan tentang varian Perijove
+
+Menurut laporan The Star bertarikh 14 Disember 2026 dan Buletin TV3 bertarikh 13 Disember 2026, Menteri Kesihatan Datuk Seri Dr Dzulkefly Ahmad memaklumkan bahawa hanya satu kes subvarian COVID-19 PJ.2.1, atau dikenali sebagai Perijove, dikesan di Malaysia setakat Minggu Epidemiologi ke-44. Subvarian ini merupakan sublineage Omicron JN.1, dan menurut beliau, Pertubuhan Kesihatan Sedunia (WHO) menilai risikonya sebagai rendah. Tiada bukti bahawa varian ini menyebabkan simptom yang lebih teruk berbanding varian terdahulu.
+
+Kerajaan tidak mengenakan sekatan perjalanan atau saringan tambahan. Namun, nasihat KKM tetap jelas: orang ramai perlu kekal berwaspada, memakai pelitup muka dan mendapatkan rawatan jika bergejala, terutamanya mereka dalam kumpulan berisiko tinggi.
+
+Dalam kenyataan yang sama, KKM turut memaklumkan 59 kes rubela di sebuah institusi pengajian tinggi di Selangor setakat 10 Disember 2026. Wanita hamil yang mempunyai kontak rapat dengan pesakit diminta menjalani pemeriksaan segera walaupun tiada gejala, kerana rubela boleh membahayakan janin.
+
+### Siapa yang paling berisiko dalam keluarga kita
+
+Kanak-kanak biasanya pulih daripada selesema dalam beberapa hari. Namun, jangkitan pernafasan yang ringan pada anak boleh menjadi lebih serius apabila berjangkit kepada:
+
+1. **Datuk dan nenek**, terutamanya yang mempunyai penyakit kronik seperti kencing manis, darah tinggi atau sakit jantung.
+2. **Ibu mengandung** dalam keluarga, yang perlu lebih berhati-hati dengan jangkitan seperti rubela.
+3. **Bayi kecil** yang sistem imunnya belum matang sepenuhnya.
+
+Inilah sebabnya keputusan kecil sebelum bertolak balik kampung sangat penting.
+
+### Langkah praktikal sebelum dan semasa balik kampung
+
+1. **Tangguhkan perjalanan sehari dua jika anak demam atau batuk teruk.** Datuk dan nenek pasti lebih rela menunggu sedikit lama daripada jatuh sakit selepas cucu pulang.
+2. **Bawa pelitup muka untuk anak yang batuk**, terutamanya ketika berada dekat dengan warga emas atau di tempat yang sesak seperti hentian rehat.
+3. **Ajar anak batuk dan bersin ke dalam siku** dan basuh tangan selepas itu.
+4. **Kurangkan sentuhan rapat ketika anak bergejala.** Bersalaman dari jarak yang selamat sudah memadai buat sementara waktu; pelukan dan ciuman boleh menunggu sehingga anak sembuh.
+5. **Jaga kebersihan tangan seisi keluarga**, terutamanya sebelum makan bersama dan selepas menggunakan tandas awam.
+6. **Kenal pasti tanda bahaya pada warga emas.** Bawa mereka berjumpa doktor dengan segera jika demam tidak turun, sesak nafas, terlalu lemah, atau tidak mahu makan dan minum.
+
+Di rumah kami, saya jadikan peraturan mudah: sesiapa yang batuk memakai pelitup muka apabila berkumpul dengan datuk dan nenek. Anak-anak cepat terbiasa apabila orang dewasa turut melakukannya.
+
+### Bercakap dengan datuk dan nenek tanpa menyinggung perasaan
+
+Ramai ibu bapa serba salah untuk menangguhkan kunjungan atau meminta anak tidak memeluk datuk dan nenek kerana bimbang dianggap tidak menghormati orang tua. Pengalaman saya, cara penyampaian yang jujur dan penuh kasih sayang biasanya diterima dengan baik. Terangkan bahawa anak sedang selesema dan anda tidak mahu mereka jatuh sakit, terutamanya pada musim cuti apabila klinik dan hospital lebih sesak. Kebanyakan warga emas menghargai keprihatinan ini.
+
+Ibu bapa juga boleh menggantikan pelukan dengan cara lain untuk mengeratkan hubungan, contohnya anak membantu nenek di dapur dari jarak yang selamat, bercerita tentang sekolah, atau membuat kad ucapan buatan sendiri. Apabila anak sudah sembuh sepenuhnya, barulah aktiviti bersama yang lebih rapat diteruskan. Pendekatan ini bukan sahaja melindungi kesihatan datuk dan nenek, malah mengajar anak tentang tanggungjawab menjaga orang lain.
+
+### Soalan lazim
+
+**Adakah varian Perijove lebih berbahaya daripada varian sebelum ini?** Menurut Menteri Kesihatan, WHO menilai risiko Perijove sebagai rendah dan tiada bukti ia menyebabkan simptom yang lebih teruk berbanding varian COVID-19 lain.
+
+**Perlukah saya membatalkan rancangan balik kampung?** Tidak perlu jika seisi keluarga sihat. Jika anak demam atau batuk teruk, menangguhkan perjalanan sehari dua dan berjumpa doktor adalah pilihan yang lebih selamat untuk melindungi warga emas.
+
+**Apakah yang perlu dilakukan oleh ibu mengandung yang terdedah kepada rubela?** KKM menasihatkan wanita hamil yang mempunyai kontak rapat dengan pesakit rubela supaya menjalani pemeriksaan dengan segera walaupun tiada gejala.
+
+### Penutup
+
+Cuti akhir tahun adalah masa terbaik untuk berkumpul bersama keluarga besar. Varian Perijove tidak perlu menimbulkan panik, tetapi ia mengingatkan kita bahawa jangkitan yang ringan bagi kanak-kanak boleh menjadi berat bagi datuk, nenek dan ibu mengandung. Dengan sedikit perancangan dan disiplin, kita boleh pulang ke kampung dengan hati yang tenang dan memastikan semua ahli keluarga kekal sihat.
+
+Sumber: [The Star](https://www.thestar.com.my/news/nation/2026/12/14/minister-only-one-case-of-low-risk-perijovedetected), [Buletin TV3](https://www.buletintv3.my/nasional/kkm-sahkan-satu-kes-varian-perijove-orang-ramai-diminta-berwaspada/), [Business Today](https://www.businesstoday.com.my/2026/12/13/moh-confirms-single-case-of-covid-19-sub-variant-says-virus-not-dominant/)
+
+## Artikel 75: Rutin Tidur Anak Sebelum Sekolah Dibuka: Berapa Jam Tidur Yang Diperlukan dan Cara Menyesuaikan Jam Badan
+
+**Meta description:** Cuti sekolah mengubah rutin tidur anak. Ketahui berapa jam tidur yang diperlukan mengikut umur dan cara menyesuaikan jam badan sebelum sekolah dibuka.
+
+**Keyword sekunder:** waktu tidur kanak-kanak, berapa jam anak perlu tidur, jam badan anak, persediaan sekolah, tidur dan gajet
+
+Rutin tidur anak hampir pasti berubah ketika cuti sekolah. Anak tidur lewat malam dan bangun lewat pagi, dan ramai ibu bapa tidak terlalu risau kerana jumlah jam tidurnya kelihatan mencukupi. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sering melihat kesannya pada minggu pertama persekolahan: anak mengantuk di dalam kelas, sukar bangun pagi dan mudah meragam. Persoalan sebenar bukan sekadar berapa jam anak tidur, tetapi sama ada jam badannya sudah bersedia untuk bangun awal apabila sekolah dibuka bulan depan.
+
+### Mengapa cuti sekolah mengganggu jam badan anak
+
+Tubuh manusia mempunyai jam dalaman yang mengatur bila kita berasa mengantuk dan bila kita berasa segar. Apabila anak tidur pada tengah malam dan bangun pada pukul sepuluh pagi selama beberapa minggu, jam dalaman ini berganjak. Jika tiba-tiba anak perlu bangun pada pukul enam pagi, tubuhnya masih "berada" pada waktu cuti. Inilah punca anak sukar tidur awal pada malam sebelum sekolah walaupun sudah berbaring di katil.
+
+### Berapa jam tidur yang diperlukan mengikut umur
+
+Menurut American Academy of Sleep Medicine (AASM), yang saranannya disokong oleh American Academy of Pediatrics, jumlah tidur yang disyorkan dalam tempoh 24 jam ialah:
+
+1. **Bayi 4 hingga 12 bulan:** 12 hingga 16 jam, termasuk tidur siang.
+2. **Kanak-kanak 1 hingga 2 tahun:** 11 hingga 14 jam, termasuk tidur siang.
+3. **Kanak-kanak 3 hingga 5 tahun:** 10 hingga 13 jam, termasuk tidur siang.
+4. **Kanak-kanak 6 hingga 12 tahun:** 9 hingga 12 jam.
+5. **Remaja 13 hingga 18 tahun:** 8 hingga 10 jam.
+
+Laman Sleep Education oleh AASM menyatakan bahawa kanak-kanak yang kerap tidak cukup tidur mengalami lebih banyak masalah tingkah laku dan pembelajaran, serta berisiko lebih tinggi menghadapi masalah kesihatan seperti tekanan darah tinggi, obesiti, diabetes dan kemurungan. AASM pula menyatakan bahawa tidur yang mencukupi dikaitkan dengan tumpuan, tingkah laku, pembelajaran, ingatan dan kawalan emosi yang lebih baik.
+
+### Langkah menyesuaikan rutin tidur sebelum sekolah dibuka
+
+1. **Mulakan sekurang-kurangnya dua minggu lebih awal.** Awalkan waktu tidur anak sebanyak 15 minit setiap dua atau tiga hari sehingga mencapai waktu tidur hari persekolahan.
+2. **Awalkan waktu bangun secara serentak.** Mengubah waktu tidur sahaja tidak mencukupi; waktu bangun pagi juga perlu dianjakkan sedikit demi sedikit.
+3. **Tutup gajet sekurang-kurangnya sejam sebelum tidur.** American Academy of Pediatrics menasihatkan skrin dimatikan sekurang-kurangnya 60 minit sebelum waktu tidur dan tidak diletakkan di dalam bilik tidur.
+4. **Wujudkan rutin malam yang sama setiap hari**, contohnya mandi, gosok gigi, membaca buku dan tutup lampu pada waktu yang tetap.
+5. **Biarkan cahaya pagi masuk.** Buka langsir sebaik anak bangun dan bersarapan pada waktu yang sama setiap hari supaya tubuh cepat menyesuaikan diri.
+6. **Jadikan tidur keutamaan keluarga.** Anak lebih mudah mengikut rutin apabila ibu bapa sendiri tidak berjaga lewat dengan telefon di hadapan mereka.
+
+Di rumah kami, saya mula menganjakkan waktu tidur anak-anak secara berperingkat dua minggu sebelum sesi persekolahan bermula. Hasilnya, pagi hari pertama sekolah jauh lebih tenang berbanding ketika kami cuba mengubah rutin pada saat akhir.
+
+### Tanda anak tidak cukup tidur yang sering disalah anggap
+
+Kanak-kanak yang kurang tidur tidak semestinya kelihatan mengantuk. Sebaliknya, mereka mungkin menjadi lebih aktif, mudah marah, cepat menangis atau sukar memberi tumpuan. Ramai ibu bapa menyangka anak sekadar nakal atau malas, sedangkan puncanya adalah tidur yang tidak mencukupi. HealthyChildren.org oleh American Academy of Pediatrics menyenaraikan kerengsaan, sukar memberi tumpuan dan sakit kepala antara kesan biasa apabila anak kerap kurang tidur.
+
+Perhatikan juga sama ada anak sukar dikejutkan pada waktu pagi, tertidur di dalam kereta walaupun dalam perjalanan pendek, atau memerlukan tidur siang yang panjang walaupun sudah melepasi umur prasekolah. Jika tanda-tanda ini berterusan walaupun rutin tidur sudah diperbaiki, atau anak berdengkur kuat dan kerap terjaga, bincang dengan doktor kanak-kanak untuk pemeriksaan lanjut.
+
+### Soalan lazim
+
+**Berapa jam tidur yang diperlukan oleh kanak-kanak sekolah rendah?** Menurut AASM, kanak-kanak berumur 6 hingga 12 tahun memerlukan 9 hingga 12 jam tidur setiap malam.
+
+**Adakah tidur siang dikira dalam jumlah jam tidur?** Ya, bagi bayi dan kanak-kanak berumur bawah lima tahun, saranan AASM merangkumi tidur siang dalam jumlah 24 jam.
+
+**Bilakah masa terbaik untuk mula menyesuaikan rutin tidur sebelum sekolah?** Sebaik-baiknya sekurang-kurangnya dua minggu sebelum sekolah dibuka, dengan perubahan kecil secara berperingkat supaya jam badan anak tidak terkejut.
+
+### Penutup
+
+Tidur yang cukup adalah salah satu persediaan sekolah yang paling penting, tetapi paling kerap dilupakan berbanding membeli kasut dan beg baharu. Dengan menyesuaikan rutin tidur secara berperingkat dari sekarang, anak dapat memulakan sesi persekolahan dengan lebih segar, fokus dan gembira.
+
+Sumber: [American Academy of Sleep Medicine](https://aasm.org/advocacy/position-statements/child-sleep-duration-health-advisory/), [Sleep Education (AASM)](https://sleepeducation.org/how-much-sleep-children-need/), [HealthyChildren.org (AAP)](https://www.healthychildren.org/English/healthy-living/sleep/Pages/Healthy-Sleep-Habits-How-Many-Hours-Does-Your-Child-Need.aspx)
+
+## Artikel 76: Sarang Tebuan di Kawasan Rumah: Rawatan Awal Sengatan dan Tanda Alahan Teruk Pada Kanak-Kanak
+
+**Meta description:** Sengatan tebuan boleh membawa alahan teruk pada kanak-kanak. Ketahui rawatan awal, tanda kecemasan dan cara mengajar anak menjauhi sarang tebuan.
+
+**Keyword sekunder:** sengatan tebuan kanak-kanak, rawatan awal sengatan, tanda anafilaksis, keselamatan rumah, sarang tebuan
+
+Sarang tebuan di kawasan rumah sering tidak disedari sehingga ada ahli keluarga yang disengat. Bagi kanak-kanak yang sifatnya ingin tahu, sarang yang tergantung di bawah bumbung stor atau di celah pokok boleh kelihatan seperti sesuatu yang menarik untuk dicucuk atau dibaling. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya ramai ibu bapa tahu sengatan tebuan menyakitkan, tetapi tidak ramai yang tahu tanda-tanda bahawa anak perlu dibawa ke unit kecemasan dengan segera.
+
+### Mengapa sengatan tebuan perlu diambil serius
+
+Kebanyakan sengatan menyebabkan sakit, merah dan bengkak di tempat yang disengat. Namun, sesetengah kanak-kanak boleh mengalami tindak balas alahan yang teruk, dikenali sebagai anafilaksis. Risiko juga lebih tinggi jika anak disengat berkali-kali atau di kawasan sensitif. Oleh sebab itu, ibu bapa perlu tahu bila rawatan di rumah memadai dan bila perlu segera mendapatkan bantuan.
+
+### Rawatan awal untuk sengatan ringan
+
+Berdasarkan panduan Kementerian Kesihatan Singapura dan Sydney Children's Hospitals Network:
+
+1. **Keluarkan sengat dengan mengikisnya** menggunakan kuku atau tepi kad. Jangan picit sengat dengan jari atau menggunakan penyepit kerana racun boleh tersebar.
+2. **Basuh kawasan sengatan dengan sabun dan air.**
+3. **Tuam dengan ais** untuk mengurangkan sakit dan bengkak.
+4. **Jangan biarkan anak menggaru** kawasan yang disengat.
+5. **Ubat tahan sakit atau antihistamin** boleh membantu, tetapi ikut dos yang sesuai dengan umur anak dan dapatkan nasihat ahli farmasi atau doktor.
+
+### Bila perlu terus ke unit kecemasan
+
+Kementerian Kesihatan Singapura menasihatkan agar segera ke jabatan kecemasan jika:
+
+1. Anak disengat banyak kali.
+2. Anak disengat di mulut, tekak atau berhampiran mata.
+3. Anak menunjukkan tanda alahan.
+
+Menurut Sydney Children's Hospitals Network, tanda alahan teruk termasuklah sukar bernafas atau nafas berbunyi, lidah bengkak, bengkak atau rasa ketat di tekak, batuk berterusan, sukar bercakap atau suara serak, pening dan rebah. Kanak-kanak kecil mungkin kelihatan pucat dan lembik, dan ada yang muntah atau sakit perut. Jika terdapat walaupun satu tanda ini, hubungi talian kecemasan 999 dengan segera.
+
+Kanak-kanak yang pernah mengalami alahan teruk akibat sengatan serangga juga disarankan berjumpa pakar alahan untuk perancangan rawatan jangka panjang.
+
+### Langkah pencegahan di rumah
+
+1. **Ajar anak peraturan mudah:** jangan baling, jangan cucuk dan jangan dekati sarang tebuan atau lebah. Undur perlahan-lahan dan beritahu orang dewasa.
+2. **Jangan cuba membuang sarang sendiri.** Hubungi pihak berkuasa melalui talian kecemasan 999 supaya sarang dimusnahkan dengan selamat oleh pihak yang terlatih.
+3. **Periksa kawasan rumah secara berkala**, termasuk bawah bumbung, stor, pokok, pagar dan sudut laman yang jarang dikunjungi.
+4. **Awasi anak ketika bermain di laman atau berhampiran kebun**, terutamanya pada musim cuti apabila anak lebih banyak bermain di luar.
+
+Di rumah kami, saya jadikan pemeriksaan keliling rumah sebagai rutin hujung minggu. Selain sarang serangga, saya juga mencari takungan air dan objek tajam yang boleh membahayakan anak-anak.
+
+### Apa yang perlu dilakukan jika tebuan menyerang
+
+Kadang-kadang sarang yang terganggu menyebabkan tebuan keluar beramai-ramai. Dalam situasi ini, perkara paling penting ialah segera menjauhkan anak dari kawasan tersebut. Lindungi muka dan kepala anak, kemudian bergerak ke dalam rumah atau kenderaan dan tutup pintu serta tingkap. Jangan berhenti untuk memukul tebuan kerana pergerakan yang kelam-kabut boleh menyebabkan lebih banyak sengatan.
+
+Setelah berada di tempat selamat, periksa seluruh badan anak, termasuk kulit kepala, belakang telinga dan leher. Kira anggaran jumlah sengatan dan perhatikan keadaan anak dengan teliti sekurang-kurangnya dalam tempoh beberapa jam pertama, kerana tanda alahan boleh muncul dengan cepat. Jika anak disengat banyak kali, jangan tunggu tanda alahan muncul; bawa anak terus ke unit kecemasan seperti yang dinasihatkan oleh pihak kesihatan.
+
+### Soalan lazim
+
+**Bagaimanakah cara mengeluarkan sengat dengan betul?** Kikis sengat menggunakan kuku atau tepi kad. Elakkan memicit dengan jari atau menggunakan penyepit kerana racun boleh tersebar.
+
+**Bilakah sengatan tebuan dianggap kecemasan?** Apabila anak disengat banyak kali, disengat di mulut, tekak atau dekat mata, atau menunjukkan tanda alahan seperti sukar bernafas dan bengkak di lidah atau tekak.
+
+**Bolehkah saya membuang sarang tebuan sendiri?** Tidak digalakkan kerana tebuan boleh menyerang beramai-ramai. Hubungi talian kecemasan 999 supaya pihak terlatih dapat mengendalikannya dengan selamat.
+
+### Penutup
+
+Sarang tebuan mungkin kelihatan kecil, tetapi risikonya kepada kanak-kanak tidak boleh dipandang ringan. Dengan mengajar anak menjauhi sarang, memeriksa kawasan rumah secara berkala dan mengenali tanda kecemasan, ibu bapa dapat bertindak pantas dan tepat apabila sesuatu berlaku.
+
+Sumber: [Kementerian Kesihatan Singapura](https://www.moh.gov.sg/seeking-healthcare/getting-medical-help/conditions/insect-bites-and-stings/), [Sydney Children's Hospitals Network](https://www.schn.health.nsw.gov.au/factsheets/bee-wasp-and-ant-stings)
