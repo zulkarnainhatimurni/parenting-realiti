@@ -4542,3 +4542,173 @@ Setelah berada di tempat selamat, periksa seluruh badan anak, termasuk kulit kep
 Sarang tebuan mungkin kelihatan kecil, tetapi risikonya kepada kanak-kanak tidak boleh dipandang ringan. Dengan mengajar anak menjauhi sarang, memeriksa kawasan rumah secara berkala dan mengenali tanda kecemasan, ibu bapa dapat bertindak pantas dan tepat apabila sesuatu berlaku.
 
 Sumber: [Kementerian Kesihatan Singapura](https://www.moh.gov.sg/seeking-healthcare/getting-medical-help/conditions/insect-bites-and-stings/), [Sydney Children's Hospitals Network](https://www.schn.health.nsw.gov.au/factsheets/bee-wasp-and-ant-stings)
+
+## Artikel 77: Air Pasang Besar dan Buaya Sesat di Kuala Langat: Panduan Keselamatan Anak di Tepi Parit, Sungai dan Pantai
+
+**Meta description:** Buaya 100kg sesat ke kampung di Kuala Langat ketika air pasang besar. Panduan ibu bapa menjaga keselamatan anak di tepi parit, sungai dan pantai.
+
+**Keyword sekunder:** air pasang besar Selangor, buaya masuk kampung, keselamatan anak tepi sungai, cuti sekolah balik kampung, APM Kuala Langat
+
+Keselamatan anak ketika air pasang besar jarang menjadi perkara pertama yang difikirkan oleh ibu bapa apabila pulang ke kampung pada musim cuti sekolah. Kita lebih risau tentang perjalanan yang jauh, kesesakan lebuh raya atau makanan di rumah datuk dan nenek. Namun, kejadian seekor buaya seberat lebih 100 kilogram yang sesat masuk ke kawasan kampung di Kuala Langat minggu ini mengingatkan saya bahawa kawasan tepi air yang kelihatan biasa boleh berubah menjadi berbahaya, terutamanya ketika fenomena air pasang besar.
+
+Sebagai seorang bapa yang setiap hari bekerja dengan kanak-kanak, saya tahu betapa budak-budak suka bermain di tepi parit, menangkap ikan di tali air dan bermain lumpur di tebing sungai. Bagi mereka, itulah keseronokan balik kampung. Tugas kita sebagai orang dewasa ialah memastikan keseronokan itu tidak bertukar menjadi musibah.
+
+### Apa yang berlaku di Kampung Bukit Changgang
+
+Menurut laporan Kosmo dan Sinar Harian pada 24 Disember 2026, Angkatan Pertahanan Awam Malaysia (APM) Daerah Kuala Langat menangkap seekor buaya sepanjang kira-kira dua meter dan seberat lebih 100 kilogram di kawasan semak di Kampung Bukit Changgang, Kuala Langat. Buaya tersebut dipercayai sesat akibat fenomena air pasang besar.
+
+Pegawai APM Daerah Kuala Langat, Leftenan (PA) Noraini Nawi, memaklumkan bahawa tiga anggota APM bergegas ke lokasi selepas menerima panggilan kecemasan kira-kira jam 2 pagi. Dengan bantuan penduduk kampung, operasi menangkap buaya yang bertindak agresif itu mengambil masa kira-kira sejam. Buaya tersebut kemudiannya diserahkan kepada Jabatan Perlindungan Hidupan Liar dan Taman Negara (PERHILITAN). Syukur, tiada sebarang kecederaan dilaporkan.
+
+Ini merupakan kejadian kedua seumpamanya di daerah itu. Kejadian pertama berlaku pada Februari 2021 apabila seekor buaya ditemui di dalam longkang di Banting.
+
+### Air pasang besar belum berakhir
+
+Media Selangor melaporkan bahawa Jabatan Pengairan dan Saliran (JPS) Selangor menjangkakan fenomena air pasang besar berlaku dari 24 hingga 27 Disember 2026. Jawatankuasa Pengurusan Bencana Daerah Klang menjangkakan paras air di Pelabuhan Klang memuncak pada 5.1 meter pada pagi 25 Disember dan kekal sekitar 4.9 hingga 5.0 meter pada 26 dan 27 Disember. JPS Selangor turut mengenal pasti 29 lokasi di lima daerah pantai yang masih berisiko berlaku limpahan air.
+
+Maknanya, sepanjang hujung minggu ini, kawasan muara, tebing sungai, parit dan tali air di pantai barat Selangor masih berada dalam keadaan luar biasa. Air yang naik lebih tinggi daripada biasa bukan sahaja boleh melimpah ke jalan dan halaman rumah, malah boleh membawa haiwan liar ke kawasan yang biasanya selamat.
+
+### Langkah menjaga keselamatan anak ketika air pasang besar
+
+1. **Tiada aktiviti di tepi air tanpa pengawasan orang dewasa.** Parit, sungai, tali air, kolam dan pantai adalah kawasan larangan jika tiada orang dewasa yang mengawasi secara langsung.
+2. **Ketahui waktu air pasang di kawasan anda.** Waktu kemuncak air pasang biasanya berlaku pada awal pagi dan lewat petang. Elakkan membawa anak ke tepi air pada waktu tersebut.
+3. **Jauhi semak tebal berhampiran air.** Buaya dalam kejadian ini ditemui di kawasan semak, bukan di dalam sungai. Ajar anak supaya tidak masuk ke semak di tepi parit atau sungai.
+4. **Ajar anak berundur dan memberitahu orang dewasa.** Jika ternampak haiwan yang mencurigakan, anak perlu menjauhkan diri dan segera memaklumkan kepada orang dewasa, bukan cuba mendekati atau mengusik.
+5. **Jangan bertindak sendiri.** APM menasihatkan orang ramai supaya tidak cuba menangkap haiwan berbahaya sendiri. Jauhkan diri pada jarak selamat dan hubungi talian kecemasan 999.
+6. **Pantau amaran rasmi.** Ikuti makluman daripada JPS, APM, MetMalaysia dan jawatankuasa pengurusan bencana daerah sepanjang tempoh air pasang besar.
+
+### Peranan datuk, nenek dan saudara-mara
+
+Ketika balik kampung, anak-anak sering dijaga secara bergilir oleh datuk, nenek, pakcik atau sepupu yang lebih tua. Pastikan semua orang dewasa di rumah tahu tentang peraturan yang sama. Saya biasanya berbincang ringkas dengan keluarga sebaik tiba di kampung tentang kawasan mana yang dibenarkan untuk anak-anak bermain dan kawasan mana yang dilarang. Perbincangan lima minit ini mengelakkan salah faham dan memastikan anak-anak tidak terlepas pandang ketika orang dewasa sibuk.
+
+### Soalan lazim
+
+**Bilakah air pasang besar di Selangor dijangka berakhir?** Menurut JPS Selangor, fenomena ini dijangka berlaku dari 24 hingga 27 Disember 2026, dengan paras air sekitar 4.9 hingga 5.0 meter di Pelabuhan Klang pada 26 dan 27 Disember.
+
+**Apa yang perlu dilakukan jika ternampak buaya berhampiran rumah?** Jauhkan diri dan anak-anak dari kawasan tersebut, bawa anak masuk ke dalam rumah dan hubungi talian kecemasan 999. Jangan cuba menangkap atau mendekati haiwan tersebut.
+
+**Adakah selamat membawa anak mandi di pantai ketika air pasang besar?** Sebaiknya elakkan, terutama pada waktu kemuncak air pasang. Arus dan paras air boleh berubah dengan cepat dan lebih sukar dijangka berbanding hari biasa.
+
+### Penutup
+
+Balik kampung sepatutnya menjadi kenangan manis buat anak-anak. Kejadian buaya sesat di Kuala Langat ini bukan untuk menakutkan, tetapi sebagai peringatan bahawa alam sekitar boleh berubah dengan pantas. Dengan pengawasan yang rapi, peraturan yang jelas dan pengetahuan tentang waktu air pasang, kita boleh membiarkan anak-anak menikmati cuti sekolah dengan lebih selamat.
+
+Sumber: [Kosmo: Buaya lebih 100 kg sesat masuk kampung ekoran air pasang besar](https://www.kosmo.com.my/2026/12/24/buaya-lebih-100-kg-sesat-masuk-kampung-ekoran-air-pasang-besar/), [Sinar Harian: Buaya lebih 100kg sesat masuk kampung](https://www.sinarharian.com.my/article/809883/edisi/selangor-kl/buaya-lebih-100kg-sesat-masuk-keampung), [Media Selangor: JPS sedia geobag kawal risiko limpahan air](https://mediaselangor.com/ms/2026/12/414452), [Media Selangor: Paras air dijangka cecah 5.1 meter](https://mediaselangor.com/ms/2026/12/414331)
+
+## Artikel 78: Rawatan Gigi Haram di Pusat Kecantikan: Apa Ibu Bapa Perlu Tahu Apabila Anak Remaja Mahu Veneer atau Braces
+
+**Meta description:** KKM serbu pusat kecantikan di Bukit Jalil yang buat veneer haram hingga RM15,000. Panduan ibu bapa apabila anak remaja mahu rawatan gigi kosmetik.
+
+**Keyword sekunder:** rawatan gigi haram, veneer haram, KKM serbu pusat kecantikan, anak remaja braces, doktor gigi berdaftar
+
+Rawatan gigi haram di pusat kecantikan semakin menjadi kebimbangan apabila trend senyuman sempurna di media sosial menarik minat ramai orang, termasuk anak-anak remaja. Minggu ini, Kementerian Kesihatan Malaysia (KKM) menyerbu sebuah pusat kecantikan di Bukit Jalil yang didakwa menawarkan rawatan veneer dan pembersihan gigi tanpa kebenaran, dengan caj mencecah RM15,000 bagi setiap pelanggan.
+
+Sebagai seorang bapa yang setiap hari berurusan dengan kanak-kanak dan remaja, saya melihat betapa kuatnya pengaruh video pendek terhadap cara anak-anak menilai rupa diri. Gigi putih yang tersusun rapi kini dianggap seperti satu keperluan. Di sinilah ibu bapa perlu memainkan peranan sebelum anak terjebak dengan tawaran yang kelihatan mudah tetapi berisiko.
+
+### Apa yang berlaku di Bukit Jalil
+
+Menurut laporan Utusan Malaysia, Kosmo dan Buletin TV3 pada 25 Disember 2026, Program Kesihatan Pergigian KKM bersama Bahagian Kesihatan Pergigian Jabatan Kesihatan Negeri (JKN) Kuala Lumpur dan JKN Selangor, dengan kerjasama Jabatan Imigresen Kuala Lumpur, menyerbu premis tersebut susulan aduan orang ramai.
+
+Premis itu dikatakan berselindung di sebalik perniagaan kecantikan dan hanya menerima pelanggan secara temujanji. Rawatan utama yang ditawarkan ialah veneer dan pembersihan gigi (scaling). Siasatan awal mendapati acuan gigi pelanggan dihantar ke China untuk menghasilkan veneer, dan bayaran penuh dibuat ketika pemasangan. Caj yang dikenakan antara RM8,000 hingga RM15,000 bagi setiap pelanggan, bergantung kepada bilangan veneer.
+
+Seorang wanita warga asing dibawa untuk membantu siasatan dan semua peralatan pergigian, termasuk kerusi rawatan, dirampas. Kesalahan yang disiasat termasuk mengamalkan pergigian tanpa pendaftaran, menyamar sebagai pengamal pergigian berdaftar dan mengendalikan klinik pergigian tanpa pendaftaran di bawah Akta Pergigian 2018 serta Akta Kemudahan dan Perkhidmatan Jagaan Kesihatan Swasta 1998.
+
+### Kenapa ini membimbangkan ibu bapa
+
+Remaja hari ini belajar tentang kecantikan daripada media sosial. Apabila mereka melihat rawatan gigi ditawarkan di pusat kecantikan, mereka mungkin menganggapnya sama seperti rawatan kening atau kuku. Hakikatnya, rawatan gigi ialah prosedur klinikal yang dikawal oleh undang-undang. Hanya pengamal pergigian berdaftar dibenarkan menjalankannya di premis yang berdaftar.
+
+Apabila rawatan dilakukan di tempat yang tidak berlesen, tiada pihak yang bertanggungjawab sekiranya berlaku masalah selepas itu. Wang yang dibelanjakan mungkin tidak dapat dituntut semula, dan kerosakan pada gigi sukar untuk dipulihkan.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Dengar dahulu, jangan terus marah.** Jika anak menyebut tentang veneer, braces atau pemutihan gigi, tanya apa yang membuatkan mereka berminat. Perbualan yang tenang membuka ruang untuk mendidik.
+2. **Terangkan bahawa rawatan gigi ialah rawatan perubatan.** Bantu anak memahami perbezaan antara salun kecantikan dan klinik pergigian berdaftar.
+3. **Bawa anak berjumpa doktor gigi berdaftar.** Dapatkan penilaian di klinik pergigian kerajaan atau klinik swasta berdaftar sebelum membuat sebarang keputusan.
+4. **Semak status pendaftaran.** Tanya nama doktor gigi yang merawat dan semak pendaftarannya dengan Majlis Pergigian Malaysia.
+5. **Berhati-hati dengan tawaran melalui media sosial.** Tawaran rawatan gigi yang hanya melalui temujanji WhatsApp, di premis kecantikan atau dengan harga pakej yang tidak jelas adalah tanda amaran.
+6. **Laporkan kepada pihak berkuasa.** Serbuan di Bukit Jalil berlaku hasil aduan orang ramai. Jika ternampak premis mencurigakan, maklumkan kepada pejabat kesihatan pergigian negeri.
+
+### Contoh perbualan dengan anak
+
+Jika anak remaja bertanya kenapa mereka tidak boleh membuat rawatan gigi di salun kerana harganya kelihatan lebih murah, jawapan yang mudah difahami ialah gigi tidak boleh diganti seperti fesyen rambut. Jika rambut rosak, ia akan tumbuh semula, tetapi gigi tidak. Selepas itu, ajak anak melihat sendiri bagaimana klinik pergigian berdaftar menjalankan pemeriksaan dan penilaian sebelum sebarang rawatan dicadangkan. Pendekatan ini lebih berkesan daripada sekadar melarang, kerana anak memahami sebabnya dan berasa dihormati.
+
+Ibu bapa juga boleh menggunakan berita seperti serbuan di Bukit Jalil sebagai bahan perbualan. Tunjukkan laporan berita tersebut dan tanya pendapat anak. Biarkan mereka sendiri membuat kesimpulan tentang risiko mendapatkan rawatan di tempat yang tidak berdaftar.
+
+### Bina keyakinan diri anak
+
+Di sebalik keinginan untuk gigi yang cantik, selalunya ada isu keyakinan diri. Sebagai ibu bapa, kita boleh membantu anak menghargai diri mereka tanpa bergantung kepada piawaian kecantikan media sosial. Puji usaha dan sikap mereka, bukan hanya rupa. Jika memang ada keperluan rawatan pergigian, lakukannya dengan cara yang betul dan selamat bersama profesional.
+
+### Soalan lazim
+
+**Bolehkah pusat kecantikan menawarkan rawatan veneer atau pembersihan gigi?** Tidak. Rawatan pergigian hanya boleh dijalankan oleh pengamal pergigian berdaftar di klinik berdaftar, seperti yang diperuntukkan di bawah Akta Pergigian 2018.
+
+**Bagaimana mengenal pasti klinik pergigian yang sah?** Tanya nama doktor gigi dan semak status pendaftarannya dengan Majlis Pergigian Malaysia. Klinik yang sah tidak berselindung di sebalik perniagaan lain.
+
+**Apa yang perlu dilakukan jika anak sudah menerima rawatan di tempat yang tidak berdaftar?** Bawa anak berjumpa doktor gigi berdaftar untuk pemeriksaan dan laporkan premis tersebut kepada pihak berkuasa kesihatan.
+
+### Penutup
+
+Serbuan KKM di Bukit Jalil membuktikan bahawa rawatan gigi haram masih wujud dan berselindung di sebalik nama pusat kecantikan. Bagi ibu bapa yang mempunyai anak remaja, inilah masa yang sesuai untuk berbincang tentang keselamatan rawatan kecantikan dan kepentingan memilih pengamal yang berdaftar.
+
+Sumber: [Utusan Malaysia: KKM serbu pusat rawatan gigi haram](https://www.utusan.com.my/nasional/2026/12/kkm-serbu-pusat-rawatan-gigi-haram/), [Kosmo: Kaut RM15,000 buat sarung gigi haram](https://www.kosmo.com.my/2026/12/25/kaut-rm15000-buat-sarung-gigi-haram/), [Buletin TV3: Pusat kecantikan tawar rawatan pergigian haram diserbu](https://www.buletintv3.my/nasional/pusat-kecantikan-tawar-rawatan-pergigian-haram-diserbu/)
+
+## Artikel 79: Had Pindahan CIMB Kini RM1,000 Sehari: Persediaan Kewangan Keluarga Sebelum Sekolah Dibuka
+
+**Meta description:** CIMB turunkan had pindahan harian default kepada RM1,000 mulai 25 Disember 2026. Apa maksudnya untuk belanja sekolah anak dan keselamatan akaun keluarga.
+
+**Keyword sekunder:** had pindahan CIMB RM1,000, belanja sekolah 2027, tempoh bertenang 12 jam, keselamatan perbankan warga emas, NSRC 997
+
+Had pindahan CIMB yang diturunkan kepada RM1,000 sehari mulai 25 Disember 2026 mungkin kelihatan seperti berita perbankan biasa. Namun bagi ibu bapa yang sedang bersiap untuk sesi persekolahan baharu, perubahan ini boleh menjejaskan perancangan perbelanjaan keluarga. Menjelang sesi persekolahan 2027, ramai yang sedang membeli kasut, beg, pakaian seragam dan membayar pelbagai yuran secara dalam talian.
+
+Sebagai seorang bapa, saya juga melihat perkara ini dari sudut lain. Perubahan had transaksi ialah peluang yang baik untuk kita menyemak semula cara seisi keluarga, termasuk ibu bapa kita yang sudah berusia dan anak remaja yang sudah mempunyai akaun sendiri, menggunakan perbankan dalam talian.
+
+### Apa yang berubah
+
+Menurut laporan Utusan Malaysia dan Malay Mail pada 25 Disember 2026, CIMB menurunkan had pindahan harian default bagi pelanggan yang tidak pernah mengubah had mereka, daripada RM5,000 kepada RM1,000 sehari. Had ini terpakai untuk pindahan melalui aplikasi CIMB OCTO dan CIMB Clicks, termasuk pindahan QR, sehingga diberitahu kelak. Pindahan antara akaun milik pelanggan yang sama tidak terjejas, manakala pelanggan yang sebelum ini sudah menetapkan had sendiri kekal dengan had sedia ada.
+
+Antara perubahan lain yang dilaporkan:
+
+1. Had gabungan pindahan ke luar negara melalui Telegraphic Transfer dan SpeedSend diturunkan daripada RM50,000 kepada RM25,000 bagi pelanggan yang tidak pernah mengubahnya.
+2. Had pindahan antara bank melalui ATM diturunkan daripada RM30,000 kepada RM10,000 sehari.
+3. Pembelian menggunakan kad debit CIMB dihadkan kepada RM10,000 sehari.
+4. CIMB Clicks versi web hanya boleh diakses dari jam 6 pagi hingga 11.59 malam dari 25 Disember 2026 hingga 4 Januari 2027, manakala aplikasi CIMB OCTO kekal boleh digunakan.
+
+Bank tersebut menyatakan bahawa perubahan ini adalah sebahagian daripada langkah untuk melindungi pelanggan. Pelanggan boleh menaikkan had sendiri, tetapi sebarang kenaikan hanya berkuat kuasa selepas tempoh bertenang selama 12 jam.
+
+### Kesan kepada persediaan sekolah anak
+
+Bagi keluarga yang mempunyai beberapa orang anak bersekolah, jumlah perbelanjaan awal tahun boleh melebihi RM1,000 dengan mudah. Pembayaran yuran kelas tambahan, pembelian buku latihan atau pesanan pakaian seragam dalam talian mungkin tidak dapat diselesaikan dalam satu hari jika had masih pada tahap default.
+
+Langkah yang boleh diambil:
+
+1. **Semak had transaksi anda sekarang** dalam aplikasi atau laman perbankan, bukan pada hari terakhir pembayaran.
+2. **Rancang pembayaran lebih awal.** Jika perlu menaikkan had, ambil kira tempoh bertenang 12 jam.
+3. **Pecahkan perbelanjaan mengikut keutamaan.** Senaraikan keperluan sekolah yang wajib dahulu, kemudian barangan lain.
+4. **Simpan resit dan rekod transaksi** supaya mudah dirujuk jika ada pertikaian dengan peniaga.
+
+### Ahli keluarga yang paling perlu tahu
+
+Pada pandangan saya, ahli keluarga yang paling perlu memahami perubahan seperti ini ialah ibu bapa kita yang sudah berusia. Ramai warga emas kini menggunakan aplikasi bank, tetapi tidak semestinya memahami konsep had transaksi, kod pengesahan dan tempoh bertenang. Mereka juga sering menjadi sasaran panggilan penipuan.
+
+Luangkan masa untuk berbincang dengan mereka. Tanya sama ada mereka pernah menerima panggilan yang meminta mereka menaikkan had transaksi atau meluluskan sesuatu dalam aplikasi. Ingatkan mereka supaya tidak berkongsi kod pengesahan dengan sesiapa dan tidak meluluskan transaksi atas arahan orang lain melalui telefon.
+
+Perkara yang sama perlu diajar kepada anak remaja yang sudah mempunyai akaun bank sendiri. Literasi kewangan bukan sekadar tahu menyimpan, tetapi juga tahu melindungi akaun.
+
+### Jadikan ia pelajaran kewangan untuk anak
+
+Perubahan seperti ini juga boleh dijadikan bahan pembelajaran untuk anak-anak yang lebih besar. Ajak mereka duduk bersama ketika menyenaraikan keperluan sekolah dan anggaran kos. Tunjukkan bagaimana had transaksi berfungsi dan kenapa bank mengenakan tempoh bertenang sebelum had dinaikkan. Apabila anak faham bahawa had dan tempoh bertenang wujud untuk melindungi wang keluarga, mereka akan lebih berhati-hati apabila mula mengurus akaun sendiri kelak.
+
+Bagi anak yang sudah menerima wang saku secara dalam talian, ini juga masa yang sesuai untuk mengingatkan mereka supaya tidak berkongsi butiran akaun, kata laluan atau kod pengesahan dengan rakan, walaupun rakan yang paling rapat.
+
+### Soalan lazim
+
+**Siapakah yang terjejas dengan had RM1,000 ini?** Pelanggan CIMB yang tidak pernah mengubah had pindahan harian default mereka. Pelanggan yang sudah menetapkan had sendiri tidak terjejas.
+
+**Berapa lama masa diperlukan untuk menaikkan had?** Kenaikan had hanya berkuat kuasa selepas tempoh bertenang selama 12 jam, jadi rancang pembayaran lebih awal.
+
+**Apa yang perlu dilakukan jika disyaki menjadi mangsa penipuan?** Segera hubungi Pusat Respons Scam Kebangsaan (NSRC) di talian 997 dan maklumkan kepada bank anda secepat mungkin.
+
+### Penutup
+
+Perubahan had pindahan CIMB ini mengingatkan kita bahawa persediaan sekolah bukan hanya tentang barang, tetapi juga tentang perancangan kewangan. Ambil peluang ini untuk menyemak had transaksi, merancang perbelanjaan awal tahun dan berbincang tentang keselamatan perbankan dengan seluruh keluarga.
+
+Sumber: [Utusan Malaysia: CIMB turunkan had pindahan harian kepada RM1,000](https://www.utusan.com.my/berita/2026/12/cimb-turunkan-had-pindahan-harian-kepada-rm1000/), [Malay Mail: CIMB cuts daily transfer limit from RM5,000 to RM1,000](https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464)

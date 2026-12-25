@@ -524,6 +524,27 @@
       "topic": "Keselamatan",
       "short": "Sengatan tebuan dan alahan",
       "publish_at": "2026-12-25T20:34:00+08:00"
+    },
+    {
+      "slug": "air-pasang-besar-buaya-keselamatan-anak-tepi-sungai",
+      "date": "2026-12-26",
+      "topic": "Keselamatan",
+      "short": "Air pasang besar dan buaya",
+      "publish_at": "2026-12-26T12:36:00+08:00"
+    },
+    {
+      "slug": "rawatan-gigi-haram-veneer-anak-remaja",
+      "date": "2026-12-26",
+      "topic": "Makanan & kesihatan",
+      "short": "Rawatan gigi haram dan remaja",
+      "publish_at": "2026-12-26T16:40:00+08:00"
+    },
+    {
+      "slug": "had-pindahan-cimb-rm1000-belanja-sekolah-anak",
+      "date": "2026-12-26",
+      "topic": "Pendidikan",
+      "short": "Had pindahan CIMB dan belanja sekolah",
+      "publish_at": "2026-12-26T20:34:00+08:00"
     }
   ]
 }
