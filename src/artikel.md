@@ -4570,7 +4570,7 @@ Maknanya, sepanjang hujung minggu ini, kawasan muara, tebing sungai, parit dan t
 ### Langkah menjaga keselamatan anak ketika air pasang besar
 
 1. **Tiada aktiviti di tepi air tanpa pengawasan orang dewasa.** Parit, sungai, tali air, kolam dan pantai adalah kawasan larangan jika tiada orang dewasa yang mengawasi secara langsung.
-2. **Ketahui waktu air pasang di kawasan anda.** Waktu kemuncak air pasang biasanya berlaku pada awal pagi dan lewat petang. Elakkan membawa anak ke tepi air pada waktu tersebut.
+2. **Ketahui waktu air pasang di kawasan anda.** Minggu ini, kemuncak air pasang di Pelabuhan Klang dijangka berlaku sekitar awal pagi dan lewat petang. Elakkan membawa anak ke tepi air pada waktu tersebut.
 3. **Jauhi semak tebal berhampiran air.** Buaya dalam kejadian ini ditemui di kawasan semak, bukan di dalam sungai. Ajar anak supaya tidak masuk ke semak di tepi parit atau sungai.
 4. **Ajar anak berundur dan memberitahu orang dewasa.** Jika ternampak haiwan yang mencurigakan, anak perlu menjauhkan diri dan segera memaklumkan kepada orang dewasa, bukan cuba mendekati atau mengusik.
 5. **Jangan bertindak sendiri.** APM menasihatkan orang ramai supaya tidak cuba menangkap haiwan berbahaya sendiri. Jauhkan diri pada jarak selamat dan hubungi talian kecemasan 999.
