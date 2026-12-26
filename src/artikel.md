@@ -4712,3 +4712,172 @@ Bagi anak yang sudah menerima wang saku secara dalam talian, ini juga masa yang 
 Perubahan had pindahan CIMB ini mengingatkan kita bahawa persediaan sekolah bukan hanya tentang barang, tetapi juga tentang perancangan kewangan. Ambil peluang ini untuk menyemak had transaksi, merancang perbelanjaan awal tahun dan berbincang tentang keselamatan perbankan dengan seluruh keluarga.
 
 Sumber: [Utusan Malaysia: CIMB turunkan had pindahan harian kepada RM1,000](https://www.utusan.com.my/berita/2026/12/cimb-turunkan-had-pindahan-harian-kepada-rm1000/), [Malay Mail: CIMB cuts daily transfer limit from RM5,000 to RM1,000](https://www.malaymail.com/news/money/2026/12/25/cimb-cuts-daily-transfer-limit-from-rm5000-to-rm1000-clicks-offline-midnight-to-6am-octo-app-still-available/248464)
+
+## Artikel 80: Empat Pelajar Perempuan 14 Tahun Ditahan Lumba Haram: Cara Ibu Bapa Memantau Anak Remaja yang Keluar Malam
+
+**Meta description:** Empat pelajar perempuan 14 tahun ditahan JPJ kerana lumba haram di Kelantan. Panduan ibu bapa memantau anak remaja yang keluar malam.
+
+**Keyword sekunder:** anak remaja keluar malam, lumba haram remaja, pantau anak remaja, JPJ mat rempit, keselamatan motosikal remaja
+
+Berita empat pelajar perempuan berusia 14 tahun yang ditahan kerana menyertai lumba haram di Kelantan membuatkan ramai ibu bapa terdiam. Mereka menunggang dua buah motosikal sejauh berpuluh kilometer dari Tanah Merah ke Kota Bharu pada waktu malam. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat kes ini bukan sekadar isu penguatkuasaan jalan raya. Ia soal bagaimana kita memantau anak remaja yang keluar malam, dan sejauh mana kita benar-benar tahu di mana anak kita berada.
+
+### Apa yang berlaku
+
+Menurut laporan Kosmo dan Buletin TV3 pada 26 Disember 2026, keempat-empat pelajar perempuan itu ditahan oleh Jabatan Pengangkutan Jalan (JPJ) dalam satu operasi khas motosikal di Kota Bharu. Pengarah Kanan Bahagian Penguatkuasaan JPJ, Datuk Muhammad Kifli Ma Hassan, menyatakan bahawa ini merupakan kes pertama melibatkan remaja perempuan di Kelantan, dan kesemua mereka masih bersekolah.
+
+Lebih membimbangkan, JPJ turut menemui kanak-kanak seawal usia 10 tahun yang terlibat dalam aktiviti yang sama. Menurut The Sun, remaja tersebut memberitahu mereka menyertai lumba haram kerana seronok atau ingin mencuba. JPJ juga sedang menyiasat sama ada wujud ganjaran yang ditawarkan kepada mereka.
+
+Bagi kesalahan pertama di bawah Seksyen 42 Akta Pengangkutan Jalan 1987, pesalah boleh dikenakan denda antara RM2,000 hingga RM10,000.
+
+### Pesanan JPJ kepada ibu bapa
+
+Pesanan JPJ dalam kes ini sangat jelas. Jika anak belum pulang ke rumah sehingga tengah malam, ibu bapa perlu sedar bahawa ada sesuatu yang tidak kena. Ibu bapa juga diingatkan supaya mengetahui ke mana anak pergi dan dengan siapa mereka keluar, serta tidak menganggap anak selamat semata-mata kerana mereka keluar bersama rakan.
+
+Pesanan ini kedengaran mudah, tetapi dalam kehidupan yang sibuk, ramai ibu bapa terlepas pandang. Ada yang tertidur awal kerana penat bekerja. Ada yang menganggap anak berada di rumah kawan. Ada juga yang tidak perasan motosikal di rumah sudah tiada.
+
+### Kenapa remaja awal mudah terpengaruh
+
+Usia 13 hingga 15 tahun ialah fasa apabila anak mula mahu merasa diri sudah dewasa. Mereka sangat mementingkan penerimaan rakan sebaya. Jika rakan-rakan berkumpul di atas motosikal pada waktu malam, keinginan untuk turut serta menjadi sangat kuat, walaupun mereka tahu ia salah.
+
+Di sinilah peranan ibu bapa menjadi penting. Memarahi anak sahaja tidak mencukupi. Anak perlu merasakan bahawa rumah ialah tempat yang selamat untuk bercakap, supaya mereka lebih terbuka menceritakan apa yang berlaku di luar.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Tetapkan waktu pulang yang jelas.** Bincang bersama anak dan persetujui waktu pulang. Jika mereka lewat, hubungi segera dan jangan tunggu sehingga pagi.
+2. **Kenali rakan-rakan anak.** Ajak rakan anak datang ke rumah. Ketahui nama mereka dan, jika boleh, kenali ibu bapa mereka juga.
+3. **Simpan kunci kenderaan dengan selamat.** Ramai remaja menggunakan motosikal ayah atau abang tanpa disedari. Simpan kunci di tempat yang hanya diketahui oleh orang dewasa, terutamanya pada waktu malam.
+4. **Ingatkan tentang had umur lesen.** Remaja berusia 14 tahun belum layak memiliki lesen memandu. Terangkan bahawa peraturan ini wujud untuk melindungi nyawa mereka, bukan untuk menyekat keseronokan.
+5. **Perhatikan perubahan tingkah laku.** Anak yang tiba-tiba kerap keluar malam, mempunyai wang yang tidak dapat dijelaskan, atau terlalu berahsia tentang telefon mungkin memerlukan perhatian lebih.
+6. **Berikan alternatif yang sihat.** Remaja memerlukan saluran untuk tenaga dan rasa ingin tahu mereka. Sukan, kelab sekolah atau aktiviti keluarga pada hujung minggu boleh mengisi masa lapang mereka.
+
+### Pantau tanpa merosakkan kepercayaan
+
+Ada ibu bapa yang bimbang pemantauan akan membuatkan anak rasa tidak dipercayai. Kuncinya ialah keterbukaan. Terangkan kepada anak bahawa ibu bapa mahu tahu di mana mereka berada kerana mereka penting, bukan kerana mereka disyaki. Apabila anak membesar dengan rutin melaporkan lokasi dan waktu pulang, ia menjadi kebiasaan yang biasa, bukan satu hukuman.
+
+Perbualan juga lebih berkesan apabila dilakukan dalam suasana tenang. Gunakan berita seperti ini sebagai pembuka bicara. Tanya pendapat anak tentang kes tersebut dan dengar jawapan mereka tanpa terus menghakimi.
+
+### Soalan lazim
+
+**Berapakah denda bagi kesalahan lumba haram kali pertama?** Menurut JPJ, kesalahan pertama di bawah Seksyen 42 Akta Pengangkutan Jalan 1987 boleh dikenakan denda antara RM2,000 hingga RM10,000.
+
+**Bilakah ibu bapa patut mula risau jika anak belum pulang?** JPJ menasihatkan bahawa jika anak belum pulang sehingga tengah malam, ibu bapa perlu sedar ada sesuatu yang tidak kena dan segera bertindak.
+
+**Adakah kanak-kanak di bawah 14 tahun juga terlibat?** Ya. JPJ memaklumkan bahawa mereka turut menemui kanak-kanak seawal usia 10 tahun yang terlibat dalam aktiviti lumba haram.
+
+### Penutup
+
+Kes empat pelajar perempuan ini mengingatkan kita bahawa risiko jalan raya tidak lagi terhad kepada remaja lelaki. Soalan yang perlu kita tanya bukanlah sama ada anak kita pandai menunggang motosikal, tetapi sama ada kita tahu di mana anak kita berada sekarang. Kenali rakan mereka, tetapkan waktu pulang, simpan kunci dengan baik, dan yang paling penting, terus bercakap dengan anak.
+
+Sumber: [Kosmo: Empat pelajar perempuan ditahan jadi mat rempit](https://www.kosmo.com.my/2026/12/26/empat-pelajar-perempuan-ditahan-jadi-mat-rempit/), [Buletin TV3: Empat pelajar perempuan 14 tahun ditahan sertai lumba haram](https://www.buletintv3.my/nasional/empat-pelajar-perempuan-14-tahun-ditahan-sertai-lumba-haram/), [The Sun: Four 14-year-old girls held over illegal motorcycle racing in Kelantan](https://thesun.my/news/four-14-year-old-girls-held-over-illegal-motorcycle-racing-in-kelantan/)
+
+## Artikel 81: Bayi 10 Bulan Antara Mangsa Jambatan Runtuh di Kemaman: Persediaan Banjir untuk Keluarga yang Ada Anak Kecil
+
+**Meta description:** Bayi 10 bulan antara 10 mangsa jambatan runtuh ketika banjir di Kemaman. Panduan persediaan banjir dan beg kecemasan untuk keluarga beranak kecil.
+
+**Keyword sekunder:** persediaan banjir anak kecil, beg kecemasan banjir bayi, jambatan runtuh Kemaman, keselamatan kanak-kanak musim tengkujuh, banjir Terengganu
+
+Seorang bayi berusia 10 bulan dan seorang kanak-kanak berusia tiga tahun berada antara 10 mangsa daripada tiga keluarga yang terperangkap selepas sebuah jambatan runtuh ketika banjir di Kemaman, Terengganu. Alhamdulillah, semuanya berjaya diselamatkan tanpa kecederaan. Namun sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, kejadian ini mengingatkan saya betapa pentingnya persediaan banjir untuk keluarga yang mempunyai anak kecil, kerana bayi dan kanak-kanak tidak mampu menunggu.
+
+### Apa yang berlaku
+
+Menurut laporan The Star dan Bernama pada 26 Disember 2026, kejadian berlaku di Kampung Bukit Harimau Menangis, Chukai, Kemaman, apabila sebuah jambatan runtuh akibat arus deras semasa banjir. Ketua Zon 2 Jabatan Bomba dan Penyelamat Terengganu, Rohaya Jamil, memaklumkan panggilan kecemasan diterima pada jam 1.10 tengah hari dan pasukan dari Balai Bomba dan Penyelamat Kerteh dikejarkan ke lokasi.
+
+Kesemua 10 mangsa, termasuk bayi berusia 10 bulan dan kanak-kanak berusia tiga tahun, dibawa ke pusat pemindahan sementara (PPS) di Sekolah Kebangsaan Kemasik. Paras air ketika itu dianggarkan sedalam satu meter dan operasi menyelamat yang berdepan arus deras selesai pada jam 5 petang. Sehingga jam 10 malam hari yang sama, seramai 251 mangsa banjir di daerah Kemaman telah dipindahkan ke enam PPS.
+
+### Kenapa anak kecil paling terkesan
+
+Orang dewasa boleh menahan lapar dan sejuk untuk beberapa jam. Bayi dan kanak-kanak kecil tidak boleh. Mereka memerlukan susu, lampin kering dan ubat pada waktu yang tetap. Mereka juga tidak memahami bahaya air deras dan mudah tergelincir atau dihanyutkan walaupun air kelihatan cetek.
+
+Dalam satu kisah yang dikongsi UNICEF Malaysia tentang kanak-kanak di Rantau Panjang, Kelantan, seorang kanak-kanak terjatuh dari bot kerana menyangka air banjir cetek, lalu dihanyutkan sebelum berjaya ditemui. Kisah ini menunjukkan betapa cepatnya keadaan boleh berubah.
+
+### Rutin keluarga yang memudahkan pemindahan
+
+Perkara yang menarik dalam kisah UNICEF tersebut ialah keluarga di kawasan berisiko banjir mempunyai rutin yang jelas apabila air mula naik. Mereka memasukkan barang penting ke dalam beg plastik, menyimpannya di tempat tinggi, dan bersedia untuk berpindah ke PPS. Kerana rutin ini sudah biasa dilakukan, mereka tidak panik apabila banjir benar-benar berlaku.
+
+### Senarai beg kecemasan untuk keluarga beranak kecil
+
+1. **Keperluan bayi.** Lampin pakai buang secukupnya, susu formula atau botol susu ibu, botol, air masak dan tisu basah.
+2. **Ubat-ubatan.** Ubat demam kanak-kanak, ubat harian ahli keluarga, plaster dan termometer.
+3. **Pakaian ganti.** Sekurang-kurangnya dua pasang pakaian untuk setiap anak, termasuk pakaian hangat dan selimut kecil.
+4. **Dokumen penting.** Sijil kelahiran, kad pengenalan, buku rekod kesihatan anak dan dokumen insurans, disimpan dalam beg plastik kalis air.
+5. **Makanan ringan dan air minuman.** Pilih makanan yang tahan lama dan mudah dimakan oleh kanak-kanak.
+6. **Lampu suluh, power bank dan wisel.** Peralatan ini membantu jika bekalan elektrik terputus atau anda perlu memberi isyarat kepada penyelamat.
+7. **Barang keselesaan anak.** Mainan kecil atau buku kegemaran boleh menenangkan anak di PPS.
+
+### Langkah keselamatan semasa banjir
+
+1. **Pantau amaran cuaca rasmi.** Ikuti amaran MetMalaysia dan arahan pihak berkuasa tempatan.
+2. **Berpindah awal.** Apabila diarahkan berpindah, lakukan segera. Jangan tunggu air naik ke paras lutut, terutamanya jika membawa bayi.
+3. **Jangan redah air deras.** Elakkan menyeberangi jambatan kecil atau jalan yang ditenggelami air semasa arus kuat.
+4. **Larang anak bermain air banjir.** Air yang kelihatan cetek boleh menghanyutkan kanak-kanak, dan air banjir juga kotor serta berisiko kepada kesihatan.
+5. **Simpan barang di tempat tinggi.** Barang elektrik, dokumen dan buku sekolah anak perlu dialihkan ke tempat yang lebih tinggi lebih awal.
+
+### Soalan lazim
+
+**Bilakah masa terbaik untuk menyediakan beg kecemasan?** Sebaik-baiknya sebelum musim tengkujuh bermula. Jika belum, sediakan segera, terutamanya bagi keluarga yang tinggal di kawasan rendah atau berhampiran sungai.
+
+**Apakah barang paling penting untuk bayi dalam beg kecemasan?** Susu, lampin, ubat demam dan pakaian ganti. Barang-barang ini sukar diperoleh dengan segera ketika banjir.
+
+**Perlukah saya menunggu arahan sebelum berpindah?** Ikuti arahan pihak berkuasa, tetapi jika air naik dengan cepat dan anda mempunyai bayi atau anak kecil, berpindah lebih awal ke tempat selamat ialah pilihan yang lebih bijak.
+
+### Penutup
+
+Kejadian jambatan runtuh di Kemaman berakhir dengan selamat, tetapi ia menjadi peringatan penting kepada semua ibu bapa. Musim tengkujuh masih panjang. Sediakan satu beg kecemasan untuk keluarga hari ini, bincang rutin pemindahan bersama anak-anak, dan jangan sesekali membiarkan anak bermain dalam air banjir. Semoga semua mangsa banjir dipermudahkan urusan.
+
+Sumber: [The Star: Floods: Infant among 10 evacuated after bridge collapses in Kemaman](https://www.thestar.com.my/news/nation/2026/12/26/floods-infant-among-10-evacuated-after-bridge-collapses-in-kemaman), [Bernama melalui Media Selangor: Banjir: 10 mangsa termasuk bayi diselamatkan selepas jambatan runtuh di Kemaman](https://mediaselangor.com/ms/2026/12/414871), [UNICEF Malaysia: Melindungi kanak-kanak pada musim banjir](https://www.unicef.org/malaysia/stories/melindungi-kanak-kanak-pada-musim-banjir)
+
+## Artikel 82: Kanak-kanak 11 Tahun Cedera Ketika Mendaki di Shah Alam: Panduan Keselamatan Hiking Bersama Anak
+
+**Meta description:** Kanak-kanak 11 tahun cedera ketika mendaki di Hutan Komuniti Shah Alam. Panduan keselamatan hiking bersama anak semasa cuti sekolah.
+
+**Keyword sekunder:** hiking bersama anak, keselamatan mendaki kanak-kanak, Hutan Komuniti Shah Alam, aktiviti cuti sekolah, kasut hiking kanak-kanak
+
+Seorang kanak-kanak lelaki berusia 11 tahun cedera di buku lali selepas tergelincir ketika mendaki bersama keluarganya di Hutan Komuniti Shah Alam. Anggota bomba terpaksa membawanya turun sejauh kira-kira 900 meter ke kaki bukit. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sangat menyokong aktiviti hiking bersama anak, tetapi kejadian ini mengingatkan kita bahawa persediaan keselamatan perlu difikirkan sebelum langkah pertama di trek.
+
+### Apa yang berlaku
+
+Menurut laporan The Star dan Malay Mail pada 24 Disember 2026, kejadian berlaku pada pagi hari yang sama di Hutan Komuniti Shah Alam, Setia Alam. Ketua Cawangan Pusat Gerakan Operasi Jabatan Bomba dan Penyelamat Selangor, Hamdan Hamzah, memaklumkan pihaknya menerima panggilan pada kira-kira jam 11.22 pagi dan anggota dari Balai Bomba dan Penyelamat Bukit Jelutong dikejarkan ke lokasi.
+
+Kanak-kanak tersebut mengalami kecederaan di buku lali kanan selepas tergelincir ketika mendaki bukit bersama keluarganya. Lokasi kejadian dianggarkan 900 meter dari kaki bukit. Beliau kemudiannya diserahkan kepada anggota Kementerian Kesihatan di Shah Alam untuk tindakan lanjut.
+
+### Kenapa hiking tetap aktiviti yang baik untuk anak
+
+Hiking membawa anak keluar dari skrin, mendedahkan mereka kepada alam semula jadi dan membina ketahanan fizikal. Ia juga masa berkualiti untuk keluarga berbual tanpa gangguan. Kejadian seperti ini bukan alasan untuk berhenti mendaki, tetapi peringatan supaya kita lebih bersedia.
+
+Trek bukit sering licin, terutamanya selepas hujan. Akar pokok, batu berlumut dan tanah merah boleh menyebabkan sesiapa sahaja tergelincir. Kanak-kanak pula cenderung berlari ke hadapan dan kurang memerhatikan langkah kaki mereka.
+
+### Langkah praktikal sebelum dan semasa mendaki
+
+1. **Pilih kasut yang sesuai.** Elakkan selipar atau kasut sekolah yang tapaknya sudah licin. Kasut bertapak bergerigi memberikan cengkaman yang lebih baik di trek.
+2. **Pilih trek mengikut umur dan stamina anak.** Jangan memilih trek berdasarkan kemampuan orang dewasa atau rakan. Mulakan dengan trek pendek dan mudah.
+3. **Bawa beg kecemasan kecil.** Isikan air minuman, plaster, pembalut, makanan ringan dan telefon dengan bateri penuh.
+4. **Maklumkan rancangan kepada orang lain.** Beritahu ahli keluarga di rumah lokasi mendaki dan anggaran waktu turun.
+5. **Ajar anak berjalan dekat dengan orang dewasa.** Terutamanya ketika menuruni bukit, apabila kaki lebih mudah hilang keseimbangan.
+6. **Dengar isyarat badan anak.** Jika anak mengadu penat atau sakit kaki, berhenti berehat. Turun awal tidak menjadi masalah.
+7. **Tahu nombor kecemasan.** Jika berlaku kecederaan, hubungi 999 dan berikan lokasi yang tepat.
+
+### Apa yang perlu dilakukan jika anak cedera di trek
+
+Pertama, kekal tenang supaya anak juga tidak panik. Jangan paksa anak berjalan jika kakinya sakit atau bengkak, kerana ia boleh memburukkan kecederaan. Duduk di tempat yang selamat dan teduh, kemudian hubungi talian kecemasan. Jika ada pembalut, ia boleh digunakan untuk menyokong kawasan yang cedera sementara menunggu bantuan.
+
+Kejadian di Shah Alam menunjukkan bahawa jarak 900 meter terasa sangat jauh apabila anak tidak boleh berjalan. Sebab itu persediaan sebelum mendaki sangat penting.
+
+### Jadikan hiking peluang belajar tentang keselamatan
+
+Setiap kali mendaki, ambil peluang untuk mengajar anak tentang keselamatan diri. Tunjukkan kepada mereka bahagian trek yang licin dan terangkan kenapa perlu berhati-hati. Ajar mereka membaca papan tanda laluan dan kekal di trek yang ditetapkan. Bagi anak yang lebih besar, latih mereka mengenal pasti lokasi, contohnya dengan mengingati nama trek atau penanda yang dilalui, supaya mereka boleh memberikan maklumat jika berlaku kecemasan.
+
+Anak juga boleh diberi tanggungjawab kecil, seperti membawa botol air sendiri atau mengingatkan ahli keluarga supaya berehat. Tanggungjawab seperti ini membina rasa yakin dan menjadikan mereka lebih peka terhadap keselamatan diri serta orang lain. Selepas pulang, berbual tentang pengalaman hari itu: bahagian mana yang paling seronok dan bahagian mana yang paling mencabar. Perbualan ini membantu anak memproses pengalaman dan bersedia untuk pendakian seterusnya.
+
+### Soalan lazim
+
+**Pada usia berapakah anak boleh mula mendaki?** Kanak-kanak kecil boleh mula dengan laluan pendek dan landai bersama pengawasan orang dewasa. Pilih trek mengikut stamina dan pengalaman anak, bukan berdasarkan umur semata-mata.
+
+**Apakah kasut terbaik untuk anak mendaki?** Kasut sukan atau kasut hiking yang mempunyai tapak bergerigi dan saiz yang selesa. Elakkan selipar dan kasut bertapak licin.
+
+**Apakah yang perlu dibawa ketika mendaki bersama anak?** Air minuman, makanan ringan, plaster, pembalut dan telefon dengan bateri penuh. Beritahu juga orang di rumah tentang lokasi dan anggaran waktu pulang.
+
+### Penutup
+
+Cuti sekolah ialah masa yang sesuai untuk membawa anak meneroka alam semula jadi. Namun, kejadian di Hutan Komuniti Shah Alam mengingatkan kita bahawa satu langkah yang tergelincir boleh mengubah hari yang ceria. Pakai kasut yang sesuai, pilih trek yang kena dengan anak, bawa keperluan asas, dan sentiasa berjalan dekat dengan mereka. Bukit itu tidak akan lari, jadi tidak perlu tergesa-gesa.
+
+Sumber: [The Star: Firemen rescue injured boy on Shah Alam forest trail](https://www.thestar.com.my/news/nation/2026/12/24/firemen-rescue-injured-boy-on-shah-alam-forest-trail), [Malay Mail: Firefighters carry 11-year-old boy injured during hike 900m down Shah Alam hill](https://www.malaymail.com/news/malaysia/2026/12/24/firefighters-carry-injured-11-year-old-boy-900m-down-shah-alam-hill/248364)

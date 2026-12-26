@@ -545,6 +545,27 @@
       "topic": "Pendidikan",
       "short": "Had pindahan CIMB dan belanja sekolah",
       "publish_at": "2026-12-26T20:34:00+08:00"
+    },
+    {
+      "slug": "rempit-remaja-perempuan-pantau-anak-keluar-malam",
+      "date": "2026-12-27",
+      "topic": "Keselamatan",
+      "short": "Remaja lumba haram dan keluar malam",
+      "publish_at": "2026-12-27T12:34:00+08:00"
+    },
+    {
+      "slug": "persediaan-banjir-bayi-anak-kecil-jambatan-runtuh-kemaman",
+      "date": "2026-12-27",
+      "topic": "Kecemasan",
+      "short": "Persediaan banjir untuk anak kecil",
+      "publish_at": "2026-12-27T16:36:00+08:00"
+    },
+    {
+      "slug": "keselamatan-hiking-bersama-anak-shah-alam",
+      "date": "2026-12-27",
+      "topic": "Keselamatan",
+      "short": "Keselamatan hiking bersama anak",
+      "publish_at": "2026-12-27T20:40:00+08:00"
     }
   ]
 }
