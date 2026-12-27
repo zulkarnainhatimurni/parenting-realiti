@@ -4881,3 +4881,186 @@ Anak juga boleh diberi tanggungjawab kecil, seperti membawa botol air sendiri at
 Cuti sekolah ialah masa yang sesuai untuk membawa anak meneroka alam semula jadi. Namun, kejadian di Hutan Komuniti Shah Alam mengingatkan kita bahawa satu langkah yang tergelincir boleh mengubah hari yang ceria. Pakai kasut yang sesuai, pilih trek yang kena dengan anak, bawa keperluan asas, dan sentiasa berjalan dekat dengan mereka. Bukit itu tidak akan lari, jadi tidak perlu tergesa-gesa.
 
 Sumber: [The Star: Firemen rescue injured boy on Shah Alam forest trail](https://www.thestar.com.my/news/nation/2026/12/24/firemen-rescue-injured-boy-on-shah-alam-forest-trail), [Malay Mail: Firefighters carry 11-year-old boy injured during hike 900m down Shah Alam hill](https://www.malaymail.com/news/malaysia/2026/12/24/firefighters-carry-injured-11-year-old-boy-900m-down-shah-alam-hill/248364)
+
+
+## Artikel 83: Bahaya Kanak-kanak Bermain Air Banjir: Penyakit yang Tidak Kelihatan dan Cara Ibu Bapa Melindungi Anak
+
+**Meta description:** Bahaya kanak-kanak bermain air banjir: kencing tikus, kolera, demam kepialu dan hepatitis A. Panduan ibu bapa ketika banjir melanda.
+
+**Keyword sekunder:** anak main air banjir, penyakit bawaan air banjir, leptospirosis kanak-kanak, keselamatan anak ketika banjir, tips banjir untuk ibu bapa
+
+Bahaya kanak-kanak bermain air banjir sering dipandang ringan. Bagi anak-anak, air yang bertakung di depan rumah kelihatan seperti kolam percuma. Mereka ketawa, berlari dan terjun tanpa memikirkan apa yang ada di dalam air itu. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya faham betapa sukarnya menghalang anak yang sedang seronok. Namun, apabila banjir kembali melanda beberapa negeri di Pantai Timur pada hujung Disember ini, amaran pihak berkuasa wajar kita ambil serius.
+
+### Amaran terkini daripada Angkatan Pertahanan Awam
+
+Pada 27 Disember 2026, Angkatan Pertahanan Awam Malaysia (APM) Daerah Kuantan menasihati ibu bapa supaya memantau pergerakan anak-anak dan melarang mereka bermain atau meranduk air banjir. Menurut APM, air banjir boleh tercemar dengan bahan kimia, kumbahan dan mikroorganisma yang boleh menyebabkan pelbagai penyakit serta membahayakan keselamatan.
+
+Pada hari yang sama, jumlah mangsa banjir di Kuantan meningkat kepada 293 orang daripada 96 keluarga di empat pusat pemindahan sementara (PPS), berbanding 228 orang pada pagi hari tersebut. Paras air di beberapa sungai di Pahang juga dilaporkan melepasi paras bahaya dan masih meningkat. APM turut mengingatkan penduduk di kawasan rendah supaya berpindah awal apabila diarahkan, kerana tindakan awal boleh mengurangkan risiko kehilangan nyawa.
+
+### Apa sebenarnya yang ada di dalam air banjir?
+
+Air banjir bukan sekadar air hujan. Menurut maklumat Kementerian Kesihatan Malaysia (KKM) yang dikongsi oleh Majlis Keselamatan Negara (MKN), air banjir bercampur dengan sisa kumbahan, limpahan tangki septik, bangkai haiwan, sampah dan sisa toksik dari kawasan industri atau pertanian.
+
+Antara penyakit bawaan air yang perlu diwaspadai ketika banjir ialah:
+
+1. **Leptospirosis (penyakit kencing tikus).** Bakteria daripada air kencing tikus boleh memasuki badan melalui luka atau calar pada kulit.
+2. **Kolera.** Jangkitan pada usus yang menyebabkan cirit-birit teruk.
+3. **Demam kepialu (tifoid).** Merebak melalui makanan dan minuman yang tercemar.
+4. **Hepatitis A.** Jangkitan hati yang juga merebak melalui makanan dan air yang tercemar.
+
+KKM menjelaskan bahawa kanak-kanak yang tidak memahami risiko sering tertelan air banjir ketika bermain. Ini boleh menyebabkan cirit-birit dan muntah yang akut, sehingga membawa kepada dehidrasi yang teruk. Kanak-kanak kecil lebih cepat kekurangan air badan berbanding orang dewasa, jadi keadaan ini perlu dirawat segera.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Larang anak bermain dalam air banjir.** Ini cara perlindungan paling berkesan. Terangkan kepada anak dengan bahasa yang mudah, contohnya air itu kotor dan ada kuman yang boleh membuat mereka sakit perut atau demam.
+2. **Tutup luka sebelum terpaksa meranduk.** Jika keluarga terpaksa melalui air banjir ketika berpindah, tutup luka atau calar pada kaki anak dengan pembalut kalis air.
+3. **Mandi dengan sabun selepas terkena air banjir.** Segera bersihkan badan anak dengan sabun dan air bersih. Jangan tunggu sehingga malam.
+4. **Pastikan makanan dan minuman bersih.** Masak makanan sehingga betul-betul masak dan pastikan air minuman selamat, terutamanya ketika berada di PPS.
+5. **Perhatikan tanda-tanda penyakit.** Dalam beberapa minggu selepas banjir, jika anak mengalami demam, sakit kepala atau sakit otot, bawa mereka berjumpa doktor. Beritahu doktor bahawa anak pernah terdedah kepada air banjir supaya pemeriksaan yang sesuai dapat dibuat.
+6. **Ikut arahan pemindahan awal.** Jangan tunggu air naik ke paras pinggang. Pemindahan lebih awal lebih selamat untuk anak-anak.
+
+### Menghalang anak tanpa memarahi
+
+Kanak-kanak memang tertarik kepada air. Daripada sekadar melarang, berikan aktiviti alternatif. Di rumah atau di PPS, bawa permainan kecil, buku cerita atau alat mewarna. Libatkan anak dalam tugasan ringan seperti menyusun barang keperluan keluarga. Apabila anak sibuk dan rasa dihargai, mereka kurang cenderung untuk menyelinap keluar bermain air.
+
+Anak yang lebih besar pula boleh diajak berbincang tentang mengapa banjir berbahaya. Tunjukkan berita banjir yang sesuai dengan usia mereka dan terangkan peranan pasukan penyelamat. Cara ini membina kesedaran, bukan sekadar ketakutan.
+
+### Soalan lazim
+
+**Bolehkah anak bermain air banjir jika airnya cetek?** Tidak digalakkan. Walaupun cetek, air banjir tetap tercemar dengan kumbahan dan kuman, dan arus boleh berubah dengan cepat tanpa amaran.
+
+**Apakah tanda awal leptospirosis yang perlu diperhatikan?** Antara tanda yang biasa ialah demam, sakit kepala dan sakit otot. Jika anak mengalami tanda-tanda ini selepas terdedah kepada air banjir, segera dapatkan rawatan dan maklumkan sejarah pendedahan kepada doktor.
+
+**Apakah yang perlu dilakukan jika anak tertelan air banjir?** Perhatikan jika anak muntah atau cirit-birit. Berikan air minuman bersih dengan kerap untuk mengelakkan dehidrasi dan dapatkan rawatan jika anak kelihatan lemah atau simptom berterusan.
+
+### Penutup
+
+Banjir datang hampir setiap tahun, tetapi risiko penyakit bawaan air sering dilupakan kerana ia tidak kelihatan. Amaran APM pada minggu ini mengingatkan kita bahawa ibu bapa ialah barisan pertahanan pertama. Awasi anak, ajar mereka tentang bahaya, dan bertindak segera jika mereka terdedah. Semoga semua keluarga yang terjejas banjir dipermudahkan urusan dan kekal selamat.
+
+Sumber: [Utusan Malaysia: Jangan biarkan anak bermain air banjir](https://www.utusan.com.my/nasional/2026/12/jangan-biarkan-anak-bermain-air-banjir/), [The Sun: Keep a close eye on children during floods, APM advises](https://thesun.my/news/malaysia-news/people-issues/keep-a-close-eye-on-children-during-floods-apm-advises/), [MKN: Bahaya di sebalik riang, ancaman penyakit bawaan air ketika banjir](https://www.mkn.gov.my/web/ms/2026/11/16/bahaya-di-sebalik-riang-ancaman-penyakit-bawaan-air-ketika-banjir/)
+
+
+## Artikel 84: Cuti Paterniti 7 Hari untuk Pekerja Swasta: Syarat Kelayakan yang Ramai Bapa Terlepas Pandang
+
+**Meta description:** Cuti paterniti 7 hari untuk pekerja swasta di bawah Akta Kerja 1955. Fahami syarat 12 bulan, notis 30 hari dan hak cuti bersalin 98 hari.
+
+**Keyword sekunder:** cuti paterniti Malaysia, syarat cuti paterniti, Akta Kerja 1955 pindaan 2022, cuti bersalin 98 hari, hak pekerja ibu bapa
+
+Cuti paterniti 7 hari untuk pekerja swasta ialah hak yang diperkenalkan melalui pindaan Akta Kerja 1955 pada tahun 2022. Ramai bapa tahu tentang tujuh hari itu, tetapi tidak ramai yang menyemak syaratnya sehingga saat isteri hampir bersalin. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat minggu pertama selepas kelahiran sebagai antara tempoh paling penting dalam sesebuah keluarga. Oleh itu, fahamilah hak ini lebih awal supaya tidak terlepas.
+
+### Apa yang diperuntukkan oleh undang-undang
+
+Akta Kerja (Pindaan) 2022 memasukkan seksyen 60FA ke dalam Akta Kerja 1955. Peruntukan ini memberikan pekerja lelaki yang telah berkahwin cuti paterniti bergaji pada kadar gaji biasa selama tujuh hari berturut-turut bagi setiap kali kelahiran.
+
+Hak ini terhad kepada lima kali kelahiran, tanpa mengira bilangan isteri. Ini bermakna, kelahiran keenam dan seterusnya tidak lagi dilindungi oleh peruntukan ini.
+
+### Dua syarat yang sering terlepas pandang
+
+Ramai bapa menganggap cuti ini automatik. Hakikatnya, akta menetapkan dua syarat yang perlu dipenuhi:
+
+1. **Tempoh perkhidmatan sekurang-kurangnya 12 bulan.** Pekerja mesti telah bekerja dengan majikan yang sama sekurang-kurangnya dua belas bulan sebelum cuti paterniti bermula. Jika anda baru bertukar kerja enam bulan sebelum isteri bersalin, anda tidak layak di bawah peruntukan ini.
+2. **Notis kepada majikan.** Pekerja perlu memaklumkan majikan tentang kehamilan isteri sekurang-kurangnya 30 hari sebelum tarikh jangkaan bersalin, atau secepat mungkin selepas kelahiran.
+
+Syarat kedua ini mudah dipenuhi, tetapi sering dilupakan kerana kesibukan menguruskan persiapan kelahiran. Jadikan ia sebahagian daripada senarai semak sebaik sahaja kehamilan disahkan.
+
+### Hak cuti bersalin dan perlindungan untuk isteri
+
+Pindaan yang sama turut menambah baik hak pekerja wanita. Tempoh cuti bersalin dinaikkan daripada 60 hari kepada 98 hari.
+
+Akta juga memperkenalkan seksyen 41A yang menjadikannya satu kesalahan bagi majikan untuk menamatkan perkhidmatan pekerja wanita yang hamil atau yang mengalami penyakit berkaitan kehamilan, kecuali atas sebab-sebab tertentu seperti salah laku atau penutupan perniagaan. Jika perkhidmatan pekerja itu ditamatkan, beban untuk membuktikan bahawa penamatan itu bukan kerana kehamilan terletak pada majikan.
+
+### Skop pemakaian
+
+Akta Kerja 1955 terpakai kepada pekerja sektor swasta di Semenanjung Malaysia dan Wilayah Persekutuan Labuan. Pekerja di Sabah dan Sarawak tertakluk kepada undang-undang buruh negeri masing-masing, manakala penjawat awam tertakluk kepada peraturan Jabatan Perkhidmatan Awam. Oleh itu, semak dengan bahagian sumber manusia di tempat kerja anda untuk kepastian.
+
+### Tips untuk bakal bapa
+
+1. **Semak tarikh mula bekerja.** Kira sama ada anda sudah melepasi 12 bulan perkhidmatan pada tarikh jangkaan bersalin. Jika sedang merancang untuk bertukar kerja, pertimbangkan perkara ini.
+2. **Hantar notis secara bertulis.** Maklumkan majikan melalui e-mel atau borang rasmi supaya ada rekod.
+3. **Rancang tugasan kerja lebih awal.** Serahkan tugasan penting kepada rakan sekerja sebelum tarikh jangkaan bersalin supaya anda benar-benar dapat berehat bersama keluarga.
+4. **Gunakan tujuh hari itu sepenuhnya untuk keluarga.** Bantu isteri berehat, uruskan anak-anak lain, dan bina ikatan awal dengan bayi.
+5. **Bincang dengan isteri tentang pembahagian tugas.** Rancang siapa yang akan membantu selepas tempoh cuti tamat, sama ada ahli keluarga atau penjaga.
+
+### Mengapa minggu pertama itu penting
+
+Dalam pengalaman saya bersama kanak-kanak dan keluarga, minggu pertama selepas kelahiran adalah tempoh peralihan yang besar. Ibu sedang dalam proses pemulihan, bayi baru belajar menyusu, dan anak sulung pula mungkin berasa kurang diberi perhatian. Kehadiran bapa pada waktu ini membantu mengurangkan beban ibu dan memberi rasa selamat kepada anak-anak yang lebih besar.
+
+Bapa boleh mengambil alih tugasan seperti menghantar anak sulung ke tadika, menyediakan makanan, atau sekadar meluangkan masa bermain dengan abang dan kakak supaya mereka tidak berasa terpinggir. Perkara kecil seperti ini memberi kesan besar kepada kesejahteraan seluruh keluarga.
+
+### Soalan lazim
+
+**Adakah cuti paterniti 7 hari boleh dipecahkan?** Akta menyebut tujuh hari berturut-turut bagi setiap kelahiran. Sebarang susunan lain bergantung kepada polisi majikan yang mungkin lebih baik daripada akta.
+
+**Saya baru bekerja 10 bulan. Adakah saya layak?** Di bawah seksyen 60FA, syaratnya ialah sekurang-kurangnya 12 bulan dengan majikan yang sama sebelum cuti bermula. Namun, sesetengah majikan menawarkan faedah lebih baik, jadi semak kontrak dan polisi syarikat.
+
+**Bilakah saya perlu memaklumkan majikan?** Sekurang-kurangnya 30 hari sebelum tarikh jangkaan bersalin, atau secepat mungkin selepas kelahiran jika tidak sempat.
+
+### Penutup
+
+Cuti paterniti tujuh hari mungkin kelihatan singkat, tetapi ia hak yang bernilai untuk keluarga. Jangan biarkan hak ini terlepas hanya kerana tidak memenuhi syarat notis atau tidak menyemak tempoh perkhidmatan. Rancang lebih awal, maklumkan majikan secara bertulis, dan gunakan setiap hari itu untuk menyokong isteri serta anak-anak.
+
+Sumber: [Akta Kerja (Pindaan) 2022, Akta A1651 (JTKSM)](https://jtksm.mohr.gov.my/sites/default/files/2023-03/1.%20Akta%20Kerja%20%28Pindaan%29%202022%20A1651%20BM_0.pdf)
+
+
+## Artikel 85: Bahaya Bateri Butang kepada Bayi dan Kanak-kanak: Tindakan Segera Jika Anak Tertelan
+
+**Meta description:** Bahaya bateri butang kepada bayi dan kanak-kanak: boleh membakar esofagus dalam 2 jam. Ketahui tanda, tindakan segera dan cara mencegah di rumah.
+
+**Keyword sekunder:** anak telan bateri, bateri litium syiling, keselamatan bayi di rumah, kecemasan kanak-kanak, bahaya barang kecil di rumah
+
+Bahaya bateri butang kepada bayi dan kanak-kanak jarang terlintas di fikiran ibu bapa. Bateri bulat yang kecil ini ada dalam banyak barang di rumah kita, daripada alat kawalan jauh televisyen hingga kunci kereta. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sering melihat betapa pantasnya bayi yang baru merangkak memasukkan apa sahaja ke dalam mulut. Bateri butang ialah antara barang paling berbahaya jika tertelan.
+
+### Mengapa bateri butang sangat berbahaya
+
+Menurut American Academy of Pediatrics (AAP), apabila bateri butang tersangkut di esofagus, ia boleh menyebabkan tindak balas kimia yang merosakkan atau membakar dinding esofagus dalam masa dua jam sahaja.
+
+AAP menerangkan bahawa apabila bateri bersentuhan dengan cecair badan seperti air liur, ia menghasilkan arus elektrik yang membentuk sejumlah kecil natrium hidroksida, sejenis bahan menghakis yang serupa dengan peluntur kuat. Bateri litium syiling berdiameter 20 milimeter dianggap paling berbahaya kerana saiznya hampir sama dengan saluran esofagus kanak-kanak kecil. Semakin tinggi voltan bateri, semakin cepat kecederaan berlaku.
+
+AAP juga mengingatkan bahawa bateri yang sudah tidak berfungsi masih boleh mencederakan kanak-kanak. Bateri butang yang tersumbat di dalam hidung atau telinga juga boleh menyebabkan kerosakan teruk.
+
+### Simptom yang mengelirukan
+
+Antara perkara paling membimbangkan ialah simptom mungkin langsung tidak kelihatan, atau menyerupai jangkitan biasa. Anak mungkin terus bermain seperti biasa selepas tertelan bateri. Kerana itu, ibu bapa tidak boleh menunggu sehingga anak menunjukkan tanda sakit.
+
+Selepas rawatan atau jika bateri sedang keluar secara semula jadi, AAP menasihatkan ibu bapa menghubungi doktor jika anak mengalami demam, sakit perut, muntah atau terdapat darah dalam najis.
+
+### Tindakan segera jika anak disyaki tertelan bateri
+
+1. **Bawa anak ke unit kecemasan dengan segera.** Beritahu kakitangan perubatan bahawa anak mungkin tertelan bateri litium syiling. Biasanya, imbasan X-ray akan dilakukan untuk menentukan kedudukan bateri.
+2. **Madu dalam perjalanan, dengan syarat.** AAP menyatakan kanak-kanak berumur lebih 12 bulan yang boleh menelan cecair boleh diberikan dua sudu kecil madu, sehingga enam kali dengan selang lebih kurang 10 minit. Jangan beri madu kepada bayi bawah umur satu tahun.
+3. **Jangan lambatkan perjalanan ke hospital semata-mata untuk mencari madu.** Masa sangat kritikal.
+4. **Jangan paksa anak muntah.** Selain madu, jangan beri makanan atau minuman lain. Jika anak muntah, jangan beri dos madu seterusnya.
+
+### Barang di rumah yang mengandungi bateri butang
+
+Senarai daripada AAP menunjukkan bateri butang ada dalam lebih banyak barang daripada yang kita sangka:
+
+1. Alat kawalan jauh televisyen dan penghawa dingin
+2. Kunci kereta dan alat kawalan pintu pagar
+3. Jam tangan dan barang kemas elektronik
+4. Termometer dan penimbang badan digital
+5. Kalkulator dan alat bantu pendengaran
+6. Mainan, permainan dan kasut atau pakaian berlampu
+7. Kad ucapan bermuzik, lilin LED dan perhiasan bercahaya
+
+### Langkah pencegahan di rumah
+
+1. **Pastikan penutup bateri ketat.** Periksa semua alat yang menggunakan bateri butang. Jika penutupnya longgar, tampal dengan pita pelekat.
+2. **Simpan bateri ganti di tempat berkunci dan tinggi.** Jangan biarkan bateri ganti di dalam laci yang mudah dibuka kanak-kanak.
+3. **Pilih pembungkusan kalis kanak-kanak.** Sesetengah bateri dijual dalam bungkusan yang memerlukan gunting untuk dibuka.
+4. **Buang bateri lama dengan betul.** Balut bateri dengan pita pelekat dan buang di tong sampah di luar rumah, atau hantar untuk dikitar semula.
+5. **Berhati-hati dengan mainan murah.** Jangan anggap setiap barang berbateri yang masuk ke rumah selamat untuk kanak-kanak. Periksa penutup bateri sebelum memberikannya kepada anak.
+
+### Soalan lazim
+
+**Berapa cepat bateri butang boleh mencederakan anak?** Menurut AAP, bateri litium syiling yang tersangkut di esofagus boleh membakar dinding esofagus dalam masa dua jam.
+
+**Bolehkah saya beri madu kepada bayi berumur 10 bulan yang tertelan bateri?** Tidak. Nasihat madu AAP hanya untuk kanak-kanak berumur lebih 12 bulan yang boleh menelan cecair. Bawa bayi terus ke unit kecemasan.
+
+**Bagaimana jika bateri masuk ke dalam hidung atau telinga?** Bawa anak berjumpa doktor dengan segera. Bateri yang tersumbat di hidung atau telinga juga boleh menyebabkan kerosakan teruk.
+
+### Penutup
+
+Bateri butang kelihatan tidak berbahaya kerana saiznya kecil, tetapi kesannya kepada kanak-kanak boleh menjadi serius dalam masa yang singkat. Luangkan sepuluh minit hari ini untuk memeriksa semua alat berbateri di rumah, ketatkan penutupnya dan simpan bateri ganti jauh daripada jangkauan anak. Pencegahan kecil ini boleh menyelamatkan nyawa.
+
+Sumber: [HealthyChildren.org (AAP): What Parents Need to Know about Button and Lithium Coin Batteries](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/What-Parents-Need-to-Know-about-Button-and-Lithium-Coin-Batteries.aspx), [HealthyChildren.org (AAP): Button Battery Injuries in Children, A Growing Risk](https://healthychildren.org/English/safety-prevention/at-home/Pages/Button-Battery-Injuries-in-Children-A-Growing-Risk.aspx)
