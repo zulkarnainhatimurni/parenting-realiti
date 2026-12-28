@@ -5064,3 +5064,124 @@ Senarai daripada AAP menunjukkan bateri butang ada dalam lebih banyak barang dar
 Bateri butang kelihatan tidak berbahaya kerana saiznya kecil, tetapi kesannya kepada kanak-kanak boleh menjadi serius dalam masa yang singkat. Luangkan sepuluh minit hari ini untuk memeriksa semua alat berbateri di rumah, ketatkan penutupnya dan simpan bateri ganti jauh daripada jangkauan anak. Pencegahan kecil ini boleh menyelamatkan nyawa.
 
 Sumber: [HealthyChildren.org (AAP): What Parents Need to Know about Button and Lithium Coin Batteries](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/What-Parents-Need-to-Know-about-Button-and-Lithium-Coin-Batteries.aspx), [HealthyChildren.org (AAP): Button Battery Injuries in Children, A Growing Risk](https://healthychildren.org/English/safety-prevention/at-home/Pages/Button-Battery-Injuries-in-Children-A-Growing-Risk.aspx)
+
+## Artikel 86: Keselamatan Air Terjun dan Sungai untuk Kanak-kanak: Pengajaran daripada Insiden di Air Terjun Makiau, Sandakan
+
+**Meta description:** Dua kanak-kanak hampir lemas di Air Terjun Makiau, Sandakan. Panduan keselamatan air terjun dan sungai untuk ibu bapa sebelum membawa anak berkelah.
+
+**Keyword sekunder:** cara selamatkan orang lemas, kanak-kanak lemas di sungai, tips berkelah di air terjun, kelas renang kanak-kanak, kepala air
+
+Keselamatan air terjun dan sungai untuk kanak-kanak sepatutnya menjadi perkara pertama yang kita fikirkan setiap kali merancang aktiviti berkelah bersama keluarga. Pada petang 28 Disember 2026, dua kanak-kanak hampir lemas di Air Terjun Makiau, Sandakan. Seorang pemuda berusia 20 tahun terjun untuk menyelamatkan mereka. Kedua-dua kanak-kanak itu berjaya diselamatkan, namun pemuda tersebut sendiri tenggelam dan disahkan meninggal dunia di lokasi. Semoga Allah mencucuri rahmat ke atas rohnya atas pengorbanan yang besar itu.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, berita seperti ini sangat dekat di hati. Kita semua mahu anak-anak gembira bermain air, tetapi kita juga perlu faham bahawa air yang kelihatan tenang boleh berubah menjadi bahaya dalam beberapa saat.
+
+### Apa yang berlaku di Air Terjun Makiau
+
+Menurut laporan Malay Mail dan Free Malaysia Today yang memetik Jabatan Bomba dan Penyelamat Malaysia (JBPM) Sabah, Balai Bomba dan Penyelamat Sandakan menerima panggilan kecemasan melalui talian NG999 pada jam 2.30 petang. Pasukan tiba di lokasi kira-kira lapan minit kemudian. Pasukan penyelam memulakan operasi mencari pada jam 3.31 petang dan menemui mangsa kira-kira 15 minit kemudian. Pegawai perubatan Kementerian Kesihatan Malaysia mengesahkan mangsa meninggal dunia di lokasi, dan operasi tamat pada jam 4 petang.
+
+Butiran lanjut tentang umur kanak-kanak itu tidak dinyatakan dalam laporan rasmi, dan saya tidak akan berspekulasi mengenainya. Yang penting bagi kita sebagai ibu bapa ialah pengajaran di sebalik kejadian ini.
+
+### Mengapa lemas sangat berbahaya kepada kanak-kanak
+
+Pertubuhan Kesihatan Sedunia (WHO) menyatakan bahawa lemas ialah punca kematian keempat bagi kanak-kanak berumur 1 hingga 4 tahun, dan punca ketiga bagi kanak-kanak berumur 5 hingga 14 tahun. WHO juga menjelaskan bahawa kanak-kanak kecil belum mempunyai keupayaan menilai risiko dan kebanyakannya belum memiliki kemahiran berenang serta keselamatan air. Risiko meningkat apabila kanak-kanak berada di dalam atau berhampiran air tanpa pengawasan aktif orang dewasa.
+
+Pengawasan aktif bermaksud mata kita sentiasa pada anak. Duduk di tepi tikar sambil melayan telefon bimbit bukan pengawasan aktif, walaupun kita berada hanya beberapa meter dari air.
+
+### Refleks yang paling berbahaya: terus terjun
+
+Apabila melihat kanak-kanak lemas, naluri hampir semua orang ialah terus terjun untuk menyelamatkan. Niat itu mulia, tetapi orang yang sedang panik di dalam air cenderung berpaut dan menarik sesiapa sahaja yang paling dekat. Tanpa latihan, penyelamat boleh menjadi mangsa kedua. Itulah sebabnya WHO menekankan kemahiran menyelamat dengan selamat, bukan sekadar keberanian.
+
+Langkah yang lebih selamat untuk orang awam yang tidak terlatih:
+
+1. **Jerit meminta bantuan** dan minta seseorang menghubungi 999 dengan segera.
+2. **Hulur sesuatu yang panjang** seperti kayu, dahan atau tali sambil kekal di tebing.
+3. **Baling sesuatu yang terapung** seperti botol plastik kosong, kotak penyejuk (cooler box) atau pelampung supaya mangsa boleh berpaut.
+4. **Jangan masuk ke dalam air** melainkan anda terlatih dan keadaan benar-benar selamat.
+
+### Senarai semak sebelum membawa anak ke air terjun atau sungai
+
+1. **Periksa cuaca di kawasan hulu.** Jika langit mendung atau hujan di kawasan bukit, jangan turun ke air walaupun kawasan anda cerah. Kepala air boleh datang dengan tiba-tiba.
+2. **Pakaikan jaket keselamatan** kepada kanak-kanak, terutamanya yang belum pandai berenang.
+3. **Lantik seorang penjaga air.** Tetapkan seorang dewasa yang khusus memerhati kanak-kanak di dalam air, dan bergilir setiap 15 hingga 20 minit. Telefon disimpan di dalam beg.
+4. **Kenal pasti kawasan cetek dan dalam** sebelum anak masuk ke air. Elakkan kawasan berbatu licin dan lubuk.
+5. **Simpan alat bantuan berhampiran**, seperti tali dan botol kosong yang boleh dibaling.
+
+### Ajar anak cara bertindak
+
+Kanak-kanak juga perlu diajar apa yang patut dilakukan jika melihat kawan lemas. Pesanan paling mudah ialah: jangan terjun, jerit dan panggil orang dewasa, kemudian baling sesuatu yang terapung. WHO turut menyarankan agar kanak-kanak usia sekolah diajar kemahiran asas berenang, keselamatan air dan cara menyelamat dengan selamat. Jika ada peluang, daftarkan anak dalam kelas renang yang dikendalikan jurulatih bertauliah.
+
+### Soalan lazim
+
+**Pada umur berapa anak patut mula belajar berenang?** WHO menyarankan pengajaran kemahiran asas berenang dan keselamatan air untuk kanak-kanak usia sekolah. Bagi kanak-kanak lebih kecil, pengawasan rapat dan halangan fizikal kekal sebagai perlindungan utama.
+
+**Adakah jaket keselamatan cukup untuk menjamin anak selamat?** Tidak. Jaket keselamatan membantu, tetapi ia tidak menggantikan pengawasan aktif orang dewasa sepanjang masa anak berada di dalam atau berhampiran air.
+
+**Apa perlu dilakukan jika saya tidak pandai berenang tetapi melihat orang lemas?** Jangan masuk ke dalam air. Jerit meminta bantuan, hubungi 999, dan hulur atau baling sesuatu yang terapung kepada mangsa dari tebing.
+
+### Penutup
+
+Kejadian di Air Terjun Makiau mengingatkan kita bahawa air boleh meragut nyawa dalam masa yang sangat singkat, malah nyawa orang yang berniat baik untuk menolong. Sebelum merancang berkelah, bincang dengan seluruh keluarga tentang peraturan keselamatan air, lantik penjaga air dan ajar anak-anak cara bertindak. Kongsikan panduan ini dengan ahli keluarga yang merancang aktiviti di sungai atau air terjun pada hujung tahun ini.
+
+Sumber: [Malay Mail: Man dies after saving two children from drowning at Sandakan waterfall](https://www.malaymail.com/news/malaysia/2026/12/28/man-dies-after-saving-two-children-from-drowning-at-sandakan-waterfall/248759), [Free Malaysia Today: Man dies saving 2 children at Sandakan waterfall](https://www.freemalaysiatoday.com/category/nation/2026/12/28/man-dies-saving-2-children-at-sandakan-waterfall), [WHO: Drowning fact sheet](https://www.who.int/news-room/fact-sheets/detail/drowning)
+
+## Artikel 87: Bahaya Magnet Kuat kepada Kanak-kanak dan Remaja: Apa Ibu Bapa Perlu Tahu Jika Anak Tertelan Magnet
+
+**Meta description:** Kanak-kanak tertelan lebih daripada satu magnet kuat boleh cedera serius. Kenali simptom, punca dan langkah segera menurut AAP.
+
+**Keyword sekunder:** anak tertelan magnet, mainan magnet bahaya, tindik palsu magnet, simptom tertelan magnet, keselamatan mainan kanak-kanak
+
+Bahaya magnet kuat kepada kanak-kanak sering dipandang ringan kerana bola atau kiub magnet kecil kelihatan seperti mainan biasa. Bayangkan seorang kanak-kanak berumur tiga tahun bermain di ruang tamu, terjumpa beberapa bola magnet kecil daripada set mainan abangnya, lalu menelan dua biji. Selepas itu dia kelihatan biasa sahaja. Situasi seperti ini boleh berlaku di mana-mana rumah, dan di sinilah bahayanya.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya dapati ramai ibu bapa sudah tahu tentang bahaya bateri butang, tetapi belum ramai yang sedar bahawa magnet kuat juga boleh membawa risiko yang sama serius. Musim hujung tahun pula ialah waktu banyak mainan dan hadiah baharu masuk ke rumah, jadi inilah masa yang sesuai untuk memeriksa semula.
+
+### Mengapa magnet kuat berbahaya jika tertelan
+
+Menurut American Academy of Pediatrics (AAP) melalui laman HealthyChildren.org, menelan lebih daripada satu magnet kuat boleh mengancam nyawa. Magnet-magnet itu boleh saling menarik di dalam sistem penghadaman dengan daya yang cukup kuat untuk menyebabkan kerosakan serius. Dalam banyak kes, kanak-kanak memerlukan pembedahan. AAP juga memberi amaran bahawa magnet boleh tersumbat di dalam hidung dan mencederakan saluran pernafasan.
+
+Data Suruhanjaya Keselamatan Produk Pengguna Amerika Syarikat (CPSC) yang dipetik AAP menganggarkan kira-kira 2,500 kes kanak-kanak tertelan magnet dirawat di jabatan kecemasan pada tahun 2021 akibat produk yang kini tertakluk kepada piawaian keselamatan baharu.
+
+### Simptom yang mengelirukan
+
+AAP menyenaraikan sakit perut, muntah dan demam sebagai simptom biasa. Masalahnya, simptom ini sangat lazim dalam kalangan kanak-kanak, jadi ibu bapa mungkin tidak terfikir anak telah menelan magnet. Kanak-kanak kecil pula mungkin tidak dapat menerangkan apa yang telah mereka masukkan ke dalam mulut.
+
+### Di mana magnet kuat biasa ditemui
+
+1. Set bola atau kiub magnet kecil yang mengandungi ratusan biji
+2. Mainan meja dewasa yang dipasarkan untuk hiburan atau melegakan tekanan
+3. Belon air guna semula yang menggunakan magnet kecil sebagai penutup
+4. Tindik palsu bermagnet untuk hidung atau mulut
+5. Mainan lama yang retak sehingga magnet di dalamnya boleh tercabut
+
+### Seorang lagi yang berisiko: anak remaja
+
+Bahaya ini bukan hanya untuk kanak-kanak kecil. AAP menasihatkan ibu bapa supaya berbincang dengan anak yang lebih besar dan remaja tentang risiko tindik palsu bermagnet. Tindik palsu ini biasanya dibuat daripada magnet kuat, dan ia boleh tertelan atau tersedut secara tidak sengaja. Remaja mungkin melihatnya sebagai aksesori fesyen yang tidak berbahaya, jadi perbualan yang terbuka dan tenang sangat penting.
+
+### Apa perlu dilakukan jika anak disyaki tertelan magnet
+
+1. **Jangan tunggu simptom muncul.** Bawa anak ke klinik atau unit kecemasan hospital dengan segera.
+2. **Maklumkan kepada doktor** jenis barang yang disyaki ditelan dan anggaran bilangannya.
+3. **Bawa contoh atau bungkusan produk** jika ada, supaya doktor tahu jenis magnet tersebut.
+
+AAP menegaskan bahawa kelewatan rawatan boleh menyebabkan kecederaan teruk pada perut, usus dan saluran penghadaman, malah boleh membawa maut.
+
+### Langkah pencegahan di rumah
+
+1. **Elakkan membeli set magnet kecil.** AAP menasihatkan supaya tidak menggunakan set magnet besar kerana sukar untuk mengetahui jika beberapa biji telah hilang.
+2. **Simpan dengan selamat.** Jika ada magnet kuat di rumah, AAP mencadangkan bekas berkunci di tempat yang tinggi atau tersembunyi.
+3. **Awasi semasa bermain.** Pastikan magnet disimpan sejurus selepas digunakan dan periksa lantai.
+4. **Periksa mainan secara berkala.** Cari retakan yang boleh menyebabkan magnet tercabut.
+5. **Berbincang dengan anak remaja** tentang bahaya tindik palsu bermagnet.
+
+### Soalan lazim
+
+**Adakah bahaya jika anak hanya menelan satu magnet?** AAP menekankan bahawa bahaya paling besar berlaku apabila lebih daripada satu magnet kuat ditelan. Walau bagaimanapun, ibu bapa sering tidak pasti berapa biji yang ditelan, jadi dapatkan nasihat doktor dengan segera.
+
+**Bagaimana saya tahu sama ada magnet itu jenis kuat?** Magnet kuat biasanya bersaiz kecil tetapi melekat dengan sangat kuat, seperti bola magnet dalam set mainan meja. Jika ragu-ragu, anggap ia berbahaya dan simpan jauh daripada kanak-kanak.
+
+**Apakah tindik palsu bermagnet selamat untuk remaja?** AAP memberi amaran bahawa tindik palsu bermagnet boleh tertelan atau tersedut, dan ia juga boleh menyepit kulit. Lebih baik dielakkan.
+
+### Penutup
+
+Magnet kuat kelihatan kecil dan menarik, tetapi kesannya kepada kanak-kanak dan remaja boleh menjadi sangat serius. Luangkan sedikit masa hari ini untuk memeriksa mainan dan hadiah baharu di rumah, simpan set magnet jauh daripada anak kecil, dan berbincang dengan anak remaja tentang tindik palsu bermagnet. Kongsikan maklumat ini dengan ahli keluarga yang mempunyai anak kecil dan remaja.
+
+Sumber: [HealthyChildren.org (AAP): How High-Powered Magnetic Toys Can Harm Children](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Dangers-of-Magnetic-Toys-and-Fake-Piercings.aspx)

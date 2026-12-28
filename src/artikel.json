@@ -587,6 +587,20 @@
       "topic": "Keselamatan",
       "short": "Bahaya bateri butang kepada bayi",
       "publish_at": "2026-12-28T20:34:00+08:00"
+    },
+    {
+      "slug": "keselamatan-air-terjun-sungai-kanak-kanak",
+      "date": "2026-12-29",
+      "topic": "Keselamatan",
+      "short": "Keselamatan air terjun untuk anak",
+      "publish_at": "2026-12-29T12:36:00+08:00"
+    },
+    {
+      "slug": "bahaya-magnet-kuat-kanak-kanak-tertelan",
+      "date": "2026-12-29",
+      "topic": "Keselamatan",
+      "short": "Bahaya anak tertelan magnet",
+      "publish_at": "2026-12-29T20:40:00+08:00"
     }
   ]
 }
