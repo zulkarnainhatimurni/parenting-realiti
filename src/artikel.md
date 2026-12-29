@@ -5185,3 +5185,182 @@ AAP menegaskan bahawa kelewatan rawatan boleh menyebabkan kecederaan teruk pada 
 Magnet kuat kelihatan kecil dan menarik, tetapi kesannya kepada kanak-kanak dan remaja boleh menjadi sangat serius. Luangkan sedikit masa hari ini untuk memeriksa mainan dan hadiah baharu di rumah, simpan set magnet jauh daripada anak kecil, dan berbincang dengan anak remaja tentang tindik palsu bermagnet. Kongsikan maklumat ini dengan ahli keluarga yang mempunyai anak kecil dan remaja.
 
 Sumber: [HealthyChildren.org (AAP): How High-Powered Magnetic Toys Can Harm Children](https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Dangers-of-Magnetic-Toys-and-Fake-Piercings.aspx)
+
+## Artikel 88: Tanda Awal Anak Remaja Terlibat Dadah: Panduan Ibu Bapa Selepas Kes Remaja di Pahang
+
+**Meta description:** Kenali tanda awal anak remaja terlibat dadah dan langkah yang ibu bapa boleh ambil dari kecil, selepas kes enam remaja ditahan di Jerantut.
+
+**Keyword sekunder:** remaja dan dadah, tanda anak ambil dadah, pantau pergaulan anak, methamphetamine remaja, pencegahan dadah keluarga
+
+Tanda awal anak remaja terlibat dadah jarang muncul secara tiba-tiba. Selalunya ia datang perlahan-lahan: anak yang dahulu suka duduk di rumah mula balik lewat malam, lebih banyak berkurung di dalam bilik, dan kurang bercakap dengan keluarga. Ramai ibu bapa menganggap perubahan ini sebahagian daripada fasa remaja. Kadang-kadang memang benar, tetapi kadang-kadang ia ialah isyarat yang perlu diberi perhatian lebih awal.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya percaya pencegahan dadah tidak bermula ketika anak berumur 16 tahun. Ia bermula jauh lebih awal, melalui hubungan dan komunikasi harian di rumah. Berita minggu ini mengingatkan saya betapa pentingnya perkara itu.
+
+### Apa yang berlaku di Jerantut
+
+Menurut laporan Malay Mail dan Portal Berita RTM yang diterbitkan pada 29 Disember 2026, polis menahan enam remaja lelaki berumur antara 13 hingga 16 tahun di sekitar bandar Jerantut, Pahang, pada 27 Disember kerana disyaki terlibat dalam kes kecurian tabung derma di dua buah masjid. Mereka terdiri daripada pelajar dan remaja yang tidak bekerja. Anggaran kerugian ialah RM500.
+
+Ujian saringan air kencing mendapati seorang suspek berumur 16 tahun positif methamphetamine. Kesemua mereka direman selama empat hari untuk siasatan. Ketua Polis Daerah Jerantut menasihatkan ibu bapa dan penjaga supaya sentiasa memantau pergerakan serta pergaulan anak-anak bagi mengelakkan mereka terjebak dalam aktiviti jenayah.
+
+Kes ini masih dalam siasatan, dan kita tidak tahu latar belakang setiap remaja tersebut. Apa yang boleh kita ambil ialah pengajaran untuk keluarga sendiri.
+
+### Mengapa remaja mudah terdedah
+
+Masa remaja ialah tempoh anak mencari identiti dan penerimaan. Pengaruh rakan sebaya menjadi sangat kuat, dan rasa ingin mencuba juga tinggi. Apabila anak menghabiskan banyak masa di luar tanpa pengawasan, terutamanya pada waktu malam, peluang untuk terdedah kepada pengaruh negatif turut meningkat. Kenyataan polis tentang memantau pergaulan anak mungkin kedengaran biasa, tetapi di situlah pintu masuk yang paling kerap.
+
+### Tanda awal yang sering terlepas pandang
+
+National Institute on Drug Abuse (NIDA), agensi kerajaan Amerika Syarikat yang mengkaji penyalahgunaan dadah, menyenaraikan beberapa perubahan yang wajar diberi perhatian oleh ibu bapa. NIDA juga mengingatkan bahawa ibu bapa sering terlepas pandang tanda-tanda ini kerana menyangka ia perkara biasa bagi remaja yang sedang membesar.
+
+1. **Bertukar kumpulan kawan secara tiba-tiba**, terutamanya kepada kawan yang ibu bapa tidak kenali.
+2. **Tidak lagi menjaga kebersihan dan penampilan diri.**
+3. **Prestasi akademik merosot** dan kerap ponteng kelas atau sekolah.
+4. **Hilang minat terhadap aktiviti yang dahulu digemari.**
+5. **Perubahan pola tidur dan makan.**
+6. **Perubahan tingkah laku tanpa sebab jelas**, seperti menjadi pendiam, kerap letih, murung atau mudah marah.
+7. **Hubungan dengan ahli keluarga dan kawan lama semakin renggang.**
+8. **Mula terlibat dalam masalah di sekolah atau dengan pihak berkuasa.**
+
+Satu tanda sahaja tidak semestinya bermaksud anak mengambil dadah. Namun, jika beberapa tanda muncul serentak, ibu bapa wajar bertindak.
+
+### Langkah yang ibu bapa boleh ambil
+
+1. **Bertindak awal.** NIDA menegaskan bahawa campur tangan awal ketika tanda pertama dikesan adalah sangat penting. Jangan tunggu sehingga anak ketagih baru mencari bantuan.
+2. **Elakkan pendekatan konfrontasi.** NIDA menyatakan bahawa "intervensi" secara serbuan atau konfrontasi tidak terbukti berkesan. Mulakan perbualan dalam suasana tenang dan tunjukkan bahawa anda mengambil berat.
+3. **Kenali kawan anak dan ibu bapa mereka.** Ini selari dengan nasihat polis supaya ibu bapa memantau pergaulan anak.
+4. **Tetapkan peraturan keluar malam yang jelas**, termasuk waktu balik dan dengan siapa anak keluar.
+5. **Dapatkan nasihat profesional.** Jika anda mengesyaki anak terlibat dengan dadah, bawa anak berjumpa doktor atau klinik kesihatan untuk penilaian dan nasihat lanjut. NIDA juga mengingatkan bahawa masalah seperti kemurungan boleh berlaku bersama penyalahgunaan bahan.
+
+### Pencegahan bermula dari kecil
+
+Pada pendapat saya, benteng paling kuat ialah hubungan yang baik antara ibu bapa dan anak. Biasakan berbual setiap hari sejak anak masih kecil, walaupun hanya sepuluh minit ketika makan malam. Tanya tentang kawan-kawannya, apa yang menggembirakan dan apa yang merisaukan dia. Anak yang terbiasa bercerita sejak kecil lebih mudah berterus terang apabila meningkat remaja. Berikan juga ruang untuk aktiviti yang sihat seperti sukan, kelas kemahiran atau aktiviti komuniti, supaya masa lapang mereka terisi dengan perkara yang bermakna.
+
+### Soalan lazim
+
+**Adakah perubahan mood anak remaja semestinya tanda dadah?** Tidak. Perubahan emosi adalah lazim dalam kalangan remaja. Namun, jika perubahan itu disertai beberapa tanda lain seperti bertukar kawan secara tiba-tiba, ponteng sekolah dan hubungan keluarga semakin renggang, ibu bapa wajar mendapatkan nasihat lanjut.
+
+**Bagaimana memulakan perbualan tentang dadah dengan anak?** Pilih masa yang tenang, bukan ketika marah. Gunakan soalan terbuka, dengar tanpa menghakimi, dan kongsi kebimbangan anda dengan jujur. NIDA mengingatkan bahawa pendekatan konfrontasi tidak terbukti berkesan.
+
+**Ke mana saya boleh mendapatkan bantuan?** Mulakan dengan doktor atau klinik kesihatan berhampiran untuk penilaian dan nasihat. Agensi Antidadah Kebangsaan (AADK) juga merupakan agensi kerajaan yang bertanggungjawab dalam pencegahan dan pemulihan dadah di Malaysia.
+
+### Penutup
+
+Kes di Jerantut ialah peringatan bahawa remaja seawal 13 tahun boleh terdedah kepada jenayah dan dadah. Kita tidak perlu panik, tetapi kita perlu lebih peka. Kenali kawan anak, perhatikan perubahan kecil, dan bina hubungan yang membolehkan anak bercerita tanpa takut. Kongsikan panduan ini dengan ahli keluarga yang mempunyai anak remaja atau anak yang bakal memasuki usia remaja.
+
+Sumber: [Malay Mail: Six boys, aged 13 to 16, held over mosque donation box thefts in Jerantut](https://www.malaymail.com/news/malaysia/2026/12/29/six-boys-aged-13-to-16-held-over-mosque-donation-box-thefts-in-jerantut/248810), [Portal Berita RTM: Enam remaja ditahan disyaki curi tabung masjid di Jerantut](https://berita.rtm.gov.my/kes/senarai-berita-kes/senarai-artikel/enam-remaja-ditahan-disyaki-curi-tabung-masjid-di-jerantut/), [NIDA: How To Recognize a Substance Use Disorder](https://drugabuse.gov/publications/step-by-step-guides-to-finding-treatment-drug-use-disorders/if-your-teen-or-young-adult-has-problem-drugs/how-to-recognize-substance-use)
+
+## Artikel 89: BAP RM200 2027: Tarikh Agihan, Syarat dan Larangan Potongan Yuran PIBG
+
+**Meta description:** BAP RM200 2027 mula diagih 10 dan 11 Januari hingga 28 Februari. KPM tegaskan sekolah tidak boleh potong untuk yuran PIBG. Ini panduan ibu bapa.
+
+**Keyword sekunder:** bantuan awal persekolahan 2027, tarikh BAP 2027, BAP potong yuran PIBG, BAP RM200 KPM, persiapan sekolah anak
+
+BAP RM200 2027 menjadi antara perkara yang paling ditunggu oleh ibu bapa menjelang sesi persekolahan baharu. Bagi keluarga yang mempunyai tiga orang anak bersekolah, jumlahnya RM600, cukup untuk membantu membeli kasut, beg dan alat tulis. Namun, ramai ibu bapa tertanya-tanya bila wang ini akan diberikan dan sama ada sekolah boleh menolak yuran tertentu daripadanya.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya faham betapa pentingnya bantuan ini untuk banyak keluarga, terutamanya pada awal tahun apabila perbelanjaan memuncak. Berikut ialah ringkasan maklumat terkini daripada Kementerian Pendidikan Malaysia (KPM).
+
+### Apa yang diumumkan KPM
+
+Menurut laporan Kosmo, Utusan Malaysia dan Portal Berita RTM yang diterbitkan pada 29 Disember 2026, Bantuan Awal Persekolahan (BAP) bagi tahun 2027 ialah RM200 bagi setiap murid, iaitu RM50 lebih tinggi berbanding sebelum ini. Seramai 5.19 juta murid dijangka menerima bantuan ini dengan peruntukan keseluruhan kira-kira RM1.039 bilion.
+
+BAP layak diterima oleh murid warganegara Malaysia dari Tahun Satu hingga Tingkatan Lima di sekolah kerajaan, sekolah bantuan kerajaan, sekolah swasta, sekolah agama dan sekolah terpilih.
+
+### Tarikh agihan BAP 2027
+
+1. **Kumpulan A (Kedah, Kelantan dan Terengganu):** agihan bermula 10 Januari 2027.
+2. **Kumpulan B (negeri-negeri lain):** agihan bermula 11 Januari 2027.
+3. **Tempoh agihan:** sekolah diberi masa sehingga 28 Februari 2027.
+
+Menurut laporan tersebut, tempoh yang lebih panjang ini diberikan antara lain kerana peperiksaan ulangan SPM 2026 dan keperluan pengiringan polis bagi pengeluaran wang tunai dalam jumlah besar dari bank. Tarikh sebenar agihan di setiap sekolah ditentukan oleh pihak sekolah selepas berbincang dengan Persatuan Ibu Bapa dan Guru (PIBG).
+
+Ini perkara penting yang ramai ibu bapa terlepas pandang. Jika sekolah anak anda tidak mengagihkan BAP pada minggu pertama, itu tidak bermakna ada masalah. Semak makluman rasmi sekolah atau tanya guru kelas.
+
+### Sekolah tidak boleh potong BAP
+
+Pengarah Bahagian Pengurusan Sekolah Harian KPM, Mohd Hanafi Samad, menegaskan bahawa pihak sekolah tidak dibenarkan membuat sebarang potongan daripada wang BAP, termasuk untuk yuran PIBG. Beliau juga menyatakan bahawa sekolah tidak boleh membuka kaunter lain untuk mengutip wang semasa agihan dibuat.
+
+Selepas wang diterima, ibu bapa bebas menguruskannya. Jika ibu bapa ingin membayar yuran PIBG, ia boleh dilakukan melalui saluran biasa, tetapi itu pilihan ibu bapa, bukan potongan automatik.
+
+### Cara agihan
+
+BAP diagihkan secara tunai di sekolah. Menurut laporan Kosmo, KPM menyatakan kehadiran ibu bapa adalah penting. Bagi pengeluaran wang melebihi RM10,000, pengiringan polis diperlukan, manakala pengeluaran di bawah jumlah itu mesti dibuat oleh pengetua atau guru besar bersama seorang guru lain.
+
+### Tips menggunakan BAP dengan bijak
+
+1. **Senaraikan keperluan sebenar dahulu.** Contohnya kasut, stoking, beg, baju sekolah dan alat tulis. Asingkan keperluan dengan kehendak.
+2. **Semak barang lama.** Baju atau beg tahun lepas yang masih elok boleh digunakan semula, jadi wang BAP boleh difokuskan kepada barang yang benar-benar perlu.
+3. **Bandingkan harga.** Kedai berbeza menawarkan harga berbeza, terutamanya untuk kasut dan beg.
+4. **Libatkan anak.** Ajak anak membuat senarai bersama. Ini peluang mengajar mereka tentang belanjawan dan nilai wang.
+5. **Simpan resit.** Ia memudahkan rekod perbelanjaan keluarga dan menjadi contoh baik kepada anak.
+6. **Rancang kehadiran.** Jika boleh, mohon cuti sebentar untuk hadir sendiri ke sekolah pada hari agihan.
+
+### Soalan lazim
+
+**Bilakah BAP RM200 2027 akan diberikan?** Agihan bermula 10 Januari 2027 bagi Kedah, Kelantan dan Terengganu, dan 11 Januari 2027 bagi negeri lain. Tarikh sebenar ditentukan oleh setiap sekolah, dan tempoh agihan berakhir pada 28 Februari 2027.
+
+**Bolehkah sekolah memotong BAP untuk bayar yuran PIBG?** Tidak. KPM menegaskan sekolah tidak dibenarkan membuat sebarang potongan, termasuk untuk yuran PIBG, dan tidak boleh membuka kaunter lain untuk mengutip wang semasa agihan.
+
+**Siapakah yang layak menerima BAP?** Murid warganegara Malaysia dari Tahun Satu hingga Tingkatan Lima di sekolah kerajaan, bantuan kerajaan, swasta, agama dan sekolah terpilih.
+
+### Penutup
+
+BAP RM200 ialah bantuan yang sangat bermakna untuk persiapan sekolah anak-anak. Ketahui tarikh agihan di sekolah anak anda, hadir sendiri jika boleh, dan gunakan wang tersebut untuk keperluan yang benar-benar penting. Ingat, sekolah tidak boleh memotong BAP untuk sebarang yuran. Kongsikan maklumat ini dengan ahli keluarga dan kumpulan ibu bapa kelas supaya semua orang mendapat maklumat yang tepat.
+
+Sumber: [Kosmo: BAP RM200 tidak boleh dipotong bayar yuran PIBG](https://www.kosmo.com.my/2026/12/29/bap-rm200-tidak-boleh-dipotong-bayar-yuran-pibg/), [Kosmo: 5.19 juta murid terima BAP RM200 mulai 10 Januari depan](https://www.kosmo.com.my/2026/12/29/5-19-juta-murid-terima-bap-rm200-mulai-10-januari-depan/), [Utusan Malaysia: Sekolah diingat jangan potong duit BAP murid](https://www.utusan.com.my/nasional/2026/12/sekolah-diingat-jangan-potong-duit-bap-murid/), [Portal Berita RTM: Sekolah tidak dibenarkan memotong wang BAP](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/sekolah-tidak-dibenarkan-memotong-wang-bap/)
+
+## Artikel 90: Bahaya Kanak-Kanak Tertelan Ubat Orang Dewasa di Rumah Atuk dan Nenek
+
+**Meta description:** Sebiji dua pil ubat orang dewasa boleh membahayakan kanak-kanak kecil. Ketahui cara simpan ubat dengan selamat dan apa perlu dilakukan jika anak tertelan ubat.
+
+**Keyword sekunder:** anak tertelan ubat, keselamatan ubat di rumah, kotak ubat mingguan bahaya, keracunan ubat kanak-kanak, balik kampung bersama anak kecil
+
+Bahaya kanak-kanak tertelan ubat orang dewasa ialah risiko yang sering tidak disedari, terutamanya apabila keluarga berkunjung ke rumah atuk dan nenek. Bayangkan seorang kanak-kanak berumur dua tahun bermain di dalam bilik nenek, lalu terjumpa kotak ubat mingguan yang berwarna-warni di atas meja tepi katil. Pada mata kanak-kanak, pil-pil kecil itu kelihatan seperti gula-gula.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya perhatikan musim cuti sekolah ialah waktu ramai keluarga pulang ke kampung. Rumah atuk dan nenek penuh dengan kasih sayang, tetapi selalunya tidak disusun dengan mengambil kira keselamatan anak kecil. Di situlah ubat-ubatan harian warga emas mudah dicapai.
+
+### Sebiji dua pil pun boleh membahayakan
+
+American Academy of Pediatrics (AAP) melalui laman HealthyChildren.org menyatakan bahawa bagi bayi dan kanak-kanak kecil, kadang-kadang sebiji atau dua biji pil sahaja sudah cukup untuk membawa maut. Antara ubat yang disebut termasuk ubat opioid (ubat tahan sakit kuat), ubat jantung dan ubat kencing manis. AAP juga mengingatkan bahawa vitamin dan suplemen pun boleh berbahaya jika tertelan.
+
+National Capital Poison Center di Amerika Syarikat menyatakan bahawa bagi sesetengah ubat, sebiji tablet boleh membunuh kanak-kanak, manakala bagi ubat lain, kanak-kanak yang menelan walaupun sebiji pil perlu berada di hospital sekurang-kurangnya 24 jam untuk pemantauan. Pusat ini juga berkongsi kes kanak-kanak yang kelihatan normal pada mulanya, tetapi kesan ubat muncul lewat. Ini sebabnya ibu bapa tidak boleh menunggu simptom.
+
+### Mengapa rumah atuk dan nenek lebih berisiko
+
+1. **Ubat harian diletakkan di tempat mudah dicapai**, seperti atas meja makan atau meja tepi katil, supaya tidak terlupa diambil.
+2. **Ubat disimpan dalam beg tangan atau poket baju**, yang sering diletakkan di atas sofa atau lantai.
+3. **Kotak ubat mingguan digunakan.** Pusat Kawalan dan Pencegahan Penyakit Amerika Syarikat (CDC) menyatakan bahawa kebanyakan bekas seperti kotak pil tidak kalis kanak-kanak, berbeza dengan botol ubat yang mempunyai penutup keselamatan.
+4. **Pil yang terjatuh tidak disedari.** CDC menasihatkan supaya lantai disapu atau divakum jika kanak-kanak akan berkunjung, kerana pil boleh tergolek ke tempat yang tidak kelihatan.
+
+### Cara menyimpan ubat dengan selamat
+
+1. **Simpan di tempat tinggi, tidak kelihatan dan tidak tercapai.** CDC mencadangkan kabinet tinggi atau rak almari yang tinggi.
+2. **Gunakan kabinet atau kotak berkunci.** AAP mencadangkan kotak berkunci atau peti keselamatan kecil, kerana selak keselamatan tidak selalu berkesan.
+3. **Kekalkan ubat dalam bekas asal yang mempunyai penutup keselamatan**, dan pastikan penutupnya dikunci selepas digunakan.
+4. **Jangan tinggalkan pil di atas meja atau kaunter**, walaupun hanya seketika.
+5. **Ingatkan tetamu dan ahli keluarga.** AAP menasihatkan ibu bapa supaya mengingatkan pengasuh, datuk, nenek dan tetamu agar menyimpan beg tangan atau jaket yang mengandungi ubat jauh daripada kanak-kanak.
+6. **Ambil ubat ketika kanak-kanak tidak melihat.** Kanak-kanak suka meniru perbuatan orang dewasa.
+
+### Bercakap dengan atuk dan nenek secara berhemah
+
+Perbualan ini perlu dilakukan dengan lembut dan penuh hormat. Atuk dan nenek bukan cuai, cuma tabiat menyimpan ubat mereka terbentuk ketika tiada kanak-kanak kecil di rumah. Tawarkan bantuan, contohnya membelikan kotak berkunci kecil atau membantu mencari tempat simpanan yang tinggi. Sebaik tiba di kampung, luangkan lima minit untuk memeriksa bilik dan ruang tamu bersama-sama.
+
+### Apa perlu dilakukan jika anak tertelan ubat
+
+1. **Jangan tunggu simptom muncul.** Kesan sesetengah ubat boleh datang lewat.
+2. **Jika anak tidak sedarkan diri, sukar bernafas atau mengalami sawan,** hubungi talian kecemasan 999 dengan segera.
+3. **Jika anak kelihatan normal,** bawa juga anak ke unit kecemasan hospital atau klinik terdekat dengan segera untuk pemeriksaan.
+4. **Bawa bersama bekas atau bungkusan ubat** supaya doktor tahu jenis ubat dan anggaran jumlah yang mungkin ditelan.
+
+### Soalan lazim
+
+**Adakah vitamin juga berbahaya kepada kanak-kanak?** Ya. AAP menyatakan vitamin dan suplemen juga boleh berbahaya jika ditelan oleh kanak-kanak, terutamanya dalam jumlah yang banyak. Simpan dengan cara yang sama seperti ubat lain.
+
+**Adakah kotak ubat mingguan selamat?** CDC menyatakan kebanyakan bekas seperti kotak pil tidak kalis kanak-kanak. Jika digunakan, simpan kotak tersebut di tempat yang tinggi dan tidak kelihatan.
+
+**Anak saya kelihatan normal selepas tertelan sebiji pil. Perlukah ke hospital?** Ya. Sesetengah ubat memberi kesan lewat, jadi dapatkan rawatan dengan segera dan bawa bersama bekas ubat tersebut.
+
+### Penutup
+
+Ubat menyelamatkan nyawa warga emas, tetapi boleh membahayakan nyawa kanak-kanak kecil. Sebelum atau sebaik tiba di rumah atuk dan nenek, periksa di mana ubat disimpan dan bantu mereka menyimpannya di tempat yang selamat. Langkah kecil ini boleh mengelakkan kecemasan besar. Kongsikan panduan ini dengan ahli keluarga, terutamanya datuk dan nenek yang membantu menjaga cucu.
+
+Sumber: [HealthyChildren.org (AAP): Medication Safety Tips for Families](https://healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Medication-Safety-Tips.aspx), [Poison Control (National Capital Poison Center): Grandparents and child safety](https://www.poison.org/articles/grandparents-and-child-safety), [CDC: One Pill Can Kill](https://cdc.gov/patient-safety/stories/one-pill-can-kill.html)
