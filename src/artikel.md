@@ -5364,3 +5364,138 @@ Perbualan ini perlu dilakukan dengan lembut dan penuh hormat. Atuk dan nenek buk
 Ubat menyelamatkan nyawa warga emas, tetapi boleh membahayakan nyawa kanak-kanak kecil. Sebelum atau sebaik tiba di rumah atuk dan nenek, periksa di mana ubat disimpan dan bantu mereka menyimpannya di tempat yang selamat. Langkah kecil ini boleh mengelakkan kecemasan besar. Kongsikan panduan ini dengan ahli keluarga, terutamanya datuk dan nenek yang membantu menjaga cucu.
 
 Sumber: [HealthyChildren.org (AAP): Medication Safety Tips for Families](https://healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Medication-Safety-Tips.aspx), [Poison Control (National Capital Poison Center): Grandparents and child safety](https://www.poison.org/articles/grandparents-and-child-safety), [CDC: One Pill Can Kill](https://cdc.gov/patient-safety/stories/one-pill-can-kill.html)
+
+## Artikel 91: Anak Masuk Tahun Satu Umur 6 Tahun: Cara Menilai Kesediaan Sebenar, Bukan Sekadar Pandai Membaca
+
+**Meta description:** Anak masuk Tahun Satu umur 6 tahun? NUTP menasihati ibu bapa menilai kesediaan anak mengurus diri dan bergaul, bukan hanya kebolehan membaca.
+
+**Keyword sekunder:** kesediaan anak ke sekolah, Tahun Satu sesi 2027, persediaan anak masuk sekolah rendah, NUTP Tahun Satu
+
+Keputusan menghantar anak masuk Tahun Satu umur 6 tahun ialah antara keputusan besar ibu bapa menjelang sesi persekolahan 2027. Ramai ibu bapa merasa yakin apabila anak sudah boleh membaca dan mengenal nombor. Namun, Kesatuan Perkhidmatan Perguruan Kebangsaan (NUTP) mengingatkan bahawa kebolehan membaca tidak sepatutnya menjadi ukuran utama. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat sendiri bahawa kanak-kanak yang paling cepat menyesuaikan diri di sekolah bukan semestinya yang paling lancar membaca, tetapi yang paling yakin mengurus diri sendiri.
+
+### Apa yang berlaku: 73,500 murid enam tahun sudah mendaftar
+
+Menurut laporan Bernama yang disiarkan oleh [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/pendaftaran-73-500-murid-usia-6-tahun-bantu-kpm-rancang-kemasukan-wajib) pada 30 Disember 2026, kira-kira 73,500 kanak-kanak berumur enam tahun telah mendaftar untuk memasuki Tahun Satu pada sesi 2027. Ketua Pengarah Pendidikan, Datuk Dr Mohd Azam Ahmad, berkata data pendaftaran ini menjadi panduan kepada Kementerian Pendidikan Malaysia (KPM). Kemasukan pada umur enam tahun masih belum diwajibkan, dan KPM mempunyai tempoh untuk menilai pelaksanaan dasar ini.
+
+Pada hari yang sama, [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/30/dont-use-reading-ability-to-decide-on-year-one-entry-at-six-nutp-tells-parents/248972) melaporkan Setiausaha Agung NUTP, Fouzi Singon, menasihati ibu bapa supaya tidak menjadikan kebolehan membaca sebagai penanda aras utama. Menurut beliau, keupayaan anak berinteraksi dengan orang lain lebih penting supaya anak tidak terasing atau merasa tertekan. Pensyarah kanan Universiti Malaya, Dr Mohd Nazri Abdul Rahman, pula menyatakan Kurikulum 2027 lebih holistik, jadi ibu bapa tidak perlu terlalu bimbang tentang tekanan akademik.
+
+[Portal Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tahun-satu-enam-tahun-ibu-bapa-yakin-anak-bersedia/) turut melaporkan bahawa ibu bapa yang hadir ke hari pendaftaran dan orientasi di Putrajaya menilai perkembangan anak, asas akademik dan kemahiran mengurus diri sebelum membuat keputusan. Ada yang melatih situasi sekolah di rumah, seperti meminta izin ke tandas dan membeli makanan sendiri.
+
+### Mengapa kebolehan membaca bukan ukuran tunggal
+
+Membaca ialah kemahiran penting, tetapi hari-hari pertama di sekolah menuntut lebih daripada itu. Seorang kanak-kanak perlu berpisah dengan ibu bapa, mengikut rutin baharu, berkongsi ruang dengan puluhan rakan dan berkomunikasi dengan guru yang belum dikenali. Kanak-kanak yang lancar membaca tetapi tidak berani meminta izin ke tandas akan tetap mengalami tekanan. Perkara kecil seperti tidak tahu membuka bekas makanan atau tidak tahu beratur di kantin boleh membuatkan anak menangis dan enggan ke sekolah keesokan harinya.
+
+Inilah sebabnya NUTP menekankan penilaian secara menyeluruh: keupayaan mengurus diri, berkomunikasi dan menyesuaikan diri dengan persekitaran baharu.
+
+### Senarai semak kesediaan anak yang boleh dibuat di rumah
+
+Ibu bapa boleh memerhati perkara berikut dalam minggu ini:
+
+1. **Mengurus diri.** Adakah anak boleh memakai dan menanggalkan kasut sendiri, membuka bekas makanan dan botol air, serta ke tandas tanpa bantuan?
+2. **Berkomunikasi.** Adakah anak berani memberitahu orang dewasa apabila sakit perut, dahaga atau memerlukan bantuan?
+3. **Bergaul.** Adakah anak boleh bermain bersama rakan, menunggu giliran dan berkongsi barang?
+4. **Mengikut arahan.** Adakah anak boleh mengikut arahan dua atau tiga langkah, seperti "simpan buku, kemudian ambil bekal"?
+5. **Menyesuaikan diri.** Bagaimanakah reaksi anak apabila berada di tempat baharu tanpa ibu bapa, contohnya ketika di tadika atau di rumah saudara?
+6. **Mengurus emosi.** Adakah anak boleh bertenang semula selepas kecewa atau sedih dalam masa yang munasabah?
+
+Jika banyak perkara masih belum dikuasai, itu bukan tanda kegagalan. Ia petunjuk tentang kemahiran yang perlu dilatih secara perlahan-lahan.
+
+### Cara melatih kesediaan anak sebelum sekolah bermula
+
+1. **Main peranan "sekolah-sekolah".** Jadikan ibu bapa sebagai guru, dan latih anak mengangkat tangan serta meminta izin ke tandas.
+2. **Latih membeli makanan.** Bawa anak ke kedai, beri sedikit wang dan biarkan anak membuat bayaran sendiri.
+3. **Biasakan rutin.** Tidur dan bangun mengikut waktu persekolahan beberapa hari lebih awal.
+4. **Ceritakan tentang sekolah secara positif.** Elakkan ayat seperti "nanti cikgu marah" yang boleh menimbulkan rasa takut.
+5. **Kenalkan kawasan sekolah.** Jika berpeluang, tunjukkan pintu masuk, kantin dan tandas kepada anak.
+6. **Puji usaha, bukan hasil.** Hargai anak yang mencuba walaupun belum sempurna.
+
+### Jika anak belum bersedia
+
+Kemasukan Tahun Satu pada umur enam tahun masih merupakan pilihan ibu bapa dan belum diwajibkan. Ibu bapa yang paling mengenali anak sendiri. Jika selepas pemerhatian anda merasakan anak memerlukan lebih masa, keputusan untuk menunggu bukanlah satu kerugian. Bagi ibu bapa yang sudah mendaftarkan anak dan masih ragu-ragu, berbincanglah dengan pihak sekolah untuk mendapatkan nasihat lanjut.
+
+### Soalan lazim
+
+**Adakah anak perlu pandai membaca sebelum masuk Tahun Satu umur 6 tahun?** Tidak semestinya. NUTP menasihati ibu bapa supaya tidak menjadikan kebolehan membaca sebagai ukuran utama, sebaliknya menilai keupayaan anak mengurus diri dan bergaul.
+
+**Adakah kemasukan Tahun Satu pada umur enam tahun diwajibkan untuk sesi 2027?** Tidak. Laporan Bernama menyatakan kemasukan pada umur enam tahun masih belum diwajibkan dan KPM sedang menilai pelaksanaannya.
+
+**Bagaimana jika anak menangis pada minggu pertama persekolahan?** Ia perkara biasa bagi kebanyakan kanak-kanak. Kekalkan rutin yang konsisten, ucapkan selamat tinggal dengan ringkas dan yakin, dan berhubung dengan guru kelas jika tangisan berlarutan.
+
+### Penutup
+
+Keputusan menghantar anak masuk Tahun Satu umur 6 tahun tidak sepatutnya bergantung pada satu kemahiran sahaja. Kanak-kanak yang boleh mengurus diri, berani bersuara dan selesa bergaul lebih mudah menikmati alam persekolahan. Gunakan baki hari sebelum sekolah bermula untuk melatih kemahiran kecil ini dengan sabar. Kongsikan panduan ini dengan ahli keluarga dan rakan yang mempunyai anak yang bakal melangkah ke Tahun Satu.
+
+Sumber: [Free Malaysia Today (Bernama): Pendaftaran 73,500 murid usia 6 tahun jadi panduan kepada KPM](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/pendaftaran-73-500-murid-usia-6-tahun-bantu-kpm-rancang-kemasukan-wajib), [Malay Mail: Don't use reading ability to decide on Year One entry at six, NUTP tells parents](https://www.malaymail.com/news/malaysia/2026/12/30/dont-use-reading-ability-to-decide-on-year-one-entry-at-six-nutp-tells-parents/248972), [Portal Berita RTM: Tahun Satu enam tahun, ibu bapa yakin anak bersedia](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/tahun-satu-enam-tahun-ibu-bapa-yakin-anak-bersedia/)
+
+## Artikel 92: Bahaya Denggi Selepas Banjir: Panduan Ibu Bapa Melindungi Bayi dan Kanak-Kanak
+
+**Meta description:** KKM temui pembiakan nyamuk di dua PPS banjir. Ketahui kenapa bayi dan kanak-kanak lebih berisiko denggi dan langkah perlindungan selepas banjir.
+
+**Keyword sekunder:** denggi selepas banjir, pembiakan nyamuk aedes, tanda bahaya denggi kanak-kanak, PPS banjir KKM
+
+Bahaya denggi selepas banjir sering tidak disedari kerana perhatian keluarga lebih tertumpu pada membersihkan rumah dan menyelamatkan barang. Kementerian Kesihatan Malaysia (KKM) mengesahkan tiada wabak penyakit berjangkit di pusat pemindahan sementara (PPS) setakat ini, tetapi pemeriksaan vektor menemui pembiakan nyamuk di dua premis. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat ini sebagai peringatan bahawa risiko kesihatan tidak berakhir apabila air surut. Bagi keluarga yang mempunyai bayi dan anak kecil, tempoh selepas banjir memerlukan perhatian lebih.
+
+### Apa yang dilaporkan KKM
+
+Menurut kenyataan KKM yang dilaporkan oleh [The Star](https://www.thestar.com.my/news/nation/2026/12/30/5482-flood-victims-screened-nationwide-no-disease-outbreaks-reported-says-health-ministry), [Malay Mail](https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960) dan [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/tiada-wabak-penyakit-berjangkit-di-pps) pada 30 Disember 2026:
+
+1. Seramai 5,482 mangsa banjir telah menjalani saringan kesihatan, dan 17 orang dirujuk ke hospital.
+2. Tiada wabak penyakit berjangkit dilaporkan di PPS setakat ini.
+3. Pemeriksaan vektor di 55 PPS mendapati dua premis positif pembiakan nyamuk, melibatkan tiga bekas.
+4. Kawalan vektor termasuk semburan kabus dan kawalan jentik-jentik telah dilaksanakan.
+5. Sehingga jam 6 pagi 30 Disember, 4,024 mangsa daripada 1,081 keluarga masih berada di 42 PPS, dengan jumlah tertinggi di Terengganu.
+
+Kenyataan yang sama menyebut jumlah mangsa masih meningkat di beberapa daerah di Terengganu dan Pahang.
+
+### Kenapa bayi dan kanak-kanak kecil paling berisiko
+
+[UNICEF](https://www.unicef.org/asia-pacific/place-for-parents/dengue-how-stay-safe) menyatakan kanak-kanak kecil, terutamanya bayi, lebih berisiko mendapat denggi teruk berbanding orang dewasa yang sihat kerana sistem imun mereka masih berkembang. Gejala denggi pada kanak-kanak juga mudah disangka jangkitan biasa. Bayi mungkin hanya kelihatan meragam, kurang menyusu atau makan, dan tidur terganggu.
+
+Ibu mengandung juga perlu berhati-hati. Menurut [Pertubuhan Kesihatan Sedunia (WHO)](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue), jangkitan denggi semasa mengandung boleh dipindahkan kepada bayi dan dikaitkan dengan kelahiran pramatang serta berat lahir rendah.
+
+### Kenapa risiko meningkat selepas air surut
+
+Selepas banjir, kawasan sekitar rumah sering dipenuhi bekas yang menakung air: baldi, pasu bunga, tayar lama, tempurung, plastik dan longkang yang tersumbat oleh sampah. Semua ini boleh menjadi tempat pembiakan nyamuk Aedes. WHO juga menyatakan nyamuk pembawa denggi aktif pada waktu siang, iaitu waktu kanak-kanak biasanya bermain di luar rumah.
+
+### Langkah perlindungan untuk keluarga
+
+Berdasarkan panduan WHO dan UNICEF, berikut langkah yang boleh diambil:
+
+1. **Kosongkan, tutup dan cuci bekas simpanan air sekurang-kurangnya seminggu sekali.**
+2. **Terbalikkan atau buang objek yang boleh menakung air,** seperti botol, tayar dan tempurung.
+3. **Bersihkan longkang dan saluran yang tersumbat** selepas kerja pembersihan banjir.
+4. **Tutup bekas simpanan air dengan rapat** atau gunakan jaring halus.
+5. **Gunakan kelambu atau jaring** pada katil bayi, kereta sorong atau ruang bermain.
+6. **Pakaikan anak baju lengan panjang, seluar panjang dan stoking,** terutamanya ketika bermain di luar.
+7. **Gunakan penghalau nyamuk yang sesuai dengan umur anak** mengikut nasihat pengamal kesihatan. UNICEF menasihati supaya produk mengandungi minyak lemon eucalyptus (OLE) atau PMD tidak digunakan pada kanak-kanak bawah tiga tahun.
+
+### Jika anak demam selepas banjir
+
+WHO dan UNICEF menyatakan ubat seperti ibuprofen dan aspirin perlu dielakkan kerana boleh meningkatkan risiko pendarahan sekiranya pesakit menghidap denggi. Bawa anak berjumpa doktor dan maklumkan bahawa keluarga baru terlibat dengan banjir. Ikut nasihat doktor tentang ubat demam.
+
+Ibu bapa juga perlu tahu bahawa tanda bahaya denggi teruk sering muncul selepas demam reda. Antara tanda yang disenaraikan oleh WHO dan UNICEF:
+
+1. Sakit perut yang teruk.
+2. Muntah berterusan.
+3. Pernafasan laju.
+4. Gusi atau hidung berdarah.
+5. Darah dalam muntah atau najis.
+6. Sangat dahaga, lemah atau letih.
+7. Kulit pucat dan sejuk.
+8. Mengantuk luar biasa, gelisah atau meragam.
+
+Jika anak menunjukkan mana-mana tanda ini, dapatkan rawatan kecemasan dengan segera. UNICEF mengingatkan denggi boleh menjadi teruk dalam masa beberapa jam sahaja.
+
+### Soalan lazim
+
+**Adakah denggi boleh berjangkit melalui sentuhan di PPS?** Tidak. UNICEF menyatakan denggi tidak merebak melalui sentuhan, berkongsi makanan atau berada berdekatan pesakit. Ia disebarkan melalui gigitan nyamuk, dan ibu mengandung boleh memindahkannya kepada bayi.
+
+**Bilakah nyamuk Aedes paling aktif?** Menurut WHO, nyamuk pembawa denggi aktif pada waktu siang. Oleh itu, perlindungan perlu diberi walaupun anak bermain di luar pada siang hari.
+
+**Anak saya demam tetapi sudah kebah. Adakah dia sudah sembuh?** Belum tentu. Tanda bahaya denggi teruk sering muncul selepas demam reda, jadi teruskan pemerhatian dan dapatkan rawatan segera jika muncul tanda amaran.
+
+### Penutup
+
+Berita bahawa tiada wabak di PPS memang melegakan, tetapi penemuan pembiakan nyamuk menunjukkan risiko denggi selepas banjir tetap wujud. Bayi dan kanak-kanak kecil memerlukan perlindungan paling awal. Luangkan masa selepas pembersihan rumah untuk memeriksa setiap bekas yang menakung air, dan perhatikan kesihatan anak dalam minggu-minggu selepas banjir. Kongsikan panduan ini dengan keluarga, terutamanya yang tinggal di kawasan terjejas banjir. Semoga semua mangsa banjir dipermudahkan urusan.
+
+Sumber: [The Star: 5,482 flood victims screened nationwide, no disease outbreaks reported](https://www.thestar.com.my/news/nation/2026/12/30/5482-flood-victims-screened-nationwide-no-disease-outbreaks-reported-says-health-ministry), [Malay Mail: Health Ministry: No disease outbreaks, but mosquito breeding found at two flood evacuation centres](https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960), [Free Malaysia Today: Tiada wabak penyakit berjangkit di PPS](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/tiada-wabak-penyakit-berjangkit-di-pps), [WHO: Dengue and severe dengue](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue), [UNICEF: Dengue, how to keep children safe](https://www.unicef.org/asia-pacific/place-for-parents/dengue-how-stay-safe)
