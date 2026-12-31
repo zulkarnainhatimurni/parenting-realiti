@@ -5499,3 +5499,115 @@ Jika anak menunjukkan mana-mana tanda ini, dapatkan rawatan kecemasan dengan seg
 Berita bahawa tiada wabak di PPS memang melegakan, tetapi penemuan pembiakan nyamuk menunjukkan risiko denggi selepas banjir tetap wujud. Bayi dan kanak-kanak kecil memerlukan perlindungan paling awal. Luangkan masa selepas pembersihan rumah untuk memeriksa setiap bekas yang menakung air, dan perhatikan kesihatan anak dalam minggu-minggu selepas banjir. Kongsikan panduan ini dengan keluarga, terutamanya yang tinggal di kawasan terjejas banjir. Semoga semua mangsa banjir dipermudahkan urusan.
 
 Sumber: [The Star: 5,482 flood victims screened nationwide, no disease outbreaks reported](https://www.thestar.com.my/news/nation/2026/12/30/5482-flood-victims-screened-nationwide-no-disease-outbreaks-reported-says-health-ministry), [Malay Mail: Health Ministry: No disease outbreaks, but mosquito breeding found at two flood evacuation centres](https://www.malaymail.com/news/malaysia/2026/12/30/health-ministry-no-disease-outbreaks-but-mosquito-breeding-found-at-two-flood-evacuation-centres/248960), [Free Malaysia Today: Tiada wabak penyakit berjangkit di PPS](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/30/tiada-wabak-penyakit-berjangkit-di-pps), [WHO: Dengue and severe dengue](https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue), [UNICEF: Dengue, how to keep children safe](https://www.unicef.org/asia-pacific/place-for-parents/dengue-how-stay-safe)
+
+## Artikel 93: Cara Sukat Ubat Cecair Anak dengan Betul: Jangan Guna Sudu Dapur, Ini Sebabnya
+
+**Meta description:** Sukat ubat cecair anak dengan sudu dapur boleh menyebabkan dos tersilap. Ketahui cara menyukat ubat cecair kanak-kanak dengan selamat dan tepat.
+
+**Keyword sekunder:** dos ubat demam kanak-kanak, picagari ubat oral, paracetamol berlebihan kanak-kanak, ubat cecair bayi, keselamatan ubat di rumah
+
+Cara sukat ubat cecair anak nampak seperti perkara kecil, tetapi inilah antara kesilapan paling biasa di rumah. Bayangkan seorang anak berumur dua tahun demam pada waktu malam. Ibu bapa yang keletihan mencapai sudu teh dari dapur dan menuang ubat cecair secara anggaran. Niatnya baik, iaitu mahu anak cepat sembuh. Namun dos yang tidak tepat boleh menyebabkan ubat tidak berkesan, atau lebih membimbangkan, anak menerima ubat melebihi had yang selamat.
+
+Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sendiri pernah melakukan kesilapan ini semasa anak sulung masih kecil. Selepas membaca panduan rasmi badan kesihatan antarabangsa, saya sedar betapa mudahnya dos tersasar hanya kerana alat sukatan yang salah. Artikel ini merumuskan panduan tersebut dalam bentuk yang mudah diamalkan.
+
+### Kenapa sudu dapur tidak sesuai untuk menyukat ubat
+
+American Academy of Pediatrics (AAP), melalui laman HealthyChildren.org, menasihatkan ibu bapa supaya tidak menggunakan sudu teh, sudu makan atau mana-mana sudu dapur untuk menyukat ubat. Saiz sudu di rumah berbeza-beza mengikut reka bentuk. Ada sudu yang kecil dan ada yang besar, jadi jumlah ubat yang diberikan akan berubah setiap kali.
+
+AAP juga menyatakan bahawa lebih mudah menyukat jumlah yang betul menggunakan alat sukatan yang bertanda mililiter (mL). Sebagai rujukan, 5 mL bersamaan satu sudu teh sukatan, tetapi sudu teh di dapur anda belum tentu memuatkan tepat 5 mL.
+
+### Kesilapan titik perpuluhan yang boleh menjadi 10 kali ganda
+
+Satu lagi amaran penting daripada AAP ialah tentang titik perpuluhan. Dos 0.5 mL tidak sama dengan 5 mL. Perbezaannya ialah 10 kali ganda, sama ada terlalu banyak atau terlalu sedikit. Pada pukul tiga pagi, dengan mata yang mengantuk dan anak yang merengek, kesilapan membaca label sebegini sangat mudah berlaku. Oleh itu, baca label dan arahan doktor dengan teliti, terutamanya apabila dos melibatkan angka perpuluhan.
+
+### Langkah menyukat ubat cecair anak dengan selamat
+
+1. **Gunakan alat sukatan yang disertakan bersama ubat.** AAP dan NHS United Kingdom sama-sama menasihatkan supaya menggunakan picagari, sudu sukat atau cawan sukat yang datang bersama botol ubat. Jika alat itu hilang, minta alat yang sesuai daripada ahli farmasi.
+
+2. **Pilih picagari oral untuk dos kecil.** Menurut AAP, picagari oral biasanya alat yang paling tepat, terutamanya untuk dos bawah 5 mL. Tanggalkan penutup kecil di hujung picagari sebelum digunakan kerana penutup itu boleh menyebabkan kanak-kanak tercekik.
+
+3. **Picit ubat perlahan-lahan di tepi mulut.** Arahkan picagari ke ruang antara lidah dan pipi, bukan terus ke belakang tekak, supaya anak tidak tersedak.
+
+4. **Jangan campur alat sukatan dari botol lain.** Setiap ubat mungkin datang dengan cawan atau picagari yang ditentukur khusus untuknya. Jika menggunakan cawan, letakkan di atas permukaan rata dan baca sukatan pada paras mata.
+
+5. **Semak kekuatan ubat pada label.** Ubat demam untuk bayi dan kanak-kanak yang lebih besar mungkin mempunyai kekuatan berbeza. Contohnya, NHS menyenaraikan cecair paracetamol 120mg/5ml untuk bayi dan 250mg/5ml untuk kanak-kanak enam tahun ke atas. Jangan menukar botol antara adik-beradik tanpa menyemak semula dos.
+
+6. **Patuhi jarak masa dan bilangan dos.** NHS menasihatkan supaya menunggu sekurang-kurangnya empat jam antara setiap dos paracetamol dan tidak melebihi bilangan dos maksimum dalam 24 jam tanpa berbincang dengan doktor atau ahli farmasi. Jangan berikan ubat ini lebih daripada tiga hari tanpa nasihat profesional kesihatan.
+
+7. **Semak ubat lain yang mengandungi bahan sama.** Sesetengah ubat selsema dan batuk turut mengandungi paracetamol. NHS mengingatkan ibu bapa supaya menyemak label agar anak tidak menerima paracetamol daripada dua sumber sekali gus.
+
+### Jangan tambah dos dengan harapan anak cepat sembuh
+
+AAP menegaskan bahawa dos tambahan tidak mempercepatkan pemulihan dan boleh membahayakan, terutamanya jika diberikan berulang kali selama beberapa hari. Paracetamol yang berlebihan boleh menjejaskan hati. Jika anda tersilap memberikan dos melebihi arahan pada label atau preskripsi, NHS menasihatkan supaya segera mendapatkan bantuan perubatan. Di Malaysia, hubungi klinik atau pergi ke unit kecemasan hospital terdekat, dan bawa bersama kotak atau botol ubat tersebut supaya doktor tahu apa yang telah diambil.
+
+### Peranan datuk, nenek dan penjaga lain
+
+Ramai anak kecil dijaga oleh datuk, nenek atau pengasuh semasa ibu bapa bekerja. Pastikan setiap orang yang menjaga anak tahu cara menyukat ubat dengan betul. Simpan picagari ubat bersama botol ubat di dalam kotak ubat keluarga, dan tuliskan dos serta waktu terakhir ubat diberikan pada sehelai kertas supaya tiada dos berganda apabila penjaga bertukar.
+
+### Soalan lazim
+
+**Bolehkah saya menggunakan sudu teh jika picagari ubat hilang?** Sebaiknya tidak. AAP menasihatkan supaya tidak menggunakan sudu dapur kerana saiznya tidak seragam. Dapatkan picagari oral atau sudu sukat daripada farmasi berdekatan.
+
+**Apa yang perlu dilakukan jika anak termuntah sejurus selepas makan ubat?** Jangan terus mengulang dos tanpa nasihat. Hubungi ahli farmasi atau doktor untuk mendapatkan panduan, kerana jawapannya bergantung kepada jenis ubat dan masa muntah berlaku.
+
+**Bolehkah saya memberikan ubat adik kepada abang yang mempunyai simptom sama?** Tidak digalakkan. Kekuatan ubat dan dos bergantung kepada umur dan berat badan anak. Ubat yang dipreskripsikan untuk seorang anak belum tentu sesuai untuk anak yang lain.
+
+### Penutup
+
+Menyukat ubat cecair anak dengan betul hanya memerlukan alat yang betul dan sedikit ketelitian. Gunakan picagari atau sudu sukat yang disertakan, baca label dengan teliti terutamanya angka perpuluhan, patuhi jarak masa antara dos, dan jangan sesekali menambah dos dengan harapan anak cepat sembuh. Kongsikan panduan ini dengan ahli keluarga yang turut menjaga anak, terutamanya datuk dan nenek, supaya semua orang menggunakan cara yang sama.
+
+Sumber: [HealthyChildren.org (AAP): How to Use Liquid Medicines for Children](https://healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Using-Liquid-Medicines.aspx), [NHS: How and when to give paracetamol for children](https://www.nhs.uk/medicines/paracetamol-for-children/how-and-when-to-give-paracetamol-for-children/)
+
+## Artikel 94: Had Umur Media Sosial 16 Tahun Kini Berkuat Kuasa: Apa Berlaku kepada Akaun Lama Anak
+
+**Meta description:** Had umur media sosial 16 tahun berkuat kuasa 1 Januari 2027. Ketahui nasib akaun sedia ada anak dan langkah ibu bapa sebelum 31 Mac 2027.
+
+**Keyword sekunder:** larangan media sosial bawah 16 tahun, pengesahan umur MCMC, akaun TikTok kanak-kanak, Akta Keselamatan Dalam Talian 2025, peraturan telefon di rumah
+
+Had umur media sosial 16 tahun kini rasmi berkuat kuasa mulai 1 Januari 2027. Mulai hari ini, kanak-kanak berumur bawah 16 tahun tidak lagi dibenarkan mendaftar akaun baharu di Facebook, Instagram, TikTok dan YouTube. Bayangkan seorang remaja berumur 14 tahun yang cuba membuka akaun TikTok baharu pagi ini. Dia mengisi tarikh lahir dan menekan butang daftar, tetapi di bawah peraturan baharu ini, akaun itu sepatutnya tidak lagi dapat dibuka.
+
+Namun bagi kebanyakan keluarga, persoalan yang lebih besar bukan tentang akaun baharu. Ramai anak sudah pun mempunyai akaun sejak sebelum peraturan ini diumumkan. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat fasa ini sebagai peluang terbaik untuk ibu bapa berbincang dengan anak, sebelum platform sendiri yang mengambil tindakan.
+
+### Apa yang bermula pada 1 Januari 2027
+
+Menurut laporan Utusan Malaysia dan The Star pada 31 Disember 2026, kanak-kanak bawah 16 tahun tidak dibenarkan mendaftar akaun baharu di empat platform tersebut mulai 1 Januari 2027. Peraturan ini dilaksanakan di bawah Kod Perlindungan Kanak-Kanak dalam Akta Keselamatan Dalam Talian 2025.
+
+Pengesahan umur bagi pengguna sedia ada pula disasarkan selesai menjelang 31 Mac 2027. Laporan Gempak bertarikh 29 Disember 2026 yang memetik soalan lazim MCMC menyatakan bahawa akaun sedia ada milik kanak-kanak bawah 16 tahun tidak dinyahaktifkan serta-merta. Akaun tersebut akan dinilai dan disahkan terlebih dahulu, dan platform boleh menyahaktifkan akaun yang disahkan milik pengguna bawah 16 tahun.
+
+Malaysia antara negara terawal melaksanakan langkah ini. Menurut Bernama, Timbalan Menteri Komunikasi, Teo Nie Ching, menyatakan bahawa Australia merupakan negara pertama, manakala United Kingdom dan Perancis dijangka melaksanakannya pada pertengahan tahun 2027.
+
+### Sokongan ibu bapa menjadi kunci
+
+Teo Nie Ching menegaskan bahawa sokongan ibu bapa merupakan kunci utama kejayaan peraturan ini. Menurut laporan The Star, beliau menyatakan bahawa ibu bapa perlu sedar tentang risiko membiarkan anak menggunakan media sosial dalam keadaan semasa.
+
+Saya bersetuju dengan pandangan ini. Undang-undang boleh menutup pintu pendaftaran, tetapi kanak-kanak yang bijak teknologi mungkin mencari jalan lain, contohnya menggunakan telefon atau akaun ahli keluarga yang lebih dewasa. Laporan Media Selangor juga menyebut bahawa kandungan awam masih boleh ditonton tanpa log masuk, bergantung kepada ciri platform. Oleh itu, peranan ibu bapa di rumah tetap tidak dapat digantikan.
+
+### Langkah praktikal untuk ibu bapa
+
+1. **Semak akaun yang anak sudah ada.** Duduk bersama anak dan senaraikan akaun media sosial yang dimilikinya. Lakukan dalam suasana berbincang, bukan menyoal siasat.
+
+2. **Terangkan peraturan baharu dengan jujur.** Jelaskan bahawa akaun yang disahkan milik pengguna bawah 16 tahun boleh dinyahaktifkan menjelang fasa pengesahan selesai. Ini mengurangkan rasa terkejut sekiranya akaun anak ditutup kelak.
+
+3. **Jangan galakkan anak menipu tarikh lahir.** Soalan lazim MCMC yang dipetik media menasihatkan pengguna supaya memastikan butiran akaun, termasuk tarikh lahir, adalah tepat. Mengajar anak memalsukan umur juga menghantar mesej yang salah tentang integriti.
+
+4. **Bimbing anak kepada kandungan mengikut umur.** MCMC turut menggalakkan ibu bapa membincangkan had umur minimum dengan anak dan membimbing mereka kepada kandungan yang sesuai dengan umur.
+
+5. **Wujudkan peraturan telefon di rumah.** Contohnya, tiada telefon di dalam bilik tidur pada waktu malam dan tiada telefon semasa makan bersama keluarga. Peraturan ini lebih berkesan apabila ibu bapa turut mematuhinya.
+
+6. **Sediakan aktiviti pengganti.** Anak yang kehilangan akses media sosial memerlukan sesuatu untuk mengisi masa. Ajak mereka memasak bersama, bersukan pada waktu petang, atau mengunjungi perpustakaan. Rasa bosan sedikit sebenarnya boleh menjadi pencetus kreativiti.
+
+7. **Pantau perubahan emosi.** Sesetengah remaja mungkin berasa terasing daripada rakan apabila akaun mereka ditutup. Beri ruang untuk mereka meluahkan perasaan dan bantu mereka mengekalkan hubungan dengan rakan melalui cara lain yang lebih selamat.
+
+### Soalan lazim
+
+**Adakah akaun media sosial anak saya akan ditutup hari ini?** Tidak semestinya. Menurut laporan media yang memetik MCMC, akaun sedia ada tidak dinyahaktifkan serta-merta. Pengesahan umur dilaksanakan secara berperingkat dan disasarkan selesai menjelang 31 Mac 2027.
+
+**Platform manakah yang terlibat dengan peraturan ini?** Empat platform yang dinamakan ialah Facebook, Instagram, TikTok dan YouTube, iaitu platform yang dikendalikan oleh Meta, Google dan TikTok.
+
+**Adakah anak saya masih boleh menonton video tanpa akaun?** Menurut laporan Media Selangor, kandungan awam masih boleh ditonton tanpa log masuk, bergantung kepada ciri platform. Sebab itu pengawasan dan peraturan di rumah masih penting.
+
+### Penutup
+
+Had umur media sosial 16 tahun yang kini berkuat kuasa merupakan langkah besar untuk melindungi kanak-kanak dalam talian. Namun peraturan ini hanya akan berkesan sepenuhnya jika ibu bapa turut memainkan peranan. Gunakan tempoh sehingga 31 Mac 2027 untuk berbincang dengan anak, menyemak akaun sedia ada, dan membina tabiat digital yang sihat di rumah. Kongsikan artikel ini dengan ahli keluarga yang mempunyai anak remaja supaya semua bersedia menghadapi perubahan ini bersama-sama.
+
+Sumber: [Utusan Malaysia: Kementerian Komunikasi tuntut sokongan ibu bapa jayakan had umur media sosial](https://www.utusan.com.my/nasional/2026/12/kementerian-komunikasi-tuntut-sokongan-ibu-bapa-jayakan-had-umur-media-sosial/), [The Star: Deputy minister urges parents to back under-16 social media ban](https://www.thestar.com.my/news/nation/2026/12/31/deputy-minister-urges-parents-to-back-under-16-social-media-ban), [Bernama: Sokongan ibu bapa pastikan kejayaan larangan akses media sosial bawah 16 tahun](https://www.bernama.com/bm/am/news.php?id=2653593), [Gempak: Kanak-kanak bawah 16 tahun tak boleh buka akaun media sosial baharu mulai 2027](https://gempak.com/berita/ibu-bapa-ambil-maklum-kanak-kanak-bawah-16-tahun-tak-boleh-buka-akaun-media-sosial-baharu-mulai-2027), [Media Selangor: Sekatan media sosial bawah 16 tahun bantu lindungi generasi muda](https://mediaselangor.com/ms/2026/12/415323)
