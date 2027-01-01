@@ -5611,3 +5611,127 @@ Saya bersetuju dengan pandangan ini. Undang-undang boleh menutup pintu pendaftar
 Had umur media sosial 16 tahun yang kini berkuat kuasa merupakan langkah besar untuk melindungi kanak-kanak dalam talian. Namun peraturan ini hanya akan berkesan sepenuhnya jika ibu bapa turut memainkan peranan. Gunakan tempoh sehingga 31 Mac 2027 untuk berbincang dengan anak, menyemak akaun sedia ada, dan membina tabiat digital yang sihat di rumah. Kongsikan artikel ini dengan ahli keluarga yang mempunyai anak remaja supaya semua bersedia menghadapi perubahan ini bersama-sama.
 
 Sumber: [Utusan Malaysia: Kementerian Komunikasi tuntut sokongan ibu bapa jayakan had umur media sosial](https://www.utusan.com.my/nasional/2026/12/kementerian-komunikasi-tuntut-sokongan-ibu-bapa-jayakan-had-umur-media-sosial/), [The Star: Deputy minister urges parents to back under-16 social media ban](https://www.thestar.com.my/news/nation/2026/12/31/deputy-minister-urges-parents-to-back-under-16-social-media-ban), [Bernama: Sokongan ibu bapa pastikan kejayaan larangan akses media sosial bawah 16 tahun](https://www.bernama.com/bm/am/news.php?id=2653593), [Gempak: Kanak-kanak bawah 16 tahun tak boleh buka akaun media sosial baharu mulai 2027](https://gempak.com/berita/ibu-bapa-ambil-maklum-kanak-kanak-bawah-16-tahun-tak-boleh-buka-akaun-media-sosial-baharu-mulai-2027), [Media Selangor: Sekatan media sosial bawah 16 tahun bantu lindungi generasi muda](https://mediaselangor.com/ms/2026/12/415323)
+
+## Artikel 95: Berat Beg Sekolah Anak: Panduan 15% dan 6 Cara Ringankan Beg Murid Darjah 1
+
+**Meta description:** Berat beg sekolah anak tidak patut melebihi 15% berat badan. Panduan mudah untuk ibu bapa sebelum sekolah dibuka 4 Januari 2027.
+
+**Keyword sekunder:** beg sekolah berat, persiapan sekolah 2027, murid darjah 1, sakit belakang kanak-kanak, cara galas beg sekolah
+
+Berat beg sekolah anak jarang masuk dalam senarai persiapan kita. Kita sibuk membeli kasut, baju dan alat tulis, tetapi jarang berhenti seketika untuk menimbang beg yang akan digalas anak setiap pagi. Bayangkan seorang murid darjah 1 yang bertubuh kecil, menggalas beg baharu yang hampir sama besar dengan badannya pada hari pertama sekolah. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya sering melihat pemandangan ini di pintu pagar sekolah, dan ia wajar kita beri perhatian sejak awal tahun.
+
+### Pesanan Perdana Menteri menjelang sekolah dibuka
+
+Sesi persekolahan 2027 bermula pada hari Isnin, 4 Januari 2027. Menurut laporan [Bernama](https://bernama.com/bm/am/news.php?id=2653976) dan [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak) pada 1 Januari 2027, Perdana Menteri Datuk Seri Anwar Ibrahim meminta ibu bapa memberi tumpuan penuh kepada persiapan anak. Antara perkara yang disebut ialah menyemak buku sekolah, memantau kesihatan anak dan memastikan rambut anak digunting kemas, selain menjaga kebersihan diri.
+
+Bernama turut melaporkan bahawa Bantuan Awal Persekolahan (BAP) sebanyak RM200 bagi setiap murid akan diagihkan oleh sekolah mulai 10 Januari bagi negeri Kumpulan A dan 11 Januari bagi negeri Kumpulan B. Pesanan Perdana Menteri supaya ibu bapa memantau kesihatan anak membuka ruang untuk kita melihat satu perkara yang sering terlepas pandang, iaitu kesan beg sekolah yang terlalu berat.
+
+### Berapa berat beg sekolah yang selamat?
+
+American Academy of Pediatrics (AAP) melalui laman [HealthyChildren.org](https://www.healthychildren.org/English/safety-prevention/at-play/pages/Backpack-Safety.aspx) menyarankan supaya berat beg tidak melebihi 15% daripada berat badan anak. Sebagai contoh mudah, anak yang berat badannya 20 kilogram sepatutnya menggalas beg yang beratnya tidak melebihi 3 kilogram. Angka ini termasuk buku, botol air, bekas makanan dan semua barang lain di dalam beg.
+
+AAP juga memberikan satu tanda yang mudah diperhatikan. Jika anak terpaksa membongkok ke hadapan untuk menampung beg, beg itu sudah terlalu berat. Tanda ini boleh kita lihat sendiri setiap pagi tanpa perlu menimbang beg.
+
+### 6 cara ringankan dan galas beg sekolah dengan betul
+
+1. **Timbang beg sekali seminggu.** Letakkan beg yang sudah lengkap di atas penimbang dan bandingkan dengan 15% berat badan anak. Ramai ibu bapa terkejut apabila melihat angka sebenar.
+
+2. **Galas dengan kedua-dua tali.** AAP menjelaskan bahawa menyangkut beg pada sebelah bahu boleh menegangkan otot. Pilih beg yang mempunyai tali lebar, berpelapik dan boleh dilaraskan.
+
+3. **Laraskan kedudukan beg.** Beg sepatutnya berada di tengah belakang dan rapat dengan badan. Bahagian bawah beg berada pada lengkungan bawah belakang, dan tidak terjuntai jauh di bawah pinggang.
+
+4. **Susun barang dengan bijak.** Letakkan buku yang paling berat paling rapat dengan belakang badan anak. Agihkan barang lain ke dalam petak yang berbeza supaya berat lebih seimbang.
+
+5. **Gunakan tali pinggang atau tali dada.** Jika beg mempunyai tali ini, pakailah. Menurut AAP, tali tersebut membantu mengagihkan berat supaya tidak tertumpu pada bahu sahaja.
+
+6. **Kemas beg ikut jadual setiap malam.** Bawa hanya buku yang diperlukan untuk hari esok. Kosongkan beg seminggu sekali dan buang barang yang tidak perlu. Di rumah saya, rutin ini selalu menemukan kertas lama, mainan kecil dan botol air semalam yang menambah berat tanpa disedari.
+
+Jika sekolah membenarkan, beg beroda juga boleh menjadi pilihan. Namun pastikan anak mampu mengangkatnya ketika menaiki tangga.
+
+### Bila perlu berjumpa doktor?
+
+AAP menyatakan bahawa beg sekolah tidak terbukti menyebabkan skoliosis atau masalah tulang belakang jangka panjang. Walau bagaimanapun, sakit belakang yang berlaku ketika anak tidak menggalas beg tidak patut diabaikan. Jika anak kerap mengadu sakit belakang, bahu atau leher, bawalah anak berjumpa doktor untuk pemeriksaan.
+
+Sebagai ibu bapa, kita juga boleh membiasakan anak bercerita tentang keadaan badannya selepas pulang dari sekolah. Anak kecil jarang mengadu dengan jelas, jadi soalan mudah seperti "bahu penat tak hari ini?" boleh membantu kita mengesan masalah lebih awal.
+
+### Soalan lazim
+
+**Berapakah berat maksimum beg sekolah untuk anak saya?** Menurut AAP, berat beg tidak patut melebihi 15% berat badan anak. Anak seberat 20 kilogram, misalnya, sepatutnya menggalas beg tidak lebih daripada 3 kilogram.
+
+**Adakah beg sekolah berat menyebabkan tulang belakang bengkok?** AAP menyatakan beg sekolah tidak terbukti menyebabkan skoliosis atau masalah tulang belakang jangka panjang, tetapi beg yang terlalu berat boleh menegangkan otot dan menyebabkan rasa sakit.
+
+**Bilakah BAP RM200 akan diterima?** Menurut Bernama, sekolah akan mengagihkan BAP kepada ibu bapa mulai 10 Januari bagi negeri Kumpulan A dan 11 Januari bagi negeri Kumpulan B.
+
+### Penutup
+
+Persiapan sekolah bukan sekadar membeli barang baharu. Berat beg sekolah anak juga sebahagian daripada kesihatan dan keselesaan mereka setiap hari. Timbang beg malam ini, betulkan cara anak menggalasnya, dan jadikan rutin mengemas beg sebagai tabiat keluarga. Semoga anak-anak kita memulakan sesi persekolahan 2027 dengan sihat dan gembira. Kongsikan artikel ini dengan ahli keluarga dan rakan yang mempunyai anak darjah 1.
+
+Sumber: [Bernama: Ibu Bapa Diminta Beri Tumpuan Kepada Persiapan Anak Kembali Ke Sekolah Pada Isnin](https://bernama.com/bm/am/news.php?id=2653976), [Free Malaysia Today: Anwar minta ibu bapa fokus persiapan persekolahan anak](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak), [HealthyChildren.org (AAP): Backpack Safety](https://www.healthychildren.org/English/safety-prevention/at-play/pages/Backpack-Safety.aspx)
+
+## Artikel 96: Penyakit Tangan, Kaki dan Mulut (HFMD): Tanda Awal, Cara Merebak dan Bila Anak Boleh Kembali ke Sekolah
+
+**Meta description:** Penyakit tangan, kaki dan mulut (HFMD) mudah merebak apabila sekolah dibuka. Kenali tanda awal, cara jangkitan dan tanda bahaya pada anak.
+
+**Keyword sekunder:** HFMD kanak-kanak, tanda HFMD, ruam tapak tangan, ulser mulut kanak-kanak, jangkitan taska
+
+Penyakit tangan, kaki dan mulut (HFMD) ialah antara jangkitan yang paling kerap ditemui dalam kalangan kanak-kanak kecil. Bayangkan seorang kanak-kanak berumur tiga tahun yang pulang dari taska, enggan makan dan menangis setiap kali minum air. Pada malamnya dia demam, dan ibu bapa ternampak bintik merah kecil di tapak tangannya. Ramai ibu bapa menyangka ia hanya ruam biasa. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya melihat bagaimana jangkitan seperti ini mudah berpindah dari seorang kanak-kanak ke seorang yang lain apabila mereka kembali berkumpul di sekolah, tadika dan taska.
+
+### Mengapa topik ini penting sekarang
+
+Sesi persekolahan 2027 bermula pada hari Isnin, 4 Januari 2027, seperti yang dilaporkan oleh [Bernama](https://bernama.com/bm/am/news.php?id=2653976) dan [Free Malaysia Today](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak). Perdana Menteri turut mengingatkan ibu bapa supaya memantau kesihatan anak dan menjaga kebersihan diri mereka sebelum sekolah dibuka. Apabila ramai kanak-kanak bermain, berkongsi mainan dan makan bersama, jangkitan seperti HFMD lebih mudah merebak. Artikel ini tidak merujuk kepada sebarang wabak semasa, tetapi sebagai panduan umum untuk ibu bapa.
+
+### Apakah tanda HFMD?
+
+Menurut [Pertubuhan Kesihatan Sedunia (WHO)](https://www.who.int/vietnam/health-topics/hand-foot-and-mouth-disease-%28hfmd%29), tanda utama HFMD ialah demam, ulser yang pedih di dalam mulut, serta ruam berlepuh di tapak tangan, tapak kaki dan punggung. Ulser mulut inilah yang menyebabkan anak enggan makan dan minum. HFMD paling kerap menjangkiti kanak-kanak, tetapi remaja dan kadangkala orang dewasa juga boleh dijangkiti.
+
+WHO menyatakan bahawa kebanyakan kes adalah ringan dan sembuh dengan sendiri. Tiada ubat antivirus khusus atau vaksin untuk HFMD, jadi rawatan lebih tertumpu kepada melegakan simptom dan memastikan anak cukup air.
+
+### Bagaimana HFMD merebak
+
+Menurut WHO, HFMD merebak melalui sentuhan langsung dengan air liur, hingus, cecair daripada lepuh dan najis orang yang dijangkiti. Ia juga boleh merebak secara tidak langsung melalui barang dan permukaan yang tercemar, seperti mainan.
+
+Satu perkara yang ramai ibu bapa tidak tahu dinyatakan dalam [risalah fakta NSW Health, Australia](https://health.nsw.gov.au/Infectious/factsheets/Pages/handfootmouth.aspx): virus ini boleh kekal di dalam najis selama beberapa minggu. Ini bermakna anak yang sudah kelihatan sihat masih boleh menjangkiti orang lain. Di rumah, risiko paling tinggi adalah ketika menukar lampin adik atau membersihkan anak selepas ke tandas. Di sinilah adik-beradik lain sering terkena jangkitan. NSW Health juga menyatakan bahawa lepuh biasanya muncul antara tiga hingga lima hari selepas bersentuhan dengan orang yang dijangkiti.
+
+### 6 langkah mencegah HFMD di rumah
+
+1. **Basuh tangan dengan sabun dan air.** Lakukan selepas ke tandas, sebelum makan, selepas mengelap hingus dan selepas menukar lampin. WHO menekankan basuh tangan yang kerap sebagai langkah utama.
+
+2. **Jangan berkongsi barang peribadi.** Ajar anak supaya tidak berkongsi botol air, cawan, sudu, tuala dan berus gigi dengan kawan atau adik-beradik.
+
+3. **Bersihkan mainan dan permukaan.** WHO menyarankan mainan dan permukaan yang tercemar dibersihkan dengan sabun dan air, kemudian dinyahkuman dengan larutan peluntur klorin yang dicairkan.
+
+4. **Tutup mulut ketika batuk dan bersin.** Ajar anak menggunakan tisu atau lengan baju, kemudian basuh tangan.
+
+5. **Biarkan anak berehat di rumah ketika sakit.** NSW Health menasihatkan kanak-kanak yang tidak sihat disimpan di rumah.
+
+6. **Jangan pecahkan lepuh.** Biarkan lepuh kering dengan sendiri, dan cuci pakaian yang tercemar dengan baik.
+
+### Bila anak boleh kembali ke sekolah atau taska?
+
+Panduan NSW Health menyatakan kanak-kanak patut dikecualikan daripada sekolah atau pusat jagaan sehingga lepuh sudah kering, ruam (jika ada) sudah hilang dan demam sudah kebah. Di Malaysia, ikutlah nasihat doktor yang merawat anak serta peraturan pihak sekolah, tadika atau taska.
+
+### Tanda bahaya yang memerlukan rawatan segera
+
+NSW Health menyenaraikan beberapa tanda yang memerlukan anak segera dibawa berjumpa doktor:
+
+1. Demam 38°C atau lebih yang berterusan selama 72 jam atau lebih.
+2. Pergerakan luar biasa atau badan tersentak-sentak.
+3. Pernafasan yang laju.
+4. Terlalu letih atau mengantuk.
+5. Terlalu meragam.
+6. Sukar berjalan.
+7. Terus enggan minum air.
+
+### Soalan lazim
+
+**Adakah HFMD berbahaya?** Menurut WHO, kebanyakan kes HFMD adalah ringan dan sembuh dengan sendiri. Namun anak yang menunjukkan simptom teruk perlu segera mendapatkan rawatan.
+
+**Berapa lama anak perlu berehat di rumah?** Panduan NSW Health menyarankan anak tidak ke sekolah atau taska sehingga lepuh kering, ruam hilang dan demam kebah. Ikut juga nasihat doktor dan peraturan pusat jagaan.
+
+**Bolehkah orang dewasa dijangkiti HFMD?** Boleh. WHO menyatakan HFMD paling kerap berlaku pada kanak-kanak, tetapi remaja dan kadangkala orang dewasa juga boleh dijangkiti.
+
+### Penutup
+
+Penyakit tangan, kaki dan mulut (HFMD) biasanya ringan, tetapi ia mudah merebak dan boleh menyusahkan seluruh keluarga. Kenali tandanya, ajar anak membasuh tangan, dan berhati-hati ketika menguruskan lampin atau membersihkan anak selepas ke tandas. Dengan langkah kecil di rumah, kita dapat membantu anak-anak memulakan tahun persekolahan 2027 dengan sihat. Kongsikan artikel ini dengan ahli keluarga dan rakan yang mempunyai anak kecil.
+
+Sumber: [WHO: Hand, foot and mouth disease](https://www.who.int/vietnam/health-topics/hand-foot-and-mouth-disease-%28hfmd%29), [NSW Health: Hand, foot and mouth disease fact sheet](https://health.nsw.gov.au/Infectious/factsheets/Pages/handfootmouth.aspx), [Bernama: Ibu Bapa Diminta Beri Tumpuan Kepada Persiapan Anak Kembali Ke Sekolah Pada Isnin](https://bernama.com/bm/am/news.php?id=2653976), [Free Malaysia Today: Anwar minta ibu bapa fokus persiapan persekolahan anak](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak)
