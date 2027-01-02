@@ -5735,3 +5735,53 @@ NSW Health menyenaraikan beberapa tanda yang memerlukan anak segera dibawa berju
 Penyakit tangan, kaki dan mulut (HFMD) biasanya ringan, tetapi ia mudah merebak dan boleh menyusahkan seluruh keluarga. Kenali tandanya, ajar anak membasuh tangan, dan berhati-hati ketika menguruskan lampin atau membersihkan anak selepas ke tandas. Dengan langkah kecil di rumah, kita dapat membantu anak-anak memulakan tahun persekolahan 2027 dengan sihat. Kongsikan artikel ini dengan ahli keluarga dan rakan yang mempunyai anak kecil.
 
 Sumber: [WHO: Hand, foot and mouth disease](https://www.who.int/vietnam/health-topics/hand-foot-and-mouth-disease-%28hfmd%29), [NSW Health: Hand, foot and mouth disease fact sheet](https://health.nsw.gov.au/Infectious/factsheets/Pages/handfootmouth.aspx), [Bernama: Ibu Bapa Diminta Beri Tumpuan Kepada Persiapan Anak Kembali Ke Sekolah Pada Isnin](https://bernama.com/bm/am/news.php?id=2653976), [Free Malaysia Today: Anwar minta ibu bapa fokus persiapan persekolahan anak](https://www.freemalaysiatoday.com/category/bahasa/tempatan/2027/01/01/anwar-minta-ibu-bapa-fokus-persiapan-persekolahan-anak)
+
+## Artikel 97: 9 Kisah Besar 2026 yang Paling Memberi Kesan kepada Ibu Bapa dan Keluarga di Malaysia
+
+**Meta description:** Imbas kembali kisah besar 2026 untuk ibu bapa: wabak rubela, had umur media sosial, darjah 1 umur enam tahun, BAP RM200 dan banyak lagi.
+
+**Keyword sekunder:** isu keluarga 2026, berita ibu bapa Malaysia, had umur media sosial 16 tahun, darjah 1 umur 6 tahun, kurikulum persekolahan 2027
+
+Kisah besar 2026 untuk ibu bapa di Malaysia datang silih berganti, daripada wabak penyakit dan bahaya di rumah hingga perubahan besar dalam sistem pendidikan. Sebagai seorang bapa yang bekerja dalam bidang pendidikan kanak-kanak, saya mendapati tahun lalu banyak memaksa kita berfikir semula tentang cara menjaga, mendidik dan melindungi anak. Artikel ini mengumpulkan sembilan kisah yang paling dekat dengan kehidupan keluarga, dan kisah kesepuluh saya serahkan kepada pembaca untuk melengkapkannya.
+
+### Kesihatan dan keselamatan anak
+
+**1. Wabak rubela di sebuah institusi pendidikan di Gombak.** Pada Disember 2026, Jabatan Kesihatan Negeri Selangor melaporkan 57 kes rubela yang dikaitkan dengan satu wabak di sebuah institusi pendidikan di Gombak, menurut [The Star](https://www.thestar.com.my/news/nation/2026/12/10/57-rubella-cases-reported-in-gombak-educational-institution-outbreak-says-selangor-health-dept). Simptom rubela pada kanak-kanak biasanya ringan, tetapi ibu mengandung yang terdedah, terutama pada trimester pertama, dinasihatkan mendapatkan pemeriksaan doktor walaupun tidak bergejala. Ini kerana rubela boleh menyebabkan keguguran atau Sindrom Rubela Kongenital pada bayi. Kisah ini mengingatkan kita bahawa vaksinasi anak juga melindungi ahli keluarga yang lain.
+
+**2. Bayi lima bulan dicederakan monyet liar di rumah sendiri.** [The Star](https://www.thestar.com.my/news/nation/2026/11/25/five-month-old-boy-injured-in-monkey-attack) melaporkan pada November 2026 bahawa seorang bayi lelaki berusia lima bulan di Sungai Buloh cedera di muka akibat diserang monyet liar ketika tidur dalam buaian di ruang tamu. Ibunya ketika itu berada di dapur, dan monyet dipercayai masuk melalui tingkap yang terbuka. Kes ini dirujuk kepada Perhilitan. Bagi keluarga yang tinggal berhampiran kawasan hutan, menutup tingkap dan memasang jaring boleh menjadi langkah perlindungan yang mudah.
+
+**3. Amaran KKM terhadap toner mengandungi hidrokuinon.** Kementerian Kesihatan Malaysia mengarahkan orang ramai berhenti membeli dan menggunakan sebuah produk toner yang didapati mengandungi hidrokuinon, racun berjadual yang dilarang dalam kosmetik, seperti yang dilaporkan oleh [The Star](https://www.thestar.com.my/news/nation/2026/12/18/health-ministry-warns-against-perfect-skin-extra-strength-toner) pada Disember 2026. Produk kecantikan yang dijual dalam talian sangat mudah dibeli oleh remaja. Ibu bapa wajar berbincang dengan anak tentang cara menyemak status notifikasi produk sebelum membelinya.
+
+### Anak, media sosial dan sekolah
+
+**4. Had umur media sosial 16 tahun.** Menurut [Sinar Harian](https://www.sinarharian.com.my/article/790752/berita/nasional/media-sosial-pengesahan-umur-minimum-16-tahun-guna-mykad-diwajibkan), penyedia media sosial berlesen diwajibkan mengesahkan umur pengguna menggunakan dokumen rasmi seperti MyKad atau pasport di bawah Kod Perlindungan Kanak-kanak yang berkuat kuasa pada 1 Jun 2026. Mulai 1 Januari 2027, kanak-kanak bawah 16 tahun tidak lagi boleh mendaftar akaun baharu di platform seperti Facebook, Instagram, TikTok dan YouTube. Peraturan ini membantu, tetapi perbincangan dan pengawasan di rumah tetap penting.
+
+**5. Darjah 1 pada umur enam tahun.** [The Star](https://www.thestar.com.my/news/nation/2026/12/17/dewan-negara-passes-education-act-amendments-allowing-six-year-old-cohort-to-enter-year-one) melaporkan bahawa Dewan Negara meluluskan pindaan Akta Pendidikan pada 17 Disember 2026, selepas diluluskan oleh Dewan Rakyat pada 7 Disember. Ibu bapa kini boleh memilih untuk mendaftarkan anak berumur enam tahun ke Tahun Satu secara sukarela pada 2027 dan 2028, manakala pelaksanaan wajib dicadangkan bermula 2029. Soalan yang patut ditanya bukan sekadar sama ada anak sudah pandai membaca, tetapi sama ada anak sudah bersedia dari segi emosi dan sosial.
+
+**6. Kurikulum Persekolahan 2027 bermula.** Kurikulum Persekolahan 2027 (KP2027) mula dilaksanakan secara berperingkat untuk murid Tahun Satu dan Tingkatan Satu pada Januari 2027, menurut [The Star](https://www.thestar.com.my/news/nation/2026/12/22/new-year-new-ways-of-learning). Kurikulum ini akan menggantikan KSSR dan KSSM secara beransur-ansur, dengan semua tahun di sekolah rendah dijangka menggunakannya menjelang 2032. Program pembangunan sahsiah selama 15 minit sehari turut diperkenalkan.
+
+### Duit dan keselamatan keluarga
+
+**7. Bantuan Awal Persekolahan naik kepada RM200.** Melalui Bajet 2027 yang dibentangkan pada Oktober 2026, Bantuan Awal Persekolahan (BAP) dinaikkan daripada RM150 kepada RM200 bagi setiap murid. Menurut [Bernama](https://bernama.com/bm/am/news.php?id=2653976), sekolah akan mengagihkan bantuan ini mulai 10 Januari untuk negeri Kumpulan A dan 11 Januari untuk negeri Kumpulan B. Rancang penggunaannya lebih awal supaya keperluan utama anak didahulukan.
+
+**8. Larangan cecair vape dalam botol.** [Bernama](https://www.bernama.com/bm/am/news.php?id=2648843) melaporkan pada Disember 2026 bahawa KKM melarang penjualan cecair vape dalam pembungkusan botol mulai 1 Januari 2027. Antara sebabnya ialah risiko dadah dan bahan terlarang dicampur ke dalam cecair isi semula, dan KKM menyebut kanak-kanak serta remaja sebagai kebimbangan khusus. KKM turut meminta ibu bapa, sekolah dan masyarakat membantu mencegah vape dalam kalangan anak muda.
+
+**9. Banjir hujung tahun.** Ketika ramai keluarga menyambut tahun baharu, ribuan mangsa banjir masih berada di pusat pemindahan sementara. Menurut [Berita RTM](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-terengganu-dua-daerah-masih-terjejas/), sebanyak 2,132 penduduk masih berada di PPS di Terengganu pada petang 30 Disember 2026, melibatkan daerah Kemaman dan Dungun. Sediakan beg kecemasan keluarga dan ajar anak untuk tidak bermain dalam air banjir.
+
+### Kisah kesepuluh: giliran anda
+
+Saya sengaja membiarkan kisah kesepuluh kosong. Setiap keluarga melalui tahun 2026 dengan pengalaman yang berbeza, dan pasti ada kisah besar yang tidak tersenarai di sini. Kongsikan kisah yang paling membuatkan anda risau atau berfikir sebagai ibu bapa.
+
+### Soalan lazim
+
+**Bilakah had umur media sosial 16 tahun berkuat kuasa?** Pengesahan umur di bawah Kod Perlindungan Kanak-kanak berkuat kuasa pada 1 Jun 2026, manakala sekatan pendaftaran akaun baharu bagi kanak-kanak bawah 16 tahun bermula 1 Januari 2027.
+
+**Adakah anak saya wajib masuk Tahun Satu pada umur enam tahun mulai 2027?** Tidak. Bagi tahun 2027 dan 2028, pendaftaran pada umur enam tahun adalah pilihan ibu bapa. Pelaksanaan wajib dicadangkan bermula 2029.
+
+**Berapakah jumlah BAP untuk tahun 2027?** BAP ialah RM200 bagi setiap murid, naik daripada RM150 sebelum ini, dan diagihkan oleh sekolah mulai 10 atau 11 Januari mengikut kumpulan negeri.
+
+### Penutup
+
+Kisah besar 2026 untuk ibu bapa menunjukkan betapa cepatnya dunia anak-anak kita berubah, daripada peraturan digital hingga cara mereka belajar di sekolah. Ada kisah yang membimbangkan, dan ada juga perubahan yang memberi harapan. Semoga tahun 2027 membawa lebih banyak ketenangan untuk semua keluarga. Kongsikan artikel ini dengan ahli keluarga dan beritahu kami kisah kesepuluh versi anda.
+
+Sumber: [The Star: 57 rubella cases reported in Gombak](https://www.thestar.com.my/news/nation/2026/12/10/57-rubella-cases-reported-in-gombak-educational-institution-outbreak-says-selangor-health-dept), [The Star: Five-month-old boy injured in monkey attack](https://www.thestar.com.my/news/nation/2026/11/25/five-month-old-boy-injured-in-monkey-attack), [The Star: Health Ministry warns against Perfect Skin Extra Strength Toner](https://www.thestar.com.my/news/nation/2026/12/18/health-ministry-warns-against-perfect-skin-extra-strength-toner), [Sinar Harian: Pengesahan umur minimum 16 tahun guna MyKad diwajibkan](https://www.sinarharian.com.my/article/790752/berita/nasional/media-sosial-pengesahan-umur-minimum-16-tahun-guna-mykad-diwajibkan), [The Star: Dewan Negara passes Education Act amendments](https://www.thestar.com.my/news/nation/2026/12/17/dewan-negara-passes-education-act-amendments-allowing-six-year-old-cohort-to-enter-year-one), [The Star: New year, new ways of learning](https://www.thestar.com.my/news/nation/2026/12/22/new-year-new-ways-of-learning), [Bernama: Persiapan anak kembali ke sekolah](https://bernama.com/bm/am/news.php?id=2653976), [Bernama: Larangan penjualan cecair vape dalam botol](https://www.bernama.com/bm/am/news.php?id=2648843), [Berita RTM: Banjir Terengganu, dua daerah masih terjejas](https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/banjir-terengganu-dua-daerah-masih-terjejas/)
